@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Flash I/O Spikes? Set DHCP Snooping Database Timeout",
   "VLAN Hopping Attacks? Change Native VLAN & Blackhole",
   "Never auto‑fix config drift—alert first, then remediate",
   "Prevent Fake Routing Packets – Enable TTL Security on OSPF/EIGRP/BGP",
@@ -100,7 +99,8 @@
   "BGP Prefix Limit Stops Full-Table Floods on Edge Routers",
   "Console Port Hacked? Strong Password and Exec‑Timeout Fix",
   "Tighten SSL VPN idle timeout to stop session hijacking",
-  "IP Source Guard only checks IP – add Port‑Security for MAC validation"
+  "IP Source Guard only checks IP – add Port‑Security for MAC validation",
+  "WAN MTU Fragmentation Slowing Traffic? Align MTU & Enable PMTU"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7241,6 +7241,37 @@
    "ig_id": "18078500747727316",
    "file_id": "BAACAgQAAxkDAAIFXmr4Toa0ZcL9e3Uv8s6oWEUDLWHJAAI4NQACU6XBU-J_8tvc9iODPQQ",
    "message_id": 1374
+  },
+  "09b7da83": {
+   "title": "WAN MTU Fragmentation Slowing Traffic? Align MTU & Enable PMTU",
+   "description": "Fragmented packets can drag down WAN performance. Align your MTU settings and enable Path MTU Discovery to eliminate unnecessary fragmentation.\n\n#Shorts #MTUOptimization #NetworkEngineering #Cybersecurity #WAN #Performance",
+   "tags": [
+    "MTUOptimization",
+    "NetworkEngineering",
+    "Cybersecurity",
+    "WAN",
+    "Performance",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop letting MTU fragmentation cripple your WAN throughput. Set each external interface MTU to the provider's maximum, enable Path MTU Discovery, and verify with ping -M do. Fragmented packets drag down WAN performance—align your MTU settings and keep PMTU active. Which of these have you hit in production? Tell me in the comments. #MTUOptimization #NetworkEngineering #Cybersecurity #WAN #Performance",
+   "linkedin_caption": "Fragmented packets can drag down WAN performance. By aligning your MTU settings and enabling Path MTU Discovery, you can eliminate unnecessary fragmentation and keep traffic flowing smoothly. Have you checked your MTU alignment today?\n\n——— Türkçe ———\n\nParçalanmış paketler WAN performansını düşürebilir. MTU ayarlarınızı hizalayarak ve Path MTU Discovery’ı etkinleştirerek gereksiz parçalanmayı ortadan kaldırabilir ve trafiğin sorunsuz akmasını sağlayabilirsiniz. MTU hizalamanızı kontrol ettiniz mi?\n\n#MTUOptimization #NetworkEngineering #Performance",
+   "status": "yt_failed",
+   "hook": "Stop letting MTU fragmentation cripple your WAN throughput.",
+   "duration_seconds": 21.15,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17918295372514148"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17918295372514148",
+   "file_id": "BAACAgQAAxkDAAIFZGr4ZNU2aTq9mIT0NLTXMZw3WvIVAAJ1NQACU6XBU_CXG8sDk01pPQQ",
+   "message_id": 1380
   }
  }
 }
