@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "VLAN Hopping Attacks? Change Native VLAN & Blackhole",
   "Never auto‑fix config drift—alert first, then remediate",
   "Prevent Fake Routing Packets – Enable TTL Security on OSPF/EIGRP/BGP",
   "Switch reload drops static IP devices – Save DHCP snooping binding DB",
@@ -100,7 +99,8 @@
   "Console Port Hacked? Strong Password and Exec‑Timeout Fix",
   "Tighten SSL VPN idle timeout to stop session hijacking",
   "IP Source Guard only checks IP – add Port‑Security for MAC validation",
-  "WAN MTU Fragmentation Slowing Traffic? Align MTU & Enable PMTU"
+  "WAN MTU Fragmentation Slowing Traffic? Align MTU & Enable PMTU",
+  "Source Routing Hijacks: Disable Globally with Cisco, Juniper, Arista"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7272,6 +7272,37 @@
    "ig_id": "17918295372514148",
    "file_id": "BAACAgQAAxkDAAIFZGr4ZNU2aTq9mIT0NLTXMZw3WvIVAAJ1NQACU6XBU_CXG8sDk01pPQQ",
    "message_id": 1380
+  },
+  "fd76e90d": {
+   "title": "Source Routing Hijacks: Disable Globally with Cisco, Juniper, Arista",
+   "description": "Learn how to block source‑routing attacks by disabling the feature on Cisco, Juniper, and Arista devices. Remember to test the change in a lab first to avoid impacting legacy systems.\n\n#Shorts #SourceRouting #NetworkSecurity #Cisco #Juniper #Arista",
+   "tags": [
+    "SourceRouting",
+    "NetworkSecurity",
+    "Cisco",
+    "Juniper",
+    "Arista",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop attackers from hijacking your traffic—disable source routing now.\n\nOn Cisco IOS you can globally disable with no ip source-route. On Juniper use set protocols icmp source-route disable. On Arista use no ip source-route. Test the change in a lab first to avoid legacy breakage.\n\nWhich of these have you hit in production? Tell me in the comments.\n\n#SourceRouting #Cisco #Juniper #Arista #NetworkSecurity",
+   "linkedin_caption": "Discover how to stop source‑routing hijacks by disabling the feature across Cisco, Juniper, and Arista platforms. A quick lab test before production ensures you won’t disrupt legacy services. Are you ready to harden your network today?\n\n——— Türkçe ———\n\nCisco, Juniper ve Arista cihazlarında source‑routing özelliğini devre dışı bırakarak bu saldırıları nasıl engelleyeceğinizi öğrenin. Üretime geçmeden önce bir laboratuvar testinizin olması, eski sistemlerin etkilenmemesini sağlar. Ağınızı bugün güçlendirmeye hazır mısınız?\n\n#SourceRouting #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Stop letting attackers reroute traffic through source routing.",
+   "duration_seconds": 29.17,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18105519251040727"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18105519251040727",
+   "file_id": "BAACAgQAAxkDAAIFaGr4lhm_4wMj0EBldvgjFI__aamTAALKbgACU6XJU8RYDb1kUCbkPQQ",
+   "message_id": 1384
   }
  }
 }
