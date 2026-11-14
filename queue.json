@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Never auto‑fix config drift—alert first, then remediate",
   "Prevent Fake Routing Packets – Enable TTL Security on OSPF/EIGRP/BGP",
   "Switch reload drops static IP devices – Save DHCP snooping binding DB",
   "DHCP Storms? Set Rate‑Limit on Untrusted Ports Only",
@@ -100,7 +99,8 @@
   "Tighten SSL VPN idle timeout to stop session hijacking",
   "IP Source Guard only checks IP – add Port‑Security for MAC validation",
   "WAN MTU Fragmentation Slowing Traffic? Align MTU & Enable PMTU",
-  "Source Routing Hijacks: Disable Globally with Cisco, Juniper, Arista"
+  "Source Routing Hijacks: Disable Globally with Cisco, Juniper, Arista",
+  "Prevent Err‑Disable Loops: Enable PortFast + BPDU Guard Recovery"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7303,6 +7303,37 @@
    "ig_id": "18105519251040727",
    "file_id": "BAACAgQAAxkDAAIFaGr4lhm_4wMj0EBldvgjFI__aamTAALKbgACU6XJU8RYDb1kUCbkPQQ",
    "message_id": 1384
+  },
+  "80766617": {
+   "title": "Prevent Err‑Disable Loops: Enable PortFast + BPDU Guard Recovery",
+   "description": "Implementing PortFast with BPDU Guard stops accidental loops from mini switches. Remember to enable global err‑disable recovery so ports reset automatically after 300 seconds.\n\n#Shorts #NetworkSecurity #CyberSecurity #NetworkEngineering #Switching #ErrDisable",
+   "tags": [
+    "NetworkSecurity",
+    "CyberSecurity",
+    "NetworkEngineering",
+    "Switching",
+    "ErrDisable",
+    "Shorts"
+   ],
+   "instagram_caption": "Say goodbye to port lockouts when you plug in a mini‑switch! \n\nEnable PortFast and BPDU Guard on each access port: set the port to access mode, turn on PortFast, and activate BPDU Guard. Then globally enable err‑disable recovery and set the interval to 300 seconds so ports reset automatically. \n\nHave you encountered BPDU guard events in production? Drop a comment or save this reel for future reference. \n\n#NetworkSecurity #CyberSecurity #NetworkEngineering #Switching #ErrDisable",
+   "linkedin_caption": "Learn how enabling PortFast together with BPDU Guard stops accidental loops on mini switches. Remember to turn on global err‑disable recovery so ports automatically reset after 300 seconds. Have you implemented PortFast with BPDU Guard?\n\n——— Türkçe ———\n\nPortFast ile BPDU Guard'ın etkinleştirilmesi, mini switch'lerde oluşan yanlış döngüleri durdurur. Global err‑disable recovery'ı açmayı unutmayın; portlar 300 saniye sonra otomatik olarak yeniden başlar. PortFast ile BPDU Guard uyguladınız mı?\n\n#NetworkSecurity #NetworkEngineering #ErrDisable",
+   "status": "yt_failed",
+   "hook": "Stop your user ports from locking down every time someone plugs a mini‑switch.",
+   "duration_seconds": 35.72,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18150127615541118"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18150127615541118",
+   "file_id": "BAACAgQAAxkDAAIFcGr4sq_XGWkkLxYLyMgmBegFvhbJAAITbwACU6XJUw4lqxpZGJ2JPQQ",
+   "message_id": 1392
   }
  }
 }
