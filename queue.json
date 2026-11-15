@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent Fake Routing Packets – Enable TTL Security on OSPF/EIGRP/BGP",
   "Switch reload drops static IP devices – Save DHCP snooping binding DB",
   "DHCP Storms? Set Rate‑Limit on Untrusted Ports Only",
   "Stop breach risk: Blackhole VLAN + shutdown for unused ports",
@@ -100,7 +99,8 @@
   "IP Source Guard only checks IP – add Port‑Security for MAC validation",
   "WAN MTU Fragmentation Slowing Traffic? Align MTU & Enable PMTU",
   "Source Routing Hijacks: Disable Globally with Cisco, Juniper, Arista",
-  "Prevent Err‑Disable Loops: Enable PortFast + BPDU Guard Recovery"
+  "Prevent Err‑Disable Loops: Enable PortFast + BPDU Guard Recovery",
+  "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7334,6 +7334,37 @@
    "ig_id": "18150127615541118",
    "file_id": "BAACAgQAAxkDAAIFcGr4sq_XGWkkLxYLyMgmBegFvhbJAAITbwACU6XJUw4lqxpZGJ2JPQQ",
    "message_id": 1392
+  },
+  "e9b94566": {
+   "title": "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links",
+   "description": "Root Guard should protect trunk links from unintentionally becoming the root bridge. Enable it only on edge or distribution trunks and keep access ports free of this feature.\n\n#Shorts #RootGuard #networking #cisco #security #stp",
+   "tags": [
+    "RootGuard",
+    "networking",
+    "cisco",
+    "security",
+    "stp",
+    "Shorts"
+   ],
+   "instagram_caption": "Root Guard on an access port? That’s a waste.\n\nRoot Guard forces a port into a root‑prohibited state, not a shutdown, so on an access port it does nothing useful. It’s meant for edge or distribution trunk links to keep a trunk from accidentally becoming the root.\n\nHave you ever disabled it on an access port in production? Drop a comment below.",
+   "linkedin_caption": "Root Guard protects trunk links from becoming the root bridge. Enable it only on edge or distribution trunks and keep access ports free of this feature. What do you think?\n\n——— Türkçe ———\n\nRoot Guard trunk bağlantılarını kök köprü olmaktan korur. Sadece edge veya distribution trunklarda etkinleştirilmeli ve access portlar bu özelliğin dışında tutulmalı. Ne düşünüyorsunuz?\n\n#RootGuard #networking #security",
+   "status": "yt_failed",
+   "hook": "Stop enabling Root Guard on access ports; it does nothing useful.",
+   "duration_seconds": 24.86,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18130322965920511"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18130322965920511",
+   "file_id": "BAACAgQAAxkDAAIFdmr5IX29bUWZI2Yrnf3m0AiNGs3BAAILHgACEofJU3VjoHWs4kUaPQQ",
+   "message_id": 1398
   }
  }
 }
