@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Mini Switch Crash? Enable PortFast, BPDU Guard & Recovery Timer",
   "Avoid manual port restores: set errdisable recovery timer",
   "802.1X auth failures: isolate devices with Auth-Fail VLAN",
   "Git Exposing Switch Configs? Block Secrets with Pre-Commit Hooks",
@@ -100,7 +99,8 @@
   "Static SNMP Communities Leak Data – Automate v3 User Rotation",
   "Storage VLAN Packet Loss: Enable 9000 MTU End to End",
   "Multicast Storm Control Breaks Factory Feeds: Set Action Trap First",
-  "Emergency Cable Tracing Slows Recovery – Enforce Port Labels"
+  "Emergency Cable Tracing Slows Recovery – Enforce Port Labels",
+  "Manual CLI Edits Break Switches: Diff Golden Configs"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7489,6 +7489,37 @@
    "ig_id": "18115496159151378",
    "file_id": "BAACAgQAAxkDAAIFhmr5vSuWY99CWTSGt37xxIxa4LdVAALHHgACEofRU4HVPfHhIZaBPQQ",
    "message_id": 1414
+  },
+  "f76a819f": {
+   "title": "Manual CLI Edits Break Switches: Diff Golden Configs",
+   "description": "Manual console changes introduce silent configuration drift that can take hours to isolate months later. Define golden configuration templates with Ansible or rConfig and alert on discrepancies before attempting auto-remediation.\n\n#Shorts #NetworkEngineering #NetworkAutomation #Ansible #NetDevOps #SysAdmin",
+   "tags": [
+    "NetworkEngineering",
+    "NetworkAutomation",
+    "Ansible",
+    "NetDevOps",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop silent drift: Manual CLI edits can make a switch go rogue.\n\nWhen you tweak a switch at the console, the change sits quietly, then later shows up as a mysterious fault that takes hours, if not months, to troubleshoot. By defining a golden config template with Ansible or rConfig and auditing running configs regularly, you catch discrepancies before they bite.\n\nSet alerts on config drift, then decide if you want to remediate automatically. Have you experienced a silent drift that cost you time? Tell me below or save for later.\n\n#NetworkEngineering #Ansible #NetworkAutomation #SysAdmin #NetDevOps",
+   "linkedin_caption": "Manual console changes can silently drift configs, costing hours and months to isolate. Define golden templates with Ansible or rConfig, alert on mismatches before auto‑remediation. This silent drift can cascade across networks, affecting uptime. How do you handle silent drift?\n\n——— Türkçe ———\n\nManuel konsol değişiklikleri, yapılandırmayı sessizce kaydırabilir, izole edilmesi saatler, aylar sürebilir. Golden şablonlar Ansible veya rConfig ile tanımlanmalı, otomatik iyileştirmeden önce uyumsuzluklar uyarı ile rapor edilmeli. Bu sessiz kayıp, ağlar arasında yayılabilir ve çalışma süresini etkileyebilir. Sessiz yapı kaybıyla nasıl başa çıkıyorsunuz?\n\n#NetworkAutomation #NetDevOps #SysAdmin",
+   "status": "yt_failed",
+   "hook": "Stop letting manual console changes silently drift away from your switch standards.",
+   "duration_seconds": 33.53,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18097085186480512"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18097085186480512",
+   "file_id": "BAACAgQAAxkDAAIFimr5wtYEGuqVHKxtc3WMqLk3Gn-lAALOHgACEofRU5YYMRbBerDUPQQ",
+   "message_id": 1418
   }
  }
 }
