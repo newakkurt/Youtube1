@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop breach risk: Blackhole VLAN + shutdown for unused ports",
   "DHCP Storms Crash Switch? Set Rate‑Limit on Untrusted Ports",
   "Mini Switch Crash? Enable PortFast, BPDU Guard & Recovery Timer",
   "Avoid manual port restores: set errdisable recovery timer",
@@ -100,7 +99,8 @@
   "Prevent Err‑Disable Loops: Enable PortFast + BPDU Guard Recovery",
   "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links",
   "Static SNMP Communities Leak Data – Automate v3 User Rotation",
-  "Storage VLAN Packet Loss: Enable 9000 MTU End to End"
+  "Storage VLAN Packet Loss: Enable 9000 MTU End to End",
+  "Multicast Storm Control Breaks Factory Feeds: Set Action Trap First"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7427,6 +7427,37 @@
    "ig_id": "18015929915762988",
    "file_id": "BAACAgQAAxkDAAIFfmr5do1dTA8PbdI5ORJIqWhSB_ptAAItHgACEofRU9KgXIfZB_tBPQQ",
    "message_id": 1406
+  },
+  "ac721724": {
+   "title": "Multicast Storm Control Breaks Factory Feeds: Set Action Trap First",
+   "description": "Overly aggressive storm-control multicast thresholds can silently break critical industrial streams and CCTV feeds. Baseline your port traffic using SNMP traps before locking down access ports with shutdown actions.\n\n#Shorts #StormControl #NetworkEngineering #Cisco #CCNA #Switching",
+   "tags": [
+    "StormControl",
+    "NetworkEngineering",
+    "Cisco",
+    "CCNA",
+    "Switching",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever seen your factory's CCTV go dark after a storm‑control tweak? Aggressive multicast thresholds on access ports can silently kill critical automation feeds and video streams. The trick? Baseline port traffic with SNMP traps first, then tighten thresholds with an action‑trap that shuts down only when thresholds are truly exceeded. Which of these have you hit in production? Tell me in the comments. #StormControl #NetworkEngineering #Cisco #IndustrialAutomation #Switching",
+   "linkedin_caption": "Aggressive storm‑control thresholds can silently break factory feeds and CCTV streams. Baseline port traffic with SNMP traps before locking down access ports. Have you encountered similar challenges? #Shorts #StormControl #NetworkEngineering\n\n——— Türkçe ———\n\nAşırı agresif storm‑control eşik değerleri, fabrika beslemelerini ve CCTV akışlarını sessizce kesebilir. SNMP traps ile port trafiğini temel alarak erişim portlarını kilitlemeden önce önlem alın. Benzer zorluklarla karşılaştınız mı? #Shorts #StormControl #NetworkEngineering\n\n#Shorts #StormControl #NetworkEngineering",
+   "status": "yt_failed",
+   "hook": "Never set aggressive storm-control multicast thresholds blindly on access ports.",
+   "duration_seconds": 29.62,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17882884983548378"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17882884983548378",
+   "file_id": "BAACAgQAAxkDAAIFgmr5odFQjczLJnsONdmL0nZkjTrzAAKfHgACEofRU2YcYt_n5wTaPQQ",
+   "message_id": 1410
   }
  }
 }
