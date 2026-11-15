@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DHCP Storms Crash Switch? Set Rate‑Limit on Untrusted Ports",
   "Mini Switch Crash? Enable PortFast, BPDU Guard & Recovery Timer",
   "Avoid manual port restores: set errdisable recovery timer",
   "802.1X auth failures: isolate devices with Auth-Fail VLAN",
@@ -100,7 +99,8 @@
   "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links",
   "Static SNMP Communities Leak Data – Automate v3 User Rotation",
   "Storage VLAN Packet Loss: Enable 9000 MTU End to End",
-  "Multicast Storm Control Breaks Factory Feeds: Set Action Trap First"
+  "Multicast Storm Control Breaks Factory Feeds: Set Action Trap First",
+  "Emergency Cable Tracing Slows Recovery – Enforce Port Labels"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7458,6 +7458,37 @@
    "ig_id": "17882884983548378",
    "file_id": "BAACAgQAAxkDAAIFgmr5odFQjczLJnsONdmL0nZkjTrzAAKfHgACEofRU2YcYt_n5wTaPQQ",
    "message_id": 1410
+  },
+  "a656431b": {
+   "title": "Emergency Cable Tracing Slows Recovery – Enforce Port Labels",
+   "description": "Never waste emergency downtime manually tracing cables across crowded server racks. Standardize patch panel and switch port labeling to isolate physical link failures in seconds.\n\n#Shorts #NetworkCabling #NetworkEngineering #SysAdmin #DataCenter #ITInfrastructure",
+   "tags": [
+    "NetworkCabling",
+    "NetworkEngineering",
+    "SysAdmin",
+    "DataCenter",
+    "ITInfrastructure",
+    "Shorts"
+   ],
+   "instagram_caption": "Still manually tracing patch cords in an outage? 🚫 Enforce ANSI TIA-606 structured labeling on every patch panel and switch port. Map panel IDs directly to switch interface numbers in your management sheets—clear labels cut troubleshooting time from hours to seconds. \n\nWhich of these have you hit in production? Drop a comment or save to keep this in your toolkit. \n\n#NetworkCabling #SysAdmin #DataCenter #ITInfrastructure #Shorts",
+   "linkedin_caption": "Emergency cable tracing slows recovery. Enforce port labels to avoid manual tracing across crowded racks. Standardize patch panel and switch port labeling to isolate link failures in seconds. What's your biggest challenge with cable tracing?\n\n——— Türkçe ———\n\nAcil kablo izleme toparlanmayı yavaşlatıyor. Port etiketlerini zorunlu kılın, yoğun sunucu raflarında kabloları elle izlemekten kaçının. Patch panel ve switch port labeling’i standardize ederek link failures'ı saniyeler içinde izole edin. Kablo izleme konusunda en büyük zorluğunuz nedir?\n\n#NetworkCabling #NetworkEngineering #SysAdmin",
+   "status": "yt_failed",
+   "hook": "Stop hand-tracing patch cords during critical core network outages.",
+   "duration_seconds": 31.8,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18115496159151378"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18115496159151378",
+   "file_id": "BAACAgQAAxkDAAIFhmr5vSuWY99CWTSGt37xxIxa4LdVAALHHgACEofRU4HVPfHhIZaBPQQ",
+   "message_id": 1414
   }
  }
 }
