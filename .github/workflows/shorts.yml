@@ -96,11 +96,11 @@ jobs:
             if [[ -z "${!name:-}" ]]; then missing+=("$name"); fi
           done
           if (( ${#missing[@]} > 0 )); then
-            printf '::error::YouTube yayını engellendi. Eksik GitHub Secrets: %s\\n' "${missing[*]}"
+            printf '::error::YouTube yayını engellendi. Eksik GitHub Secrets: %s\n' "${missing[*]}"
             {
               echo "## YouTube yayını başlatılamadı"
               echo "Repository Settings > Secrets and variables > Actions bölümüne ekleyin:"
-              for name in "${missing[@]}"; do printf -- '- `%s`\\n' "$name"; done
+              for name in "${missing[@]}"; do printf -- '- `%s`\n' "$name"; done
             } >> "$GITHUB_STEP_SUMMARY"
             exit 1
           fi
