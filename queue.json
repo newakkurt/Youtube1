@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Switch reload drops static IP devices – Save DHCP snooping binding DB",
   "DHCP Storms? Set Rate‑Limit on Untrusted Ports Only",
   "Stop breach risk: Blackhole VLAN + shutdown for unused ports",
   "DHCP Storms Crash Switch? Set Rate‑Limit on Untrusted Ports",
@@ -100,7 +99,8 @@
   "WAN MTU Fragmentation Slowing Traffic? Align MTU & Enable PMTU",
   "Source Routing Hijacks: Disable Globally with Cisco, Juniper, Arista",
   "Prevent Err‑Disable Loops: Enable PortFast + BPDU Guard Recovery",
-  "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links"
+  "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links",
+  "Static SNMP Communities Leak Data – Automate v3 User Rotation"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7365,6 +7365,37 @@
    "ig_id": "18130322965920511",
    "file_id": "BAACAgQAAxkDAAIFdmr5IX29bUWZI2Yrnf3m0AiNGs3BAAILHgACEofJU3VjoHWs4kUaPQQ",
    "message_id": 1398
+  },
+  "f54c115f": {
+   "title": "Static SNMP Communities Leak Data – Automate v3 User Rotation",
+   "description": "Keeping SNMP community strings static leaves your network exposed. Use automated scripts to create v3 users, rotate passwords, and retire old credentials safely.\n\n#Shorts #SNMPRotation #NetworkSecurity #Automation #CyberDefense #SysAdmin",
+   "tags": [
+    "SNMPRotation",
+    "NetworkSecurity",
+    "Automation",
+    "CyberDefense",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Static SNMP community strings? Time to retire them.\n\nCreate a v3 SNMP user with SHA authentication and AES‑256 privacy. Automate password rotation, backup the config before deleting the old credentials, and keep SNMP access enabled until the new v3 user is verified live.\n\nHave you made the switch to SNMP v3 in production? Let me know in the comments or share this with your team.\n\n#SNMPRotation #NetworkSecurity #Automation #CyberDefense #SysAdmin",
+   "linkedin_caption": "Static SNMP community strings leave your network exposed. Learn how to automate v3 user creation, rotate passwords, and retire old credentials safely. Protect your infrastructure with simple scripts. How are you handling SNMP credential rotation?\n\n——— Türkçe ———\n\nStatik SNMP community stringleri ağınızı savunmasız bırakıyor. v3 kullanıcı oluşturmayı otomatikleştirmek, parolaları döndürmek ve eski kimlik bilgilerini güvenli bir şekilde kaldırmak için betikleri kullanın. Altyapınızı koruyun. SNMP kimlik bilgisi döndürmeyi nasıl yönetiyorsunuz?\n\n#SNMPRotation #NetworkSecurity #Automation",
+   "status": "yt_failed",
+   "hook": "Stop using static SNMP community strings on critical devices.",
+   "duration_seconds": 25.98,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17927991312439552"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17927991312439552",
+   "file_id": "BAACAgQAAxkDAAIFemr5WgVUXB-OmwABdeRzdnQfVMkNjwAC9R0AAhKH0VOGz6auR6AbVj0E",
+   "message_id": 1402
   }
  }
 }
