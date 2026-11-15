@@ -2,101 +2,104 @@
  {
   "video_id": "-7WDLv1APHg",
   "title": "Why Sticky MAC Causes Err‑Disable and How to Repair It",
-  "views": 946
+  "views": 963
  },
  {
   "video_id": "hv8SS2TnXaI",
   "title": "Ansible ile Switch Konfigürasyonunda Riskleri Önceden Gör!",
-  "views": 934
+  "views": 943
  },
  {
   "video_id": "v40B-68wNRE",
   "title": "Why Your Network Might Drop Good Traffic: DAI & Empty DHCP Table",
-  "views": 907
+  "views": 917
  },
  {
   "video_id": "kQWa0c7fLmo",
   "title": "Why Your Switch Drops Good Traffic: DAI & Empty DHCP Snooping Table",
-  "views": 701
+  "views": 712
  },
  {
   "video_id": "FuVjGPWGPJU",
   "title": "Switch Güvenliğinde Bu DHCP Hatasını Yapmayın!",
-  "views": 626
+  "views": 634
  },
  {
   "video_id": "SvWTDWIN9Ss",
   "title": "Sticky MAC Triggers Err‑Disable: Why Ports Shut Down and How to Restore Them",
-  "views": 522
+  "views": 547
+ },
+ {
+  "video_id": "66QwOckHR1E",
+  "title": "Locking Down Trunk Ports with a Blackhole VLAN",
+  "views": 521,
+  "hook": "Leaving default VLAN 1 on trunks invites silent network takeover."
+ },
+ {
+  "video_id": "M12zlmT0ZPs",
+  "title": "How a 15 PPS DHCP Limit Protects Your Switch CPU",
+  "views": 447
  },
  {
   "video_id": "hKLL1QMTSeE",
   "title": "Sticky MAC ile Port Neden Err-Disable Olur? Çözümü Anlatıyoruz",
-  "views": 423
+  "views": 424
+ },
+ {
+  "video_id": "ElorNngXW4w",
+  "title": "How Default VLAN Settings Expose Your Entire Network",
+  "views": 368,
+  "hook": "Default switch settings leave a hidden backdoor straight into your core network."
  },
  {
   "video_id": "cMe1O_0Q2Do",
   "title": "Why Dynamic ARP Inspection Silently Kills Good Traffic",
-  "views": 315
+  "views": 326
  },
  {
   "video_id": "8ERt7O_5NGA",
   "title": "Why Sticky MAC Locks Your Port and How to Unlock It",
-  "views": 281
+  "views": 289
+ },
+ {
+  "video_id": "cL3ZzWe6u6I",
+  "title": "Why Keeping SNMPv2c Exposes Thousands of Devices to Attackers",
+  "views": 265,
+  "hook": "One SNMP string can expose every device you manage."
  },
  {
   "video_id": "OZGsFNlvSsg",
   "title": "How to Safely Configure Switches with Ansible’s Dry‑Run First",
-  "views": 257
+  "views": 261
  },
  {
   "video_id": "bwyeuRwiYR8",
   "title": "DHCP Snooping Açıkken Uplink ve Kullanıcı Portları Nasıl Ayarlanmalı?",
-  "views": 250
+  "views": 252
  },
  {
   "video_id": "aP7j14rJ70A",
   "title": "Why Every Device Needs a Central Syslog – Stop Guessing!",
-  "views": 233
+  "views": 243
  },
  {
   "video_id": "vMIite6UPHQ",
   "title": "Test Before You Deploy: Safe Switch Configuration in Seconds",
-  "views": 220
+  "views": 221
  },
  {
   "video_id": "MMeK6-z98Eo",
   "title": "When DAI Silently Drops Legit Traffic – The Hidden DHCP Snooping Trap",
-  "views": 216
+  "views": 212
  },
  {
   "video_id": "xKjobQma6z0",
   "title": "Why Sticky MAC Makes Your Switch Shut Down and How to Fix It",
-  "views": 199
+  "views": 202
  },
  {
   "video_id": "uEEIB4P4Ouc",
   "title": "How One Faulty NIC Can Crash Your Whole VLAN – Storm Control Tips",
-  "views": 186
- },
- {
-  "video_id": "IHfJ-GGJCzs",
-  "title": "The Hidden Rule: Trust Only Uplinks When DHCP Snooping Is On",
-  "views": 183
- },
- {
-  "video_id": "jT1h-uqVY_g",
-  "title": "The Hidden Reason Secure Switches Block Real Users",
-  "views": 176
- },
- {
-  "video_id": "rdU0004SToE",
-  "title": "Why Skipping Backups Before Automation Crashes Your Network",
-  "views": 151
- },
- {
-  "video_id": "-vEgMmpoAXM",
-  "title": "Dry‑Run First: Safer Switch Config with Ansible",
-  "views": 140
+  "views": 195
  }
 ]
