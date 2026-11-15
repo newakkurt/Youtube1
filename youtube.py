@@ -55,8 +55,39 @@ def upload(path, title, description, tags):
         "snippet": {"title": title[:100], "description": description[:4900], "tags": tags[:15], "categoryId": "28"},
         "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False},
     }
-    media = MediaFileUpload(str(path), mimetype="video/mp4", resumable=True)
-    return yt.videos().insert(part="snippet,status", body=body, media_body=media).execute()["id"]
+    media = MediaFileUpload(
+        str(path), mimetype="video/mp4", resumable=True, chunksize=8 * 1024 * 1024
+    )
+    request = yt.videos().insert(part="snippet,status", body=body, media_body=media)
+    response = None
+    while response is None:
+        progress, response = request.next_chunk(num_retries=5)
+        if progress:
+            print(f"YouTube yükleme: %{int(progress.progress() * 100)}", flush=True)
+
+    video_id = response.get("id")
+    if not video_id:
+        raise RuntimeError("YouTube API video ID döndürmedi; yükleme doğrulanamadı.")
+
+    verification = yt.videos().list(
+        part="status,processingDetails", id=video_id
+    ).execute().get("items") or []
+    if not verification:
+        raise RuntimeError(f"YouTube yükleme sonrası video doğrulanamadı: {video_id}")
+
+    video_status = verification[0].get("status", {})
+    upload_status = video_status.get("uploadStatus", "unknown")
+    processing = verification[0].get("processingDetails", {}).get(
+        "processingStatus", "unknown"
+    )
+    print(
+        f"YouTube yükleme doğrulandı: id={video_id}, "
+        f"uploadStatus={upload_status}, processing={processing}",
+        flush=True,
+    )
+    if upload_status == "failed":
+        raise RuntimeError(f"YouTube videoyu reddetti/işleyemedi: {video_id}")
+    return video_id
 
 
 def privacy(video_id):
