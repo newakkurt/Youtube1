@@ -5,7 +5,8 @@ on:
     - cron: "43 10 * * *"
     - cron: "11 14 * * *"
     - cron: "37 18 * * *"
-    - cron: "0 19 * * 0"
+    - cron: "0 16 * * 0" # Pazar 19:00 Türkiye: uzun video
+    - cron: "0 19 * * 0" # Pazar 22:00 Türkiye: haftalık rapor
 
   workflow_dispatch:
     inputs:
@@ -72,12 +73,41 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             M="${{ inputs.mode }}"
+          elif [ "${{ github.event.schedule }}" = "0 16 * * 0" ]; then
+            M="long"
           elif [ "${{ github.event.schedule }}" = "0 19 * * 0" ]; then
             M="report"
           else
             M="generate"
           fi
           echo "mode=$M" >> $GITHUB_OUTPUT
+
+      - name: YouTube secrets kontrolü
+        if: steps.mode.outputs.mode == 'generate' || steps.mode.outputs.mode == 'long' || steps.mode.outputs.mode == 'report' || steps.mode.outputs.mode == 'ytcheck'
+        shell: bash
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          set -euo pipefail
+          missing=()
+          for name in YT_CLIENT_ID YT_CLIENT_SECRET YT_REFRESH_TOKEN; do
+            if [[ -z "${!name:-}" ]]; then missing+=("$name"); fi
+          done
+          if (( ${#missing[@]} > 0 )); then
+            printf '::error::YouTube yayını engellendi. Eksik GitHub Secrets: %s\\n' "${missing[*]}"
+            {
+              echo "## YouTube yayını başlatılamadı"
+              echo "Repository Settings > Secrets and variables > Actions bölümüne ekleyin:"
+              for name in "${missing[@]}"; do printf -- '- `%s`\\n' "$name"; done
+            } >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          echo "YouTube secret adları mevcut; gizli değerler yazdırılmadı."
+
+      - name: Python sözdizimi kontrolü
+        run: python -m py_compile main.py youtube.py video_maker.py
 
       - name: Çalıştır
         run: python main.py ${{ steps.mode.outputs.mode }}
