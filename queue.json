@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "802.1X auth failures: isolate devices with Auth-Fail VLAN",
   "Git Exposing Switch Configs? Block Secrets with Pre-Commit Hooks",
   "Prevent DHCP Snooping DB Loss: Save to Flash or TFTP",
   "Encrypt WAC-AP traffic: Use CAPWAP over TLS",
@@ -100,7 +99,8 @@
   "Multicast Storm Control Breaks Factory Feeds: Set Action Trap First",
   "Emergency Cable Tracing Slows Recovery – Enforce Port Labels",
   "Manual CLI Edits Break Switches: Diff Golden Configs",
-  "Hardcoded Passwords in Python: Use Env Vars or Ansible Vault"
+  "Hardcoded Passwords in Python: Use Env Vars or Ansible Vault",
+  "Ports Stuck in Err-Disable? Configure Auto Recovery Timer"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7551,6 +7551,37 @@
    },
    "ig_id": "18012208091778744",
    "video_id": "fM9cg4Lhxjc"
+  },
+  "05ab08ab": {
+   "title": "Ports Stuck in Err-Disable? Configure Auto Recovery Timer",
+   "description": "Failing to configure an err-disable recovery timer forces engineers into unnecessary on-site manual port resets. Set an automatic recovery interval of 300 seconds to bring transient shutdowns back online automatically.\n\n#Shorts #ErrDisable #NetworkEngineering #CiscoCLI #Switching #NetworkSecurity",
+   "tags": [
+    "ErrDisable",
+    "NetworkEngineering",
+    "CiscoCLI",
+    "Switching",
+    "NetworkSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Still chasing err‑disabled ports? Without an auto‑recovery timer every tripped port stays dead until you manually reset it on‑site. Enable errdisable recovery all, set the interval to 300 seconds, and let transient glitches clear themselves. How often does this happen in your environment? #ErrDisable #NetworkEngineering #CiscoCLI #Switching #NetworkSecurity",
+   "linkedin_caption": "Failing to configure an err-disable recovery timer forces engineers into unnecessary on-site manual port resets. Set an automatic recovery interval of 300 seconds to bring transient shutdowns back online automatically. Do you configure this timer in your network?\n\n——— Türkçe ———\n\nErr-disable recovery timer yapılandırmamak, mühendisleri gereksiz on-site manual port reset işlemlerine mecbur bırakır. Transient shutdown durumlarını otomatik olarak tekrar online yapmak için 300 saniyelik bir automatic recovery interval belirleyin. Ağınızda bu timer'ı yapılandırıyor musunuz?\n\n#ErrDisable #NetworkEngineering #Switching",
+   "status": "published",
+   "hook": "Stop driving on-site just to manually reset an err-disabled switch port.",
+   "duration_seconds": 36.24,
+   "youtube": {
+    "status": "published",
+    "video_id": "mqzuuSVB_t0"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18609021790066637"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18609021790066637",
+   "video_id": "mqzuuSVB_t0"
   }
  }
 }
