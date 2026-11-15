@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Git Exposing Switch Configs? Block Secrets with Pre-Commit Hooks",
   "Prevent DHCP Snooping DB Loss: Save to Flash or TFTP",
   "Encrypt WAC-AP traffic: Use CAPWAP over TLS",
   "Printers stuck in unauthorized VLAN? Fix with MAB timers & fail‑open",
@@ -100,7 +99,8 @@
   "Emergency Cable Tracing Slows Recovery – Enforce Port Labels",
   "Manual CLI Edits Break Switches: Diff Golden Configs",
   "Hardcoded Passwords in Python: Use Env Vars or Ansible Vault",
-  "Ports Stuck in Err-Disable? Configure Auto Recovery Timer"
+  "Ports Stuck in Err-Disable? Configure Auto Recovery Timer",
+  "Broadcast Storm Freezes VLAN: Set Storm-Control Action"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7582,6 +7582,37 @@
    },
    "ig_id": "18609021790066637",
    "video_id": "mqzuuSVB_t0"
+  },
+  "cd3acd0c": {
+   "title": "Broadcast Storm Freezes VLAN: Set Storm-Control Action",
+   "description": "A single looped cable or misbehaving network interface card can flood an entire VLAN with broadcast packets. Enforce storm-control thresholds on access ports with trap or shutdown actions to protect network stability.\n\n#Shorts #stormcontrol #networking #cisco #networkengineer #switching",
+   "tags": [
+    "stormcontrol",
+    "networking",
+    "cisco",
+    "networkengineer",
+    "switching",
+    "Shorts"
+   ],
+   "instagram_caption": "Got a broadcast storm on your VLAN? Don’t let a single looped cable or faulty NIC flood your switch backplane in seconds. Secure every edge access port with a storm‑control broadcast threshold and set the action to trap or shutdown to isolate rogue hosts instantly. Have you ever had to shut down an access port to stop a storm? Tell me in the comments. #stormcontrol #networking #cisco #networkengineer #switching",
+   "linkedin_caption": "Prevent a broadcast storm that freezes a VLAN by configuring storm‑control action on your access ports. A looped cable or faulty NIC can flood your VLAN—set thresholds and choose trap or shutdown to keep the network stable. What’s your go‑to storm‑control strategy?\n\n——— Türkçe ———\n\nBroadcast storm’un VLAN’ı dondurmasını önlemek için erişim portlarınızda storm‑control eylemi yapılandırın. Döngü oluşturulmuş kablo veya kusurlu NIC VLAN’ınızı doldurabilir—eşiği ayarlayın ve trap veya shutdown seçerek ağınızı stabillaştırın. Storm‑control stratejinizi nasıl belirlersiniz?\n\n#Shorts #stormcontrol #networking",
+   "status": "published",
+   "hook": "Never leave edge access ports unprotected against sudden broadcast storms.",
+   "duration_seconds": 30.86,
+   "youtube": {
+    "status": "published",
+    "video_id": "rFWi7ZjCRGw"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17906828319603397"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17906828319603397",
+   "video_id": "rFWi7ZjCRGw"
   }
  }
 }
