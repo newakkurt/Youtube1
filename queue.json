@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Avoid manual port restores: set errdisable recovery timer",
   "802.1X auth failures: isolate devices with Auth-Fail VLAN",
   "Git Exposing Switch Configs? Block Secrets with Pre-Commit Hooks",
   "Prevent DHCP Snooping DB Loss: Save to Flash or TFTP",
@@ -100,7 +99,8 @@
   "Storage VLAN Packet Loss: Enable 9000 MTU End to End",
   "Multicast Storm Control Breaks Factory Feeds: Set Action Trap First",
   "Emergency Cable Tracing Slows Recovery – Enforce Port Labels",
-  "Manual CLI Edits Break Switches: Diff Golden Configs"
+  "Manual CLI Edits Break Switches: Diff Golden Configs",
+  "Hardcoded Passwords in Python: Use Env Vars or Ansible Vault"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7520,6 +7520,37 @@
    "ig_id": "18097085186480512",
    "file_id": "BAACAgQAAxkDAAIFimr5wtYEGuqVHKxtc3WMqLk3Gn-lAALOHgACEofRU5YYMRbBerDUPQQ",
    "message_id": 1418
+  },
+  "9f3736d1": {
+   "title": "Hardcoded Passwords in Python: Use Env Vars or Ansible Vault",
+   "description": "Hardcoding switch credentials directly inside Python automation scripts exposes your entire infrastructure. Protect your devices by loading secrets from environment variables or encrypting them with Ansible Vault.\n\n#Shorts #NetworkAutomation #Python #AnsibleVault #CyberSecurity #NetEng",
+   "tags": [
+    "NetworkAutomation",
+    "Python",
+    "AnsibleVault",
+    "CyberSecurity",
+    "NetEng",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop letting your switch creds live in plain text! Hardcoding switch credentials directly inside Python automation scripts exposes your entire infrastructure. Pull secrets from environment variables using os.environ instead of plaintext config, and for production playbooks, encrypt credentials with Ansible Vault so keys stay protected. Never store raw secrets in scripts; enforce env vars or encrypted vaults. Which approach do you use in production? Tell me in the comments! #NetworkAutomation #Python #AnsibleVault #CyberSecurity #NetEng",
+   "linkedin_caption": "Hardcoded passwords in Python scripts expose your network. Switch to Env Vars or Ansible Vault to keep secrets safe. Protect devices by loading credentials from the environment or encrypting them with Ansible Vault. Ready to secure your scripts?\n\n——— Türkçe ———\n\nPython skriptlerindeki hardcoded passwords, ağınızı açığa çıkarıyor. Env Vars veya Ansible Vault kullanarak sırlarınızı güvence altına alın. Cihazları korumak için kimlik bilgilerini ortamdan alın veya Ansible Vault ile şifreleyin. Sen betiklerinizin güvenliğini mi sağlamak istiyorsun?\n\n#Python #AnsibleVault #CyberSecurity",
+   "status": "published",
+   "hook": "Stop hardcoding switch credentials directly inside your Python automation scripts.",
+   "duration_seconds": 31.23,
+   "youtube": {
+    "status": "published",
+    "video_id": "fM9cg4Lhxjc"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18012208091778744"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18012208091778744",
+   "video_id": "fM9cg4Lhxjc"
   }
  }
 }
