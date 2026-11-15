@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Encrypt WAC-AP traffic: Use CAPWAP over TLS",
   "Printers stuck in unauthorized VLAN? Fix with MAB timers & fail‑open",
   "Stop auto-config pushes via cron or GitHub – enforce change-control",
   "Fiber Tx Cut Crashes STP: Enable UDLD Aggressive",
@@ -100,7 +99,8 @@
   "Hardcoded Passwords in Python: Use Env Vars or Ansible Vault",
   "Ports Stuck in Err-Disable? Configure Auto Recovery Timer",
   "Broadcast Storm Freezes VLAN: Set Storm-Control Action",
-  "EtherChannel Overloading One Link? Fix Load-Balancing"
+  "EtherChannel Overloading One Link? Fix Load-Balancing",
+  "Switch CPU Spiking from DHCP Storms? Cap Untrusted Ports at 15 pps"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7644,6 +7644,37 @@
    },
    "ig_id": "18019526357745639",
    "video_id": "-E_KoC8i-cg"
+  },
+  "a86bb165": {
+   "title": "Switch CPU Spiking from DHCP Storms? Cap Untrusted Ports at 15 pps",
+   "description": "Prevent rogue DHCP storms and starvation attacks from overwhelming your switch processor and address pool. Enforce snooping rate-limits on untrusted edge ports while leaving trunk uplinks unconstrained.\n\n#Shorts #DHCPSnooping #NetworkSecurity #CiscoCLI #NetworkEngineering #Switching",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkSecurity",
+    "CiscoCLI",
+    "NetworkEngineering",
+    "Switching",
+    "Shorts"
+   ],
+   "instagram_caption": "DHCP storm crashing your switch CPU? A malfunctioning host or deliberate starvation attack can flood DHCP discover frames and bring your CPU to a halt. Don’t run DHCP snooping without a rate limit. Configure ip dhcp snooping limit rate fifteen on access interfaces – it will err-disable during a storm. Cap untrusted edge ports at 15 pps, but keep trusted uplink trunks unlimited. Which of these have you hit in production? Tell me in the comments. #DHCPSnooping #NetworkSecurity #CiscoCLI #Switching",
+   "linkedin_caption": "CPU spikes on your switch can be caused by rogue DHCP storms that flood the processor and exhaust the address pool. By capping untrusted edge ports at 15 pps with snooping rate‑limits, you keep trunk uplinks free while protecting the network. How are you safeguarding your edge ports?\n\n——— Türkçe ———\n\nSwitch'inizde CPU dalgalanması, işlemciyi ve adres havuzunu dolduran rogue DHCP storm'larıyla tetiklenebilir. Güvenilmeyen kenar portlarını 15 pps ile sınırlayarak snooping rate‑limits uygular, trunk uplink'leri serbest bırakır ve ağı korursunuz. Kenar portlarınızı nasıl koruyorsunuz?\n\n#DHCPSnooping #NetworkSecurity #Switching",
+   "status": "published",
+   "hook": "Stop running DHCP snooping without setting a packet rate-limit on untrusted ports.",
+   "duration_seconds": 37.13,
+   "youtube": {
+    "status": "published",
+    "video_id": "eo-XRNENUHk"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18506262220101764"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18506262220101764",
+   "video_id": "eo-XRNENUHk"
   }
  }
 }
