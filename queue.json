@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DHCP Storms? Set Rate‑Limit on Untrusted Ports Only",
   "Stop breach risk: Blackhole VLAN + shutdown for unused ports",
   "DHCP Storms Crash Switch? Set Rate‑Limit on Untrusted Ports",
   "Mini Switch Crash? Enable PortFast, BPDU Guard & Recovery Timer",
@@ -100,7 +99,8 @@
   "Source Routing Hijacks: Disable Globally with Cisco, Juniper, Arista",
   "Prevent Err‑Disable Loops: Enable PortFast + BPDU Guard Recovery",
   "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links",
-  "Static SNMP Communities Leak Data – Automate v3 User Rotation"
+  "Static SNMP Communities Leak Data – Automate v3 User Rotation",
+  "Storage VLAN Packet Loss: Enable 9000 MTU End to End"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7396,6 +7396,37 @@
    "ig_id": "17927991312439552",
    "file_id": "BAACAgQAAxkDAAIFemr5WgVUXB-OmwABdeRzdnQfVMkNjwAC9R0AAhKH0VOGz6auR6AbVj0E",
    "message_id": 1402
+  },
+  "cc694f36": {
+   "title": "Storage VLAN Packet Loss: Enable 9000 MTU End to End",
+   "description": "Mismatched MTU between storage arrays and switches causes silent packet drops and degraded SAN throughput. Always enforce MTU 9000 end-to-end across every switch port on dedicated storage VLANs.\n\n#Shorts #JumboFrames #NetworkEngineering #StorageAreaNetwork #Cisco #DataCenter",
+   "tags": [
+    "JumboFrames",
+    "NetworkEngineering",
+    "StorageAreaNetwork",
+    "Cisco",
+    "DataCenter",
+    "Shorts"
+   ],
+   "instagram_caption": "Got silent packet drops in your SAN? \n\nNever enable jumbo frames on storage hosts without updating every switch port. If intermediate switches keep the default 1500 MTU, large SAN packets get silently dropped. Configure system jumbo MTU 9000 across all trunk links and access ports in the storage VLAN. Jumbo frame support requires end‑to‑end MTU 9000 or your storage fabric breaks.\n\nWhich of these have you hit in production? Tell me in the comments. \n#JumboFrames #StorageVLAN #NetworkEngineering #DataCenter #Cisco",
+   "linkedin_caption": "Storage VLAN packet loss is silent when MTU mismatches exist. The video shows how enforcing 9000 MTU end‑to‑end on every switch port in dedicated storage VLANs eliminates silent drops and restores SAN throughput. Are you enforcing 9000 MTU on your storage VLAN? #Shorts #JumboFrames #NetworkEngineering\n\n——— Türkçe ———\n\nStorage VLAN paket kaybı, MTU uyuşmazlıkları olduğunda sessiz olur. Video, 9000 MTU'nun tüm switch portlarında end-to-end uygulanmasının sessiz düşüşleri ortadan kaldırdığını ve yüksek SAN throughput'u güçlü geri kazandırdığını gösteriyor. 9000 MTU'yu saklama VLAN'ınızda zorunlu kılıyorsanız mı? #Shorts #JumboFrames #NetworkEngineering\n\n#Shorts #JumboFrames #NetworkEngineering",
+   "status": "yt_failed",
+   "hook": "Never enable jumbo frames on storage hosts without updating every switch port.",
+   "duration_seconds": 34.87,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18015929915762988"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18015929915762988",
+   "file_id": "BAACAgQAAxkDAAIFfmr5do1dTA8PbdI5ORJIqWhSB_ptAAItHgACEofRU9KgXIfZB_tBPQQ",
+   "message_id": 1406
   }
  }
 }
