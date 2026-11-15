@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent DHCP Snooping DB Loss: Save to Flash or TFTP",
   "Encrypt WAC-AP traffic: Use CAPWAP over TLS",
   "Printers stuck in unauthorized VLAN? Fix with MAB timers & fail‑open",
   "Stop auto-config pushes via cron or GitHub – enforce change-control",
@@ -100,7 +99,8 @@
   "Manual CLI Edits Break Switches: Diff Golden Configs",
   "Hardcoded Passwords in Python: Use Env Vars or Ansible Vault",
   "Ports Stuck in Err-Disable? Configure Auto Recovery Timer",
-  "Broadcast Storm Freezes VLAN: Set Storm-Control Action"
+  "Broadcast Storm Freezes VLAN: Set Storm-Control Action",
+  "EtherChannel Overloading One Link? Fix Load-Balancing"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7613,6 +7613,37 @@
    },
    "ig_id": "17906828319603397",
    "video_id": "rFWi7ZjCRGw"
+  },
+  "8b9338e1": {
+   "title": "EtherChannel Overloading One Link? Fix Load-Balancing",
+   "description": "Default MAC-based EtherChannel load-balancing bottlenecks routed networks by pushing packets through a single link. Switch your hashing algorithm to source-destination IP and port to spread traffic evenly.\n\n#Shorts #EtherChannel #Networking #CiscoSwitch #NetworkEngineering #Sysadmin",
+   "tags": [
+    "EtherChannel",
+    "Networking",
+    "CiscoSwitch",
+    "NetworkEngineering",
+    "Sysadmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Your EtherChannel is sending ALL traffic down a single link because of the default MAC hash. Switch from MAC-based load‑balancing—route‑based traffic shares the same gateway MACs, funneling every flow onto one port. Use src‑dst‑ip or add L4 TCP/UDP port hashes to spread sessions evenly across all bundled links.\n\nHave you hit this bottleneck in production? Drop your experience below or save & share if you’ve fixed it!\n\n#EtherChannel #Networking #CiscoSwitch #NetworkEngineering #Sysadmin",
+   "linkedin_caption": "EtherChannel overloading a single link? The default MAC‑based load balancing can bottleneck routed networks by sending packets through one path. Switch the hashing algorithm to source‑destination IP and port to spread traffic evenly. Are you ready to balance your traffic?\n\n——— Türkçe ———\n\nEtherChannel tek bir bağlantıyı mı yüklüyor? Varsayılan MAC‑tabanlı yük dengeleme, paketleri tek bir yol üzerinden göndererek yönlendirilmiş ağları tıkanmaya uğratabilir. Hashing algoritmasını source‑destination IP ve port'a değiştirerek trafiği eşit şekilde dağıtın. Trafiği dengelemeye hazır mısınız?\n\n#EtherChannel #Networking #CiscoSwitch",
+   "status": "published",
+   "hook": "Stop using default MAC-based load-balancing across your switch EtherChannel bundles.",
+   "duration_seconds": 34.59,
+   "youtube": {
+    "status": "published",
+    "video_id": "-E_KoC8i-cg"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18019526357745639"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18019526357745639",
+   "video_id": "-E_KoC8i-cg"
   }
  }
 }
