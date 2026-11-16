@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Idle VTY Sessions Lock Admin Access: Set Exec-Timeout",
   "IPv6 left enabled? Disable it to shrink attack surface",
   "Storm-Control Shutdowns: Set Thresholds Without Breaking Multicast",
   "Broadcast Storm Shutdown: Tune Storm-Control Thresholds Safely",
@@ -100,7 +99,8 @@
   "Neighbor Discovery Leaks? Disable LLDP & CDP on All Ports",
   "Stop CPU spikes from fake routes – enable TTL Security (GTSM)",
   "Stop Time Spoofing: Enable NTP Authentication with SHA‑256",
-  "Eliminate iBGP Full‑Mesh Overhead with Proper RR Cluster ID"
+  "Eliminate iBGP Full‑Mesh Overhead with Proper RR Cluster ID",
+  "Stop Aggressive MAB Timers – Set Safe Reauth and Fail‑Open VLAN"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7861,6 +7861,37 @@
    },
    "ig_id": "18049497545836810",
    "video_id": "19BhJbyV-t0"
+  },
+  "210ae0b2": {
+   "title": "Stop Aggressive MAB Timers – Set Safe Reauth and Fail‑Open VLAN",
+   "description": "Aggressive MAB reauthentication can repeatedly drop slow devices like printers into an unauthorized VLAN. Use moderate timers, a fail‑open quarantine VLAN, and active NAC monitoring to keep production running.\n\n#Shorts #MABTimers #NetworkSecurity #NAC #FortiNAC #ITOps",
+   "tags": [
+    "MABTimers",
+    "NetworkSecurity",
+    "NAC",
+    "FortiNAC",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever see a slow‑boot printer dropped from the network every hour? That’s the classic aggressive MAB timer pitfall. Set reauth to 12‑24 h, inactivity to 900 s, and define a fail‑open quarantine VLAN. Monitor RADIUS alerts so you’re notified when a device loses access. Gentle timers keep printers happy and your production steady. Have you hit this in production? Drop a comment below! #MABTimers #NetworkSecurity #NAC #FortiNAC #ITOps",
+   "linkedin_caption": "Aggressive MAB timers can repeatedly drop slow devices like printers into an unauthorized VLAN. By setting moderate re‑authentication intervals, using a fail‑open quarantine VLAN, and keeping NAC monitoring active, you can maintain production stability. How do you handle MAB timer settings in your network?\n\n——— Türkçe ———\n\nAgresif MAB zamanlayıcıları, yazıcı gibi yavaş cihazları yetkisiz bir VLAN’a sürekli düşürebilir. Orta seviyede yeniden kimlik doğrulama aralıkları ayarlayarak, fail‑open karantina VLAN’ı kullanarak ve NAC izlemeyi aktif tutarak üretim istikrarını koruyabilirsiniz. Ağınızda MAB zamanlayıcı ayarlarını nasıl yönetiyorsunuz?\n\n#MABTimers #NetworkSecurity #NAC",
+   "status": "published",
+   "hook": "Never set aggressive MAB timers on slow‑boot printers.",
+   "duration_seconds": 24.65,
+   "youtube": {
+    "status": "published",
+    "video_id": "tzOgMV03gMU"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18109083437263464"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18109083437263464",
+   "video_id": "tzOgMV03gMU"
   }
  }
 }
