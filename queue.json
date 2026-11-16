@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Fiber Tx Cut Crashes STP: Enable UDLD Aggressive",
   "Synchronize NTP sources – prevent event‑correlation chaos",
   "Ansible Playbooks Stop on Errors: Enable any_errors_fatal",
   "Primary TACACS+ down? Enable local fallback now",
@@ -100,7 +99,8 @@
   "EtherChannel Overloading One Link? Fix Load-Balancing",
   "Switch CPU Spiking from DHCP Storms? Cap Untrusted Ports at 15 pps",
   "NTP Time Spoofing Breaks Logs: Configure NTP Authentication",
-  "Fix STP Loops on Trunks: Pair Loop Guard and UDLD"
+  "Fix STP Loops on Trunks: Pair Loop Guard and UDLD",
+  "Neighbor Discovery Leaks? Disable LLDP & CDP on All Ports"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7737,6 +7737,37 @@
    },
    "ig_id": "18118454578834440",
    "video_id": "uobwZ2utPdk"
+  },
+  "ef5aeaa8": {
+   "title": "Neighbor Discovery Leaks? Disable LLDP & CDP on All Ports",
+   "description": "LLDP and CDP can expose your network map to any attached device. Disable them globally or per-port to eliminate discovery leaks.\n\n#Shorts #DisableLLDP #NetworkSecurity #Cisco #Cybersecurity #ITOps",
+   "tags": [
+    "DisableLLDP",
+    "NetworkSecurity",
+    "Cisco",
+    "Cybersecurity",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop leaking your network topology with one simple step. Leaving LLDP or CDP enabled on access ports exposes your map to any device. On Cisco, disable them globally with 'no lldp run' and 'no cdp run', or target specific ports with 'no lldp transmit' and 'no cdp enable'. Never leave discovery protocols on any user‑facing interface. Which of these have you hit in production? Tell me in the comments. #LLDP #CDP #NetworkSecurity #Cisco #Cybersecurity",
+   "linkedin_caption": "LLDP and CDP can expose your network map to any attached device. In this short, I show why you should disable them globally or per‑port to stop discovery leaks and protect your infrastructure. What’s your approach to securing neighbor discovery?\n\n——— Türkçe ———\n\nLLDP ve CDP, bağlı cihazların ağ haritanızı görmesine neden olabilir. Bu kısa videoda, keşif sızıntılarını önlemek için bunları global ya da port bazında devre dışı bırakmanız gerektiğini anlatıyorum. Komşu keşfini güvenli tutmak için siz nasıl bir yol izliyorsunuz?\n\n#DisableLLDP #NetworkSecurity #Cisco",
+   "status": "published",
+   "hook": "Leaving LLDP or CDP enabled on access ports leaks topology.",
+   "duration_seconds": 24.18,
+   "youtube": {
+    "status": "published",
+    "video_id": "kialM4LMOCU"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18354277078253796"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18354277078253796",
+   "video_id": "kialM4LMOCU"
   }
  }
 }
