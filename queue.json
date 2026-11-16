@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop auto-config pushes via cron or GitHub – enforce change-control",
   "Fiber Tx Cut Crashes STP: Enable UDLD Aggressive",
   "Synchronize NTP sources – prevent event‑correlation chaos",
   "Ansible Playbooks Stop on Errors: Enable any_errors_fatal",
@@ -100,7 +99,8 @@
   "Broadcast Storm Freezes VLAN: Set Storm-Control Action",
   "EtherChannel Overloading One Link? Fix Load-Balancing",
   "Switch CPU Spiking from DHCP Storms? Cap Untrusted Ports at 15 pps",
-  "NTP Time Spoofing Breaks Logs: Configure NTP Authentication"
+  "NTP Time Spoofing Breaks Logs: Configure NTP Authentication",
+  "Fix STP Loops on Trunks: Pair Loop Guard and UDLD"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7706,6 +7706,37 @@
    },
    "ig_id": "18153417439548330",
    "video_id": "mJxnyDdT7lA"
+  },
+  "edc21d63": {
+   "title": "Fix STP Loops on Trunks: Pair Loop Guard and UDLD",
+   "description": "Relying on UDLD alone leaves your switch trunks vulnerable to unidirectional loops when BPDU processes stall. Combine UDLD with Loop Guard on Cisco trunks to protect against both physical fiber faults and software STP failures.\n\n#Shorts #SpanningTree #NetworkEngineering #CiscoSwitching #NetworkSecurity #SysAdmin",
+   "tags": [
+    "SpanningTree",
+    "NetworkEngineering",
+    "CiscoSwitching",
+    "NetworkSecurity",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Stuck in an STP loop? Don’t let a single failure bring down your trunks. \n\nRelying on UDLD alone leaves your switch trunks vulnerable to unidirectional loops when BPDU processes stall. Combine UDLD for physical fiber breaks with Loop Guard to catch missing BPDUs on both fiber and copper trunks, moving ports into a loop‑inconsistent state.\n\nWhich scenario have you seen in production? Drop a comment below.\n\n#SpanningTree #UDLD #LoopGuard #CiscoSwitching #NetworkSecurity",
+   "linkedin_caption": "Discover how pairing Loop Guard with UDLD on Cisco trunks shields your network from unidirectional loops caused by stalled BPDU processing and physical fiber issues. Strengthen both hardware and software protection. How do you secure your trunks?\n\n——— Türkçe ———\n\nLoop Guard ve UDLD'yi Cisco trunk’larınızda birleştirerek BPDU işleme durduğunda oluşan tek yönlü döngülere ve fiber hatalarına karşı koruma sağlayın. Hem donanım hem yazılım seviyesinde güvenliği artırın. Trunk’larınızı nasıl güvence altına alıyorsunuz?\n\n#SpanningTree #NetworkEngineering #CiscoSwitching",
+   "status": "published",
+   "hook": "Never rely on UDLD alone to prevent STP switching loops.",
+   "duration_seconds": 27.7,
+   "youtube": {
+    "status": "published",
+    "video_id": "uobwZ2utPdk"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18118454578834440"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18118454578834440",
+   "video_id": "uobwZ2utPdk"
   }
  }
 }
