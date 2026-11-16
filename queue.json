@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Ansible Playbooks Stop on Errors: Enable any_errors_fatal",
   "Primary TACACS+ down? Enable local fallback now",
   "Idle VTY Sessions Lock Admin Access: Set Exec-Timeout",
   "IPv6 left enabled? Disable it to shrink attack surface",
@@ -100,7 +99,8 @@
   "NTP Time Spoofing Breaks Logs: Configure NTP Authentication",
   "Fix STP Loops on Trunks: Pair Loop Guard and UDLD",
   "Neighbor Discovery Leaks? Disable LLDP & CDP on All Ports",
-  "Stop CPU spikes from fake routes – enable TTL Security (GTSM)"
+  "Stop CPU spikes from fake routes – enable TTL Security (GTSM)",
+  "Stop Time Spoofing: Enable NTP Authentication with SHA‑256"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7799,6 +7799,37 @@
    },
    "ig_id": "18117112078843541",
    "video_id": "MkxJNpRlrIM"
+  },
+  "604353cc": {
+   "title": "Stop Time Spoofing: Enable NTP Authentication with SHA‑256",
+   "description": "Unauthorized NTP servers can inject false timestamps, breaking logs and security controls. Learn the exact commands to set up matching SHA‑256 keys on routers and NTP servers to block time spoofing.\n\n#Shorts #NTPauth #NetworkSecurity #Cybersecurity #NTP #TimeSpoofing",
+   "tags": [
+    "NTPauth",
+    "NetworkSecurity",
+    "Cybersecurity",
+    "NTP",
+    "TimeSpoofing",
+    "Shorts"
+   ],
+   "instagram_caption": "Think your network clock is safe? Think again. Unauthorized NTP servers can inject false timestamps, breaking logs and security controls. The fix? Create a shared SHA‑256 key, configure your NTP server and devices with key ID 1, then enable authentication everywhere. Have you enabled NTP authentication across all your gear? Drop a comment or share this with your team. #NTPauth #NetworkSecurity #Cybersecurity #TimeSpoofing #NTP",
+   "linkedin_caption": "Stop Time Spoofing: Enable NTP Authentication with SHA‑256. Unauthorized NTP servers can inject false timestamps, breaking logs and security controls. Learn how to set matching SHA‑256 keys on routers and NTP servers. Got any tips?\n\n——— Türkçe ———\n\nTime Spoofing’i Durdurun: SHA‑256 ile NTP Authentication etkinleştirin. Yetkisiz NTP sunucuları sahte zaman damgaları enjekte ederek kayıtları ve güvenlik kontrollerini bozar. Router ve NTP sunucularında eşleşen SHA‑256 anahtarları nasıl kurulur, öğrenin. Herhangi bir ipucu var mı?\n\n#NTPauth #NetworkSecurity #Cybersecurity",
+   "status": "published",
+   "hook": "Never trust NTP without authentication; rogue servers can corrupt your clocks.",
+   "duration_seconds": 35.26,
+   "youtube": {
+    "status": "published",
+    "video_id": "pC05smwUGOI"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18083831486369478"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18083831486369478",
+   "video_id": "pC05smwUGOI"
   }
  }
 }
