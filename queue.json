@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Printers stuck in unauthorized VLAN? Fix with MAB timers & fail‑open",
   "Stop auto-config pushes via cron or GitHub – enforce change-control",
   "Fiber Tx Cut Crashes STP: Enable UDLD Aggressive",
   "Synchronize NTP sources – prevent event‑correlation chaos",
@@ -100,7 +99,8 @@
   "Ports Stuck in Err-Disable? Configure Auto Recovery Timer",
   "Broadcast Storm Freezes VLAN: Set Storm-Control Action",
   "EtherChannel Overloading One Link? Fix Load-Balancing",
-  "Switch CPU Spiking from DHCP Storms? Cap Untrusted Ports at 15 pps"
+  "Switch CPU Spiking from DHCP Storms? Cap Untrusted Ports at 15 pps",
+  "NTP Time Spoofing Breaks Logs: Configure NTP Authentication"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7675,6 +7675,37 @@
    },
    "ig_id": "18506262220101764",
    "video_id": "eo-XRNENUHk"
+  },
+  "864eacfe": {
+   "title": "NTP Time Spoofing Breaks Logs: Configure NTP Authentication",
+   "description": "Unauthenticated NTP leaves switches and firewalls vulnerable to malicious time spoofing and replay attacks. Enforce trusted NTP authentication keys across all network devices to keep logging and TLS validation intact.\n\n#Shorts #NTPAuthentication #NetworkSecurity #SysAdmin #Cisco #CyberSecurity",
+   "tags": [
+    "NTPAuthentication",
+    "NetworkSecurity",
+    "SysAdmin",
+    "Cisco",
+    "CyberSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Don’t let fake time ruin your logs! Never accept plain NTP packets across your core – attackers can inject forged timestamps, silently invalidating security certificates and scrambling forensic event logs. Enforce NTP authentication with trusted keys and configure access groups to restrict source peers. Cryptographically authenticate your time sources so rogue NTP servers can’t desynchronize your network and break TLS validation. Which NTP auth challenges have you faced? Drop a comment or share this reel. #NTPAuthentication #NetworkSecurity #SysAdmin #Cisco #CyberSecurity",
+   "linkedin_caption": "Unauthenticated NTP leaves switches and firewalls open to time‑spoofing and replay attacks, compromising logs and TLS validation. Enforce trusted NTP authentication keys on every device to protect your network integrity. How are you securing NTP in your environment?\n\n——— Türkçe ———\n\nKimlik doğrulanmamış NTP, switch ve firewall'ları zaman sahteciliği ve tekrar saldırılarına açık bırakır, logları ve TLS doğrulamasını tehlikeye atar. Tüm cihazlarda güvenilir NTP authentication anahtarlarını zorlayarak ağ bütünlüğünüzü koruyun. Ortamınızda NTP'yi nasıl güvenli hale getiriyorsunuz?\n\n#NTPAuthentication #NetworkSecurity #CyberSecurity",
+   "status": "published",
+   "hook": "Never accept plain NTP packets across your core infrastructure.",
+   "duration_seconds": 29.36,
+   "youtube": {
+    "status": "published",
+    "video_id": "mJxnyDdT7lA"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18153417439548330"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18153417439548330",
+   "video_id": "mJxnyDdT7lA"
   }
  }
 }
