@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Primary TACACS+ down? Enable local fallback now",
   "Idle VTY Sessions Lock Admin Access: Set Exec-Timeout",
   "IPv6 left enabled? Disable it to shrink attack surface",
   "Storm-Control Shutdowns: Set Thresholds Without Breaking Multicast",
@@ -100,7 +99,8 @@
   "Fix STP Loops on Trunks: Pair Loop Guard and UDLD",
   "Neighbor Discovery Leaks? Disable LLDP & CDP on All Ports",
   "Stop CPU spikes from fake routes – enable TTL Security (GTSM)",
-  "Stop Time Spoofing: Enable NTP Authentication with SHA‑256"
+  "Stop Time Spoofing: Enable NTP Authentication with SHA‑256",
+  "Eliminate iBGP Full‑Mesh Overhead with Proper RR Cluster ID"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7830,6 +7830,37 @@
    },
    "ig_id": "18083831486369478",
    "video_id": "pC05smwUGOI"
+  },
+  "e712df25": {
+   "title": "Eliminate iBGP Full‑Mesh Overhead with Proper RR Cluster ID",
+   "description": "Learn how to replace costly iBGP full‑mesh with Route Reflectors while keeping redundancy intact. We'll show the exact cluster‑ID steps and client setup you need.\n\n#Shorts #BGPRouteReflector #NetworkEngineering #BGP #Routing #CyberSecurity",
+   "tags": [
+    "BGPRouteReflector",
+    "NetworkEngineering",
+    "BGP",
+    "Routing",
+    "CyberSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop building a full‑mesh iBGP—it's time to reflect. 🚫📡 Use a Route Reflector, give each RR a unique cluster‑ID, and set up proper client peers for redundancy. Double‑check cluster‑IDs and client relationships to keep the iBGP stable.\n\nWhich of these pitfalls have you encountered in production? Drop a comment below or save this for your next rollout. #BGP #RouteReflector #NetworkEngineering #CyberSecurity",
+   "linkedin_caption": "Eliminate iBGP full‑mesh overhead with a proper RR Cluster ID. Learn how to replace costly iBGP with Route Reflectors while keeping redundancy intact. We’ll walk through cluster‑ID steps and client setup you need. Ready to simplify your BGP setup?\n\n——— Türkçe ———\n\niBGP full‑mesh aşırı yükünü uygun bir RR Cluster ID ile ortadan kaldırın. Maliyetli iBGP'yi Route Reflectors ile değiştirirken yedekliliği sağlamayı öğrenin. Gerekli cluster‑ID adımlarını ve client kurulumunu adım adım göstereceğiz. BGP kurulumunuzu basitleştirmeye hazır mısınız?\n\n#BGPRouteReflector #NetworkEngineering #CyberSecurity",
+   "status": "published",
+   "hook": "Stop building a full‑mesh iBGP – use a Route Reflector.",
+   "duration_seconds": 29.53,
+   "youtube": {
+    "status": "published",
+    "video_id": "19BhJbyV-t0"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18049497545836810"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18049497545836810",
+   "video_id": "19BhJbyV-t0"
   }
  }
 }
