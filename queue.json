@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Synchronize NTP sources – prevent event‑correlation chaos",
   "Ansible Playbooks Stop on Errors: Enable any_errors_fatal",
   "Primary TACACS+ down? Enable local fallback now",
   "Idle VTY Sessions Lock Admin Access: Set Exec-Timeout",
@@ -100,7 +99,8 @@
   "Switch CPU Spiking from DHCP Storms? Cap Untrusted Ports at 15 pps",
   "NTP Time Spoofing Breaks Logs: Configure NTP Authentication",
   "Fix STP Loops on Trunks: Pair Loop Guard and UDLD",
-  "Neighbor Discovery Leaks? Disable LLDP & CDP on All Ports"
+  "Neighbor Discovery Leaks? Disable LLDP & CDP on All Ports",
+  "Stop CPU spikes from fake routes – enable TTL Security (GTSM)"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7768,6 +7768,37 @@
    },
    "ig_id": "18354277078253796",
    "video_id": "kialM4LMOCU"
+  },
+  "46b7a5b8": {
+   "title": "Stop CPU spikes from fake routes – enable TTL Security (GTSM)",
+   "description": "Fake routing packets from non‑adjacent devices can max out router CPUs. Enabling TTL Security (GTSM) on OSPF, BGP, and EIGRP blocks those attacks.\n\n#Shorts #TTLsecurity #NetworkSecurity #Routing #Cisco #SysAdmin",
+   "tags": [
+    "TTLsecurity",
+    "NetworkSecurity",
+    "Routing",
+    "Cisco",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "CPU spikes up to 90% from rogue routing packets? Stop them with TTL security. Apply `ip ospf ttl-security hops 255` and the equivalent for BGP/EIGRP on direct neighbors to block fake routes before they max out your router. Have you encountered this in production? Drop a comment. #TTLsecurity #NetworkSecurity #Cisco #Routing #SysAdmin",
+   "linkedin_caption": "Fake routing packets from non-adjacent devices can max out router CPUs. Stop CPU spikes from fake routes by enabling TTL Security (GTSM). It effectively blocks those attacks on OSPF, BGP, and EIGRP. Do you enable TTL Security (GTSM) on your routers?\n\n——— Türkçe ———\n\nKomşu olmayan cihazlardan gelen sahte routing paketleri router CPU'larını tüketebilir. TTL Security (GTSM) özelliğini açarak sahte rotalardan kaynaklanan CPU artışlarını durdurun. OSPF, BGP ve EIGRP üzerindeki bu saldırıları engeller. Router'larınızda TTL Security (GTSM) etkinleştiriyor musunuz?\n\n#TTLsecurity #NetworkSecurity #Routing",
+   "status": "published",
+   "hook": "Stop CPU spikes up to 90% from rogue routing packets.",
+   "duration_seconds": 26.74,
+   "youtube": {
+    "status": "published",
+    "video_id": "MkxJNpRlrIM"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18117112078843541"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18117112078843541",
+   "video_id": "MkxJNpRlrIM"
   }
  }
 }
