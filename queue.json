@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Broadcast Storm Shutdown: Tune Storm-Control Thresholds Safely",
   "Secure DHCP offers: trust only uplink ports with DHCP snooping",
   "SNMP default community leaks topology – lock down with ACL",
   "Never Skip UPS Battery Tests – Ensure 10‑Second Switchover",
@@ -100,7 +99,8 @@
   "Eliminate iBGP Full‑Mesh Overhead with Proper RR Cluster ID",
   "Stop Aggressive MAB Timers – Set Safe Reauth and Fail‑Open VLAN",
   "Failover Drill Missed? Schedule Off‑Hours Tests for SD‑WAN",
-  "Trusted Uplink DHCP Rate‑Limit Blocks Servers – Disable It"
+  "Trusted Uplink DHCP Rate‑Limit Blocks Servers – Disable It",
+  "Broadcast Storm Crashing VLAN? Set Storm-Control Trap/Shutdown"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7954,6 +7954,37 @@
    },
    "ig_id": "17979208902150550",
    "video_id": "VzFbOmje2DE"
+  },
+  "0dd16342": {
+   "title": "Broadcast Storm Crashing VLAN? Set Storm-Control Trap/Shutdown",
+   "description": "A broadcast storm caused by a loop or bad NIC can cripple an entire VLAN. Set storm‑control thresholds on user ports and pick trap or shutdown to keep your network safe.\n\n#Shorts #StormControl #NetworkEngineering #Cybersecurity #ITInfrastructure #SwitchConfig",
+   "tags": [
+    "StormControl",
+    "NetworkEngineering",
+    "Cybersecurity",
+    "ITInfrastructure",
+    "SwitchConfig",
+    "Shorts"
+   ],
+   "instagram_caption": "⚡️ Stop a single loop from taking down your entire VLAN! Configure storm‑control on every access port, set a safe broadcast rate, and pick trap or shutdown. Use trap to alert, shutdown to block the storm—protect every VLAN. Have you enabled storm‑control on all access ports? Let me know! #StormControl #NetworkEngineering #Cybersecurity #ITInfrastructure #SwitchConfig",
+   "linkedin_caption": "Broadcast storms from a loop or a faulty NIC can bring down an entire VLAN. By configuring storm‑control thresholds on user ports and choosing trap or shutdown, you protect your network. How do you handle storm control in your designs?\n\n——— Türkçe ———\n\nBir döngü veya arızalı NIC nedeniyle oluşan broadcast storm, tüm VLAN’ı devre dışı bırakabilir. Kullanıcı portlarında storm‑control eşiklerini ayarlayıp trap veya shutdown seçerek ağınızı koruyabilirsiniz. Tasarımlarınızda storm control’u nasıl yönetiyorsunuz?\n\n#StormControl #NetworkEngineering #ITInfrastructure",
+   "status": "published",
+   "hook": "Never let a loop bring your whole VLAN down.",
+   "duration_seconds": 21.24,
+   "youtube": {
+    "status": "published",
+    "video_id": "3x1KC0795Kk"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18118684598025118"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18118684598025118",
+   "video_id": "3x1KC0795Kk"
   }
  }
 }
