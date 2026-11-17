@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "IPv6 left enabled? Disable it to shrink attack surface",
   "Storm-Control Shutdowns: Set Thresholds Without Breaking Multicast",
   "Broadcast Storm Shutdown: Tune Storm-Control Thresholds Safely",
   "Secure DHCP offers: trust only uplink ports with DHCP snooping",
@@ -100,7 +99,8 @@
   "Stop CPU spikes from fake routes – enable TTL Security (GTSM)",
   "Stop Time Spoofing: Enable NTP Authentication with SHA‑256",
   "Eliminate iBGP Full‑Mesh Overhead with Proper RR Cluster ID",
-  "Stop Aggressive MAB Timers – Set Safe Reauth and Fail‑Open VLAN"
+  "Stop Aggressive MAB Timers – Set Safe Reauth and Fail‑Open VLAN",
+  "Failover Drill Missed? Schedule Off‑Hours Tests for SD‑WAN"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7892,6 +7892,37 @@
    },
    "ig_id": "18109083437263464",
    "video_id": "tzOgMV03gMU"
+  },
+  "8a37d4b2": {
+   "title": "Failover Drill Missed? Schedule Off‑Hours Tests for SD‑WAN",
+   "description": "Periodic failover drills keep your SD‑WAN resilient. Schedule them off‑peak and verify traffic automatically shifts to backup links.\n\n#Shorts #FailoverDrill #NetworkEngineering #WAN #SDWAN #Reliability",
+   "tags": [
+    "FailoverDrill",
+    "NetworkEngineering",
+    "WAN",
+    "SDWAN",
+    "Reliability",
+    "Shorts"
+   ],
+   "instagram_caption": "Think backup links are always ready? Think again.\n\nNever assume backup links will work during a real outage. Configure a scheduled failover drill with your SD‑WAN orchestrator, run it off‑hours, and verify traffic reroutes automatically. Skip the test? Your network may not.\n\nWhen was your last off‑peak failover drill? Share below or save for later.\n\n#FailoverDrill #SDWAN #NetworkResilience #OffPeakTesting #Reliability",
+   "linkedin_caption": "Failover Drill Missed? Schedule Off‑Hours Tests for SD‑WAN. Periodic failover drills keep your SD‑WAN resilient. Schedule them off‑peak and verify traffic automatically shifts to backup links. Do you schedule your failover drills?\n\n——— Türkçe ———\n\nFailover Drill Missed? Schedule Off‑Hours Tests for SD‑WAN. Periyodik failover testleri SD‑WAN'ınızı dayanıklı tutar. Onları off‑peak zamanlarda planlayın ve trafiğin otomatik olarak yedek linklere kaydığını doğrulayın. Siz failover testlerini zamanlıyor musunuz?\n\n#FailoverDrill #NetworkEngineering #Reliability",
+   "status": "published",
+   "hook": "Never assume backup links will work during a real outage.",
+   "duration_seconds": 22.2,
+   "youtube": {
+    "status": "published",
+    "video_id": "WwkEZsQ3Lsk"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17999047038069875"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17999047038069875",
+   "video_id": "WwkEZsQ3Lsk"
   }
  }
 }
