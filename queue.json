@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Failed 802.1X Auth Devices Stay Connected? Use an Auth‑Fail VLAN",
   "TFTP Leaks Config Secrets: Switch to SCP and SFTP",
   "Rogue Switch Steals Root Bridge: Enforce BPDU Guard Err-Disable",
   "RADIUS outage: configure fail-open/close to keep ports up",
@@ -100,7 +99,8 @@
   "Broadcast Storm Crashing VLAN? Set Storm-Control Trap/Shutdown",
   "Enable Guest Wi‑Fi Client Isolation to Stop Traffic Snooping",
   "Block Time Spoofing by Enabling NTP Authentication",
-  "Quarantine 802.1X Failures with an Auth‑Fail VLAN"
+  "Quarantine 802.1X Failures with an Auth‑Fail VLAN",
+  "Unused Switch Ports? Move to Blackhole VLAN and Shutdown"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8078,6 +8078,37 @@
    },
    "ig_id": "18106443731381321",
    "video_id": "2ZDpIVPEL90"
+  },
+  "69c33150": {
+   "title": "Unused Switch Ports? Move to Blackhole VLAN and Shutdown",
+   "description": "Learn how to secure unused switch ports by moving them to a non‑routed blackhole VLAN and shutting them down. This quick guide shows the exact commands and the essential rule to keep your network safe.\n\n#Shorts #blackholeVLAN #networksecurity #cisco #switchhardening #infosec",
+   "tags": [
+    "blackholeVLAN",
+    "networksecurity",
+    "cisco",
+    "switchhardening",
+    "infosec",
+    "Shorts"
+   ],
+   "instagram_caption": "Don’t leave idle ports as open doors—assign them to a blackhole VLAN, e.g. `switchport access vlan 999`, then `shutdown`. Keep VLAN 999 unrouted (no SVI or gateway) and keep trunk ports off VLAN 1. Have you hardened this in production? Drop a comment below. #blackholeVLAN #networksecurity #switchhardening #infosec",
+   "linkedin_caption": "Unused Switch Ports? Move to Blackhole VLAN and Shutdown. Secure your network by isolating unused switch ports into a non‑routed Blackhole VLAN and shutting them down. Quick guide shows the essential rule. What steps do you take to secure unused ports?\n\n——— Türkçe ———\n\nKullanılmayan Switch Ports? Move to Blackhole VLAN and Shutdown. Kullanılmayan switch portları, non‑routed Blackhole VLAN'a taşıyarak ve kapatarak güvenli hale getirin. Hızlı rehber, temel kuralı gösterir. Kullanılmayan portları güvenli tutmak için hangi adımları atıyorsunuz?\n\n#networksecurity #cisco #switchhardening",
+   "status": "published",
+   "hook": "Never leave an unused port in default VLAN.",
+   "duration_seconds": 24.96,
+   "youtube": {
+    "status": "published",
+    "video_id": "B4MJWDXBwE8"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18054027830607123"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18054027830607123",
+   "video_id": "B4MJWDXBwE8"
   }
  }
 }
