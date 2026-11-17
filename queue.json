@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Secure DHCP offers: trust only uplink ports with DHCP snooping",
   "SNMP default community leaks topology – lock down with ACL",
   "Never Skip UPS Battery Tests – Ensure 10‑Second Switchover",
   "Failed 802.1X Auth Devices Stay Connected? Use an Auth‑Fail VLAN",
@@ -100,7 +99,8 @@
   "Stop Aggressive MAB Timers – Set Safe Reauth and Fail‑Open VLAN",
   "Failover Drill Missed? Schedule Off‑Hours Tests for SD‑WAN",
   "Trusted Uplink DHCP Rate‑Limit Blocks Servers – Disable It",
-  "Broadcast Storm Crashing VLAN? Set Storm-Control Trap/Shutdown"
+  "Broadcast Storm Crashing VLAN? Set Storm-Control Trap/Shutdown",
+  "Enable Guest Wi‑Fi Client Isolation to Stop Traffic Snooping"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7985,6 +7985,37 @@
    },
    "ig_id": "18118684598025118",
    "video_id": "3x1KC0795Kk"
+  },
+  "f97b016d": {
+   "title": "Enable Guest Wi‑Fi Client Isolation to Stop Traffic Snooping",
+   "description": "Guest Wi‑Fi networks expose users to each other's traffic if client isolation is off. Enabling Client Isolation on the WLAN stops peer‑to‑peer sniffing and secures your wireless segment.\n\n#Shorts #GuestWiFiIsolation #NetworkSecurity #WiFiSecurity #CyberDefense #NetworkEngineering",
+   "tags": [
+    "GuestWiFiIsolation",
+    "NetworkSecurity",
+    "WiFiSecurity",
+    "CyberDefense",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop letting guest Wi‑Fi users sniff each other's traffic. Enable Client Isolation (Peer‑to‑Peer Blocking) on the guest SSID. In ArubaOS or Cisco WLC, set ‘Client Isolation’ = Enabled under WLAN settings. Never disable guest isolation; it’s the first line of Wi‑Fi security. Which of these have you hit in production? Tell me in the comments. #GuestWiFiIsolation #NetworkSecurity #WiFiSecurity #CyberDefense #NetworkEngineering",
+   "linkedin_caption": "Enable Guest Wi‑Fi Client Isolation to stop traffic snooping. When isolation is off, users can see each other’s traffic; turning it on keeps peer traffic hidden and protects the WLAN. This setting is essential. Engineers, what’s your approach?\n\n——— Türkçe ———\n\nGuest Wi‑Fi Client Isolation'ı etkinleştirerek trafik izlenmesini durdurun. İzolasyon kapalıyken kullanıcılar birbirlerinin trafiğini görebilir; açtığınızda eşler arası trafik gizli kalır ve WLAN koruma altına alınır. Bu ayar kritik. Mühendisler, yaklaşımınız nedir?\n\n#NetworkSecurity #WiFiSecurity #CyberDefense",
+   "status": "published",
+   "hook": "Stop letting guest Wi‑Fi users sniff each other's traffic.",
+   "duration_seconds": 30.59,
+   "youtube": {
+    "status": "published",
+    "video_id": "fKe0YG7tO1E"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18457213576131194"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18457213576131194",
+   "video_id": "fKe0YG7tO1E"
   }
  }
 }
