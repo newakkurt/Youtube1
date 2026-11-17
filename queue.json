@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Storm-Control Shutdowns: Set Thresholds Without Breaking Multicast",
   "Broadcast Storm Shutdown: Tune Storm-Control Thresholds Safely",
   "Secure DHCP offers: trust only uplink ports with DHCP snooping",
   "SNMP default community leaks topology – lock down with ACL",
@@ -100,7 +99,8 @@
   "Stop Time Spoofing: Enable NTP Authentication with SHA‑256",
   "Eliminate iBGP Full‑Mesh Overhead with Proper RR Cluster ID",
   "Stop Aggressive MAB Timers – Set Safe Reauth and Fail‑Open VLAN",
-  "Failover Drill Missed? Schedule Off‑Hours Tests for SD‑WAN"
+  "Failover Drill Missed? Schedule Off‑Hours Tests for SD‑WAN",
+  "Trusted Uplink DHCP Rate‑Limit Blocks Servers – Disable It"
  ],
  "items": {
   "dcdc2b1c": {
@@ -7923,6 +7923,37 @@
    },
    "ig_id": "17999047038069875",
    "video_id": "WwkEZsQ3Lsk"
+  },
+  "e1458090": {
+   "title": "Trusted Uplink DHCP Rate‑Limit Blocks Servers – Disable It",
+   "description": "Applying DHCP rate‑limit on trusted uplink ports can inadvertently block legitimate server traffic. Keep the rate‑limit disabled or set to zero to ensure smooth IP distribution.\n\n#Shorts #DHCPUplinkFix #NetworkSecurity #Cisco #NetworkEngineering #SysAdmin",
+   "tags": [
+    "DHCPUplinkFix",
+    "NetworkSecurity",
+    "Cisco",
+    "NetworkEngineering",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Your trusted uplink port is throttling DHCP and blocking legit servers. \n\nDHCP snooping rate‑limit must stay disabled on any trusted interface—or set it to zero pps if you absolutely must limit it. Never apply a limit on a trusted uplink. \n\nHave you hit this in production? Drop a comment below or share this to help others avoid the same pitfall. \n\n#DHCP #NetworkSecurity #Cisco #SysAdmin #NetworkEngineering",
+   "linkedin_caption": "Trusted Uplink DHCP Rate‑Limit can block servers—keep it disabled or set to zero for smooth IP distribution. Learn how to prevent such blocks and keep your servers online. Have you adjusted your DHCP settings to avoid similar disruptions?\n\n——— Türkçe ———\n\nTrusted Uplink DHCP Rate‑Limit sunucuları engelleyebilir—devre dışı bırakın veya sıfıra ayarlayın, böylece sorunsuz IP dağıtımı sağlanır. Böyle blokları önlemeyi öğrenin ve sunucularınızı çevrimiçi tutun. Benzer sorunları önlemek için DHCP ayarlarınızı nasıl düzenlediniz?\n\n#DHCPUplinkFix #NetworkSecurity #SysAdmin",
+   "status": "published",
+   "hook": "Stop throttling DHCP on trusted uplink ports, or you’ll block legit servers.",
+   "duration_seconds": 30.38,
+   "youtube": {
+    "status": "published",
+    "video_id": "VzFbOmje2DE"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17979208902150550"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17979208902150550",
+   "video_id": "VzFbOmje2DE"
   }
  }
 }
