@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "TFTP Leaks Config Secrets: Switch to SCP and SFTP",
   "Rogue Switch Steals Root Bridge: Enforce BPDU Guard Err-Disable",
   "RADIUS outage: configure fail-open/close to keep ports up",
   "Weak Console Password? Enforce Strong Secret and Idle‑Timeout",
@@ -100,7 +99,8 @@
   "Enable Guest Wi‑Fi Client Isolation to Stop Traffic Snooping",
   "Block Time Spoofing by Enabling NTP Authentication",
   "Quarantine 802.1X Failures with an Auth‑Fail VLAN",
-  "Unused Switch Ports? Move to Blackhole VLAN and Shutdown"
+  "Unused Switch Ports? Move to Blackhole VLAN and Shutdown",
+  "VLAN 1 Native on Trunks Causes Hopping – Switch to Isolated VLAN"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8109,6 +8109,37 @@
    },
    "ig_id": "18054027830607123",
    "video_id": "B4MJWDXBwE8"
+  },
+  "232057ba": {
+   "title": "VLAN 1 Native on Trunks Causes Hopping – Switch to Isolated VLAN",
+   "description": "Leaving the native VLAN set to the default VLAN 1 on a trunk creates a double‑tagging vulnerability. Change the native VLAN to an unused, isolated ID on both sides to block VLAN hopping attacks.\n\n#Shorts #VLANhopping #NetworkSecurity #Cisco #VLAN #CyberSec",
+   "tags": [
+    "VLANhopping",
+    "NetworkSecurity",
+    "Cisco",
+    "VLAN",
+    "CyberSec",
+    "Shorts"
+   ],
+   "instagram_caption": "VLAN 1 as native on trunks? You're opening the door to VLAN hopping.\n\nLeave the native VLAN as VLAN 1 on a trunk and you expose your network to double‑tagging attacks. The fix is simple: pick an unused, isolated VLAN ID, set it as the native VLAN on both sides of the link, and remove the default VLAN 1.\n\nWhich of these have you hit in production? What native VLAN ID are you using to lock down your trunk ports? #VLANhopping #NetworkSecurity #Cisco #VLAN #CyberSec",
+   "linkedin_caption": "Keeping the native VLAN as default VLAN 1 on a trunk opens a double‑tagging hole that lets attackers hop across VLANs. Protect your network by moving the native VLAN to an unused, isolated ID on both ends. What steps will you take to secure your trunks?\n\n——— Türkçe ———\n\nYerel VLAN'ı varsayılan VLAN 1 olarak bırakmak, çift etiketleme açığı oluşturur ve saldırganların VLAN'lar arasında geçiş yapmasına izin verir. Ağınızı korumak için her iki uçta da yerel VLAN'ı kullanılmayan, izole bir ID'ye taşıyın. Bu trunk'ları nasıl güvence altına alacaksınız?\n\n#VLANhopping #NetworkSecurity #Cisco",
+   "status": "published",
+   "hook": "Leaving native VLAN as VLAN 1 on trunks invites VLAN hopping.",
+   "duration_seconds": 27.7,
+   "youtube": {
+    "status": "published",
+    "video_id": "QF9wYkVwQts"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17869190748675524"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17869190748675524",
+   "video_id": "QF9wYkVwQts"
   }
  }
 }
