@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent Switch Performance Drop: Custom DHCP Snooping DB & Timeout",
   "Open SSH Sessions Left Unattended: Enforce Line Exec-Timeout",
   "Avoid lockouts: Configure local AAA fallback when TACACS+ fails",
   "Isolate Unused Switch Ports with Blackhole VLAN and Shutdown",
@@ -100,7 +99,8 @@
   "Hardcoded Python Passwords? Switch to Env Vars and Ansible Vault",
   "Prevent aggressive NAC timers from quarantining printers",
   "Device errors abort Ansible playbooks with any_errors_fatal",
-  "Inter‑VLAN Any‑Any Rule? Switch to Port‑Specific Allow Policy"
+  "Inter‑VLAN Any‑Any Rule? Switch to Port‑Specific Allow Policy",
+  "Time Spoofing via NTP? Enforce Per‑Peer SHA‑256 Authentication"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8326,6 +8326,37 @@
    },
    "ig_id": "18350990341249787",
    "video_id": "AKGweskJSN4"
+  },
+  "bd81d5d8": {
+   "title": "Time Spoofing via NTP? Enforce Per‑Peer SHA‑256 Authentication",
+   "description": "Time spoofing can cripple logs and protocols, but NTP authentication stops malicious time injection. Use per‑peer SHA‑256 keys and verify version support to keep your network clocks trustworthy.\n\n#Shorts #NTPauth #NetworkSecurity #TimeSync #CyberDefense #Engineering",
+   "tags": [
+    "NTPauth",
+    "NetworkSecurity",
+    "TimeSync",
+    "CyberDefense",
+    "Engineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Time spoofing can blind your logs. Stop it with per‑peer NTP SHA‑256. One key per server is a vulnerability. Use unique SHA‑256 keys for each peer and confirm both sides support it before deploying—this keeps your network clocks trustworthy. Have you implemented per‑peer keys in production? Drop a comment. #NTPauth #CyberDefense #NetworkSecurity #TimeSync #Engineering",
+   "linkedin_caption": "Time spoofing can cripple logs and protocols, but NTP authentication stops malicious time injection. Enforce per‑peer SHA‑256 authentication and verify version support to keep your network clocks trustworthy. Engineers, how do you protect your network clocks? #NTPauth #TimeSync #CyberDefense\n\n——— Türkçe ———\n\nZaman sahtekarlığı logları ve protokolleri felç edebilir, ancak NTP kimlik doğrulama kötü niyetli zaman enjeksiyonunu durdurur. Her bir eş için SHA‑256 kimlik doğrulamasını zorlayın ve sürüm desteğini doğrulayarak ağ saatlerinizi güvenilir tutun. Mühendisler, ağ saatlerinizi nasıl koruyorsunuz? #NTPauth #TimeSync #CyberDefense\n\n#NTPauth #TimeSync #CyberDefense",
+   "status": "published",
+   "hook": "Stop using one NTP key for every server.",
+   "duration_seconds": 25.97,
+   "youtube": {
+    "status": "published",
+    "video_id": "qrC3yG09wAg"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18135425737769430"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18135425737769430",
+   "video_id": "qrC3yG09wAg"
   }
  }
 }
