@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "RADIUS outage: configure fail-open/close to keep ports up",
   "Weak Console Password? Enforce Strong Secret and Idle‑Timeout",
   "Don't use ignore_errors: yes – stops silent network outages",
   "Unused Ports: Blackhole VLAN + Shutdown to Stop Physical Access",
@@ -100,7 +99,8 @@
   "Quarantine 802.1X Failures with an Auth‑Fail VLAN",
   "Unused Switch Ports? Move to Blackhole VLAN and Shutdown",
   "VLAN 1 Native on Trunks Causes Hopping – Switch to Isolated VLAN",
-  "DHCP Snooping rate-limit stops IP-pool starvation on untrusted ports"
+  "DHCP Snooping rate-limit stops IP-pool starvation on untrusted ports",
+  "802.1X Failures on Access Ports? Send Them to Auth‑Fail VLAN"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8171,6 +8171,37 @@
    },
    "ig_id": "18433990432151861",
    "video_id": "50ZqO-AgfVQ"
+  },
+  "225c5b7f": {
+   "title": "802.1X Failures on Access Ports? Send Them to Auth‑Fail VLAN",
+   "description": "Learn how to isolate devices that fail 802.1X authentication by assigning them to a dedicated Auth‑Fail VLAN. Follow the exact Cisco IOS commands to configure the VLAN and attach a restrictive ACL.\n\n#Shorts #AuthFailVLAN #NetworkSecurity #Cisco #8021X #VLAN",
+   "tags": [
+    "AuthFailVLAN",
+    "NetworkSecurity",
+    "Cisco",
+    "8021X",
+    "VLAN",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop rogue devices from staying on your access VLAN! Never let a failed 802.1X device linger in your main access VLAN—assign every failure to a dedicated Auth‑Fail VLAN (e.g., VLAN 200). Apply a restrictive ACL on that VLAN: interface vlan 200; ip access-group AUTH_FAIL in. This quarantines any device that fails authentication right away. Which of these have you hit in production? Tell me in the comments. #AuthFailVLAN #NetworkSecurity #Cisco #8021X #VLAN",
+   "linkedin_caption": "Learn how to isolate devices that fail 802.1X authentication by assigning them to a dedicated Auth‑Fail VLAN. Follow the exact Cisco IOS commands to configure the VLAN and attach a restrictive ACL. Enhance network resilience. Got any questions?\n\n——— Türkçe ———\n\n802.1X kimlik doğrulamasında başarısız olan cihazları, özel bir Auth‑Fail VLAN'a atayarak izole etmeyi öğrenin. VLAN'ı yapılandırmak ve kısıtlayıcı bir ACL eklemek için tam Cisco IOS komutlarını izleyin. Ağ dayanıklılığını artırın. Herhangi bir sorunuz var mı?\n\n#AuthFailVLAN #NetworkSecurity #Cisco",
+   "status": "published",
+   "hook": "Never let a failed 802.1X device stay on the access VLAN.",
+   "duration_seconds": 27.59,
+   "youtube": {
+    "status": "published",
+    "video_id": "khFrsJZ67x4"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18107069783341819"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18107069783341819",
+   "video_id": "khFrsJZ67x4"
   }
  }
 }
