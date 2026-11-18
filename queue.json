@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Rogue Switch Steals Root Bridge: Enforce BPDU Guard Err-Disable",
   "RADIUS outage: configure fail-open/close to keep ports up",
   "Weak Console Password? Enforce Strong Secret and Idle‑Timeout",
   "Don't use ignore_errors: yes – stops silent network outages",
@@ -100,7 +99,8 @@
   "Block Time Spoofing by Enabling NTP Authentication",
   "Quarantine 802.1X Failures with an Auth‑Fail VLAN",
   "Unused Switch Ports? Move to Blackhole VLAN and Shutdown",
-  "VLAN 1 Native on Trunks Causes Hopping – Switch to Isolated VLAN"
+  "VLAN 1 Native on Trunks Causes Hopping – Switch to Isolated VLAN",
+  "DHCP Snooping rate-limit stops IP-pool starvation on untrusted ports"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8140,6 +8140,37 @@
    },
    "ig_id": "17869190748675524",
    "video_id": "QF9wYkVwQts"
+  },
+  "5780a9d2": {
+   "title": "DHCP Snooping rate-limit stops IP-pool starvation on untrusted ports",
+   "description": "Untrusted ports can exhaust your DHCP pool in seconds. Apply a 15 pps DHCP Snooping rate-limit to keep the network healthy.\n\n#Shorts #DHCPRateLimit #NetworkSecurity #Cisco #SysAdmin #ITOps",
+   "tags": [
+    "DHCPRateLimit",
+    "NetworkSecurity",
+    "Cisco",
+    "SysAdmin",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop your DHCP pool from draining in seconds! Untrusted ports without a DHCP Snooping rate‑limit can flood the network and exhaust your IP pool. Set a limit of 15 packets per second on each untrusted port—or globally—to block DHCP storms. Keep the network healthy with a 15 pps limit. Have you experienced DHCP pool starvation on untrusted ports? Share your experience below.\n#DHCPRateLimit #NetworkSecurity #Cisco #SysAdmin #ITOps",
+   "linkedin_caption": "Discover how enabling a DHCP Snooping rate‑limit on untrusted ports prevents the DHCP pool from being drained in seconds. A simple 15 pps limit keeps the network stable and protects against IP‑pool starvation. What’s your go‑to strategy for safeguarding DHCP resources? #DHCPRateLimit #NetworkSecurity #SysAdmin\n\n——— Türkçe ———\n\nGüvenilmeyen portlarda DHCP Snooping rate‑limit etkinleştirmenin, DHCP havuzunun saniyeler içinde tükenmesini nasıl önlediğini keşfedin. 15 pps’luk basit bir limit, ağın stabil kalmasını ve IP‑pool açlığının önlenmesini sağlar. DHCP kaynaklarını korumak için tercih ettiğiniz yöntem nedir? #DHCPRateLimit #NetworkSecurity #SysAdmin\n\n#DHCPRateLimit #NetworkSecurity #SysAdmin",
+   "status": "published",
+   "hook": "Never leave untrusted ports without DHCP Snooping rate-limit.",
+   "duration_seconds": 26.26,
+   "youtube": {
+    "status": "published",
+    "video_id": "50ZqO-AgfVQ"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18433990432151861"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18433990432151861",
+   "video_id": "50ZqO-AgfVQ"
   }
  }
 }
