@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Weak Console Password? Enforce Strong Secret and Idle‑Timeout",
   "Don't use ignore_errors: yes – stops silent network outages",
   "Unused Ports: Blackhole VLAN + Shutdown to Stop Physical Access",
   "Stop Config Sprawl: Use any_errors_fatal in Ansible Playbooks",
@@ -100,7 +99,8 @@
   "Unused Switch Ports? Move to Blackhole VLAN and Shutdown",
   "VLAN 1 Native on Trunks Causes Hopping – Switch to Isolated VLAN",
   "DHCP Snooping rate-limit stops IP-pool starvation on untrusted ports",
-  "802.1X Failures on Access Ports? Send Them to Auth‑Fail VLAN"
+  "802.1X Failures on Access Ports? Send Them to Auth‑Fail VLAN",
+  "Hardcoded Python Passwords? Switch to Env Vars and Ansible Vault"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8202,6 +8202,37 @@
    },
    "ig_id": "18107069783341819",
    "video_id": "khFrsJZ67x4"
+  },
+  "e64f6524": {
+   "title": "Hardcoded Python Passwords? Switch to Env Vars and Ansible Vault",
+   "description": "Learn why embedding passwords in Python scripts is a disaster and how to protect them with environment variables and Ansible Vault. Follow this quick fix to keep your automation code secure.\n\n#Shorts #SecureCode #NetworkEngineering #CyberSecurity #Python #DevOps",
+   "tags": [
+    "SecureCode",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "Python",
+    "DevOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever lost your entire network because of a hardcoded password? One Git leak exposed everything. The fix? Keep credentials out of your code: pull them with os.getenv('DB_PASS') and, for production, encrypt with Ansible Vault. The rule is simple—never embed secrets in scripts; always fetch them from a vault or environment. Which method do you use in production—env vars or Ansible Vault? #SecureCode #Python #DevOps #NetworkEngineering #CyberSecurity",
+   "linkedin_caption": "Embedding passwords directly in Python scripts is a disaster. In this short video we show why you should switch to environment variables and secure them with Ansible Vault, keeping your automation code safe. Are you ready to upgrade your security practice?\n\n——— Türkçe ———\n\nPython scriptlerine parolaları doğrudan gömmek bir felaket. Bu kısa videoda neden ortam değişkenlerine geçip Ansible Vault ile korumanız gerektiğini gösteriyoruz, otomasyon kodunuzu güvende tutuyoruz. Güvenlik uygulamanızı yükseltmeye hazır mısınız?\n\n#SecureCode #DevOps #Python",
+   "status": "published",
+   "hook": "Hardcoded passwords in Python? One Git leak exposes the whole network.",
+   "duration_seconds": 25.9,
+   "youtube": {
+    "status": "published",
+    "video_id": "byksEYttFrI"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18109889180121199"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18109889180121199",
+   "video_id": "byksEYttFrI"
   }
  }
 }
