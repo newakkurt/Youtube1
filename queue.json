@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Avoid lockouts: Configure local AAA fallback when TACACS+ fails",
   "Isolate Unused Switch Ports with Blackhole VLAN and Shutdown",
   "DHCP Snooping storm? Rate‑limit untrusted ports to protect servers",
   "Switch Web GUI Risks: Disable HTTP Server and Enforce SSH",
@@ -100,7 +99,8 @@
   "Device errors abort Ansible playbooks with any_errors_fatal",
   "Inter‑VLAN Any‑Any Rule? Switch to Port‑Specific Allow Policy",
   "Time Spoofing via NTP? Enforce Per‑Peer SHA‑256 Authentication",
-  "LLDP/CDP Leaks on User Ports – Disable Discovery Now"
+  "LLDP/CDP Leaks on User Ports – Disable Discovery Now",
+  "Secure Unused Ports by Shifting to a Blackhole VLAN and Shutdown"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8388,6 +8388,37 @@
    },
    "ig_id": "18100648721652993",
    "video_id": "W2r4axSOsXI"
+  },
+  "03e8d7cd": {
+   "title": "Secure Unused Ports by Shifting to a Blackhole VLAN and Shutdown",
+   "description": "Leaving unused switch ports open can let attackers walk right onto your network. Move them to a dedicated Blackhole VLAN and shut them down to eliminate that risk.\n\n#Shorts #BlackholeVLAN #NetworkSecurity #Cisco #SwitchHardening #CyberDefense",
+   "tags": [
+    "BlackholeVLAN",
+    "NetworkSecurity",
+    "Cisco",
+    "SwitchHardening",
+    "CyberDefense",
+    "Shorts"
+   ],
+   "instagram_caption": "Don’t let idle ports be a backdoor for attackers. Create a dedicated Blackhole VLAN, move each unused interface into it, then shut it down to lock out physical access. That’s the fastest way to harden your switches and block unwanted breaches. Which of these have you hit in production? Drop a comment below!\n#BlackholeVLAN #NetworkSecurity #SwitchHardening #CyberDefense #Cisco",
+   "linkedin_caption": "Open switch ports can be an entry point for attackers. Shift unused ports into a dedicated Blackhole VLAN and shut them down to eliminate that risk. This simple hardening step protects your network from lateral movement and reduces the attack surface. How do you secure unused switch ports?\n\n——— Türkçe ———\n\nAçık switch portları, saldırganların ağınıza giriş yapmasına yol açabilir. Kullanılmayan portları özel bir Blackhole VLAN’a taşıyın ve kapatarak riski ortadan kaldırın. Bu basit güçlendirme adımı, ağınızın yan hareketle saldırı yüzeyini azaltır. Kullanılmayan switch portlarını güvenli hale getirmek için hangi yaklaşımı kullanıyorsunuz?\n\n#Shorts #BlackholeVLAN #NetworkSecurity",
+   "status": "published",
+   "hook": "Never leave an idle switch port active—physically accessible attackers love it.",
+   "duration_seconds": 36.64,
+   "youtube": {
+    "status": "published",
+    "video_id": "U8b39RQZwaI"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18173086336467840"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18173086336467840",
+   "video_id": "U8b39RQZwaI"
   }
  }
 }
