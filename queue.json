@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Open SSH Sessions Left Unattended: Enforce Line Exec-Timeout",
   "Avoid lockouts: Configure local AAA fallback when TACACS+ fails",
   "Isolate Unused Switch Ports with Blackhole VLAN and Shutdown",
   "DHCP Snooping storm? Rate‑limit untrusted ports to protect servers",
@@ -100,7 +99,8 @@
   "Prevent aggressive NAC timers from quarantining printers",
   "Device errors abort Ansible playbooks with any_errors_fatal",
   "Inter‑VLAN Any‑Any Rule? Switch to Port‑Specific Allow Policy",
-  "Time Spoofing via NTP? Enforce Per‑Peer SHA‑256 Authentication"
+  "Time Spoofing via NTP? Enforce Per‑Peer SHA‑256 Authentication",
+  "LLDP/CDP Leaks on User Ports – Disable Discovery Now"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8357,6 +8357,37 @@
    },
    "ig_id": "18135425737769430",
    "video_id": "qrC3yG09wAg"
+  },
+  "bd0214e6": {
+   "title": "LLDP/CDP Leaks on User Ports – Disable Discovery Now",
+   "description": "Leaving LLDP or CDP enabled on access ports exposes neighbor information to attackers. Disable these protocols on any port that doesn't require discovery to seal the leak.\n\n#Shorts #LLDPCDP #NetworkSecurity #Cisco #SwitchHardening #ITOps",
+   "tags": [
+    "LLDPCDP",
+    "NetworkSecurity",
+    "Cisco",
+    "SwitchHardening",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Got LLDP or CDP running on user ports? You’re leaking neighbor data to anyone who can sniff.\n\nLeaving these protocols enabled on access ports exposes discovery information that attackers can use. Disable them on any port that doesn’t need neighbor discovery to seal the leak.\n\nWhich of these have you hit in production? Tell me in the comments and save this for future reference.\n\n#LLDPCDP #NetworkSecurity #Cisco #SwitchHardening #ITOps",
+   "linkedin_caption": "Leaving LLDP or CDP enabled on access ports reveals neighbor details to potential attackers. By disabling discovery on ports that don’t need it, you close that information leak and strengthen your network posture. Are you protecting your access ports?\n\n——— Türkçe ———\n\nLLDP veya CDP'nin erişim portlarında etkin bırakılması, komşu bilgilerini potansiyel saldırganlara açar. Keşif gerektirmeyen portlarda bu protokolleri devre dışı bırakarak bilgi sızıntısını kapatır ve ağ güvenliğinizi artırırsınız. Erişim portlarınızı koruyor musunuz?\n\n#NetworkSecurity #SwitchHardening #ITOps",
+   "status": "published",
+   "hook": "Never leave LLDP or CDP active on end‑user ports.",
+   "duration_seconds": 27.17,
+   "youtube": {
+    "status": "published",
+    "video_id": "W2r4axSOsXI"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18100648721652993"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18100648721652993",
+   "video_id": "W2r4axSOsXI"
   }
  }
 }
