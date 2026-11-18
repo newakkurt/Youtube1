@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Don't use ignore_errors: yes – stops silent network outages",
   "Unused Ports: Blackhole VLAN + Shutdown to Stop Physical Access",
   "Stop Config Sprawl: Use any_errors_fatal in Ansible Playbooks",
   "Prevent Switch Performance Drop: Custom DHCP Snooping DB & Timeout",
@@ -100,7 +99,8 @@
   "VLAN 1 Native on Trunks Causes Hopping – Switch to Isolated VLAN",
   "DHCP Snooping rate-limit stops IP-pool starvation on untrusted ports",
   "802.1X Failures on Access Ports? Send Them to Auth‑Fail VLAN",
-  "Hardcoded Python Passwords? Switch to Env Vars and Ansible Vault"
+  "Hardcoded Python Passwords? Switch to Env Vars and Ansible Vault",
+  "Prevent aggressive NAC timers from quarantining printers"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8233,6 +8233,37 @@
    },
    "ig_id": "18109889180121199",
    "video_id": "byksEYttFrI"
+  },
+  "c4e643cc": {
+   "title": "Prevent aggressive NAC timers from quarantining printers",
+   "description": "Aggressive NAC re‑authentication timers can push printers and industrial devices into a quarantine VLAN, causing outages. Set the timer to 5‑10 minutes, watch the trade‑offs, and monitor re‑auth failures to keep your network stable.\n\n#Shorts #NACtimer #NetworkSecurity #NetworkEngineering #NAC #VLAN",
+   "tags": [
+    "NACtimer",
+    "NetworkSecurity",
+    "NetworkEngineering",
+    "NAC",
+    "VLAN",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop your printers from being trapped in quarantine every minute—aggressive NAC timers are the culprit. Set the re‑auth interval to 5‑10 minutes to keep production flowing. A 6‑minute timer solved our floor’s VLAN flips, but remember longer timers can delay compromised‑device detection. Tune, test, and monitor re‑auth failures daily to balance security and stability. What timer settings have you tried? Drop them in the comments! #NACtimer #NetworkSecurity #NetworkEngineering #VLAN",
+   "linkedin_caption": "Aggressive NAC re‑authentication timers can push printers and industrial devices into a quarantine VLAN, causing outages. Setting the timer to 5‑10 minutes, watching the trade‑offs, and monitoring re‑auth failures helps keep the network stable. How do you balance NAC timer settings in your environment?\n\n——— Türkçe ———\n\nAgresif NAC yeniden‑kimlik doğrulama zamanlayıcıları, yazıcıları ve endüstriyel cihazları bir karantin VLAN'ına iterek kesintilere yol açabilir. Zamanlayıcıyı 5‑10 dakikaya ayarlayıp, uzlaşıları izleyip, yeniden kimlik hatalarını takip ederek ağın kararlılığını koruyabilirsiniz. NAC zamanlayıcı ayarlarını ortamınızda nasıl dengeliyorsunuz?\n\n#NetworkSecurity #NACtimer #NetworkEngineering",
+   "status": "published",
+   "hook": "Aggressive NAC re‑auth timers dump printers into quarantine VLAN every minute.",
+   "duration_seconds": 28.97,
+   "youtube": {
+    "status": "published",
+    "video_id": "AsvNo4uWMMw"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18091895351276125"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18091895351276125",
+   "video_id": "AsvNo4uWMMw"
   }
  }
 }
