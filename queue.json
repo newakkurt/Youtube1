@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop Config Sprawl: Use any_errors_fatal in Ansible Playbooks",
   "Prevent Switch Performance Drop: Custom DHCP Snooping DB & Timeout",
   "Open SSH Sessions Left Unattended: Enforce Line Exec-Timeout",
   "Avoid lockouts: Configure local AAA fallback when TACACS+ fails",
@@ -100,7 +99,8 @@
   "802.1X Failures on Access Ports? Send Them to Auth‑Fail VLAN",
   "Hardcoded Python Passwords? Switch to Env Vars and Ansible Vault",
   "Prevent aggressive NAC timers from quarantining printers",
-  "Device errors abort Ansible playbooks with any_errors_fatal"
+  "Device errors abort Ansible playbooks with any_errors_fatal",
+  "Inter‑VLAN Any‑Any Rule? Switch to Port‑Specific Allow Policy"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8295,6 +8295,37 @@
    },
    "ig_id": "18003709029042315",
    "video_id": "DE9hgauvvHI"
+  },
+  "5ecbfc87": {
+   "title": "Inter‑VLAN Any‑Any Rule? Switch to Port‑Specific Allow Policy",
+   "description": "Using a blanket Any‑Any rule lets any traffic cross VLANs, creating a huge attack surface. Replace it with a Least‑Privilege policy that only permits HTTPS (TCP 443) and DNS (UDP 53) and logs all other attempts.\n\n#Shorts #LeastPrivilege #NetworkSecurity #Firewall #VLAN #SysAdmin",
+   "tags": [
+    "LeastPrivilege",
+    "NetworkSecurity",
+    "Firewall",
+    "VLAN",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Think your VLANs are secure? A blanket Any‑Any rule opens every port. Cut the risk with a Least‑Privilege policy that only allows HTTPS (TCP 443) and DNS (UDP 53) between VLAN 10 and VLAN 20, logs everything else, and blocks the rest. Which of these have you hit in production? Drop a comment or save for your next config. #LeastPrivilege #NetworkSecurity #Firewall #VLAN #SysAdmin",
+   "linkedin_caption": "An Any‑Any rule across VLANs opens the whole network to unwanted traffic. By moving to a port‑specific allow policy you limit access to only HTTPS (TCP 443) and DNS (UDP 53) while logging everything else. How do you tighten inter‑VLAN security in your environment?\n\n——— Türkçe ———\n\nAny‑Any kuralı VLAN’lar arasında tüm trafiğin geçmesine izin vererek büyük bir saldırı yüzeyi oluşturur. Port‑specific izin politikasıyla sadece HTTPS (TCP 443) ve DNS (UDP 53) trafiğine izin verip geri kalanını kaydedersiniz. Ağınızda inter‑VLAN güvenliğini nasıl artırırsınız?\n\n#LeastPrivilege #NetworkSecurity #Firewall",
+   "status": "published",
+   "hook": "Stop using Any‑Any rules for inter‑VLAN traffic.",
+   "duration_seconds": 34.51,
+   "youtube": {
+    "status": "published",
+    "video_id": "AKGweskJSN4"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18350990341249787"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18350990341249787",
+   "video_id": "AKGweskJSN4"
   }
  }
 }
