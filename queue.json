@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Unused Ports: Blackhole VLAN + Shutdown to Stop Physical Access",
   "Stop Config Sprawl: Use any_errors_fatal in Ansible Playbooks",
   "Prevent Switch Performance Drop: Custom DHCP Snooping DB & Timeout",
   "Open SSH Sessions Left Unattended: Enforce Line Exec-Timeout",
@@ -100,7 +99,8 @@
   "DHCP Snooping rate-limit stops IP-pool starvation on untrusted ports",
   "802.1X Failures on Access Ports? Send Them to Auth‑Fail VLAN",
   "Hardcoded Python Passwords? Switch to Env Vars and Ansible Vault",
-  "Prevent aggressive NAC timers from quarantining printers"
+  "Prevent aggressive NAC timers from quarantining printers",
+  "Device errors abort Ansible playbooks with any_errors_fatal"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8264,6 +8264,37 @@
    },
    "ig_id": "18091895351276125",
    "video_id": "AsvNo4uWMMw"
+  },
+  "ccbdc498": {
+   "title": "Device errors abort Ansible playbooks with any_errors_fatal",
+   "description": "Using any_errors_fatal or block/rescue ensures a failed device stops the entire run, preventing bad configs from spreading. Implement these safeguards in every playbook to keep your network clean.\n\n#Shorts #AnsibleFailFast #NetworkAutomation #Ansible #DevOps #ConfigManagement",
+   "tags": [
+    "AnsibleFailFast",
+    "NetworkAutomation",
+    "Ansible",
+    "DevOps",
+    "ConfigManagement",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop a single bad device from derailing your rollout.\n\nSet any_errors_fatal: true to abort immediately on failure, or wrap tasks in a block/rescue to catch errors and roll back safely. These safeguards keep your network clean and prevent bad configs from spreading.\n\nWhich scenario has you in production? Let me know in the comments.\n\n#AnsibleFailFast #NetworkAutomation #DevOps #ConfigManagement #CyberSec",
+   "linkedin_caption": "Device errors can halt Ansible playbooks when using any_errors_fatal or block/rescue, stopping failures from spreading. Apply these safeguards in every playbook to keep your network clean. Ready to make your network safe? #AnsibleFailFast #NetworkAutomation #DevOps\n\n——— Türkçe ———\n\nDevice errors, any_errors_fatal veya block/rescue kullanıldığında Ansible playbooklarını durdurur, hataların yayılmasını engeller. Bu korumaları her playbook'a uygulayarak ağınızı temiz tutun. Ağınızı güvenli tutmaya hazır mısınız? #AnsibleFailFast #NetworkAutomation #DevOps\n\n#AnsibleFailFast #NetworkAutomation #DevOps",
+   "status": "published",
+   "hook": "Never let a single device error ruin your rollout.",
+   "duration_seconds": 25.73,
+   "youtube": {
+    "status": "published",
+    "video_id": "DE9hgauvvHI"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18003709029042315"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18003709029042315",
+   "video_id": "DE9hgauvvHI"
   }
  }
 }
