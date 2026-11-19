@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "CDP & LLDP Leak Topology: Disable Discovery on Ports",
   "DHCP Starvation Crushes Switch CPU: Rate Limit Edge Ports",
   "Silent WAN Failover Crashes Sites: Schedule Off-Peak Drills",
   "IPv6 not needed? Disable global routing on switches and routers",
@@ -100,7 +99,8 @@
   "Secure Unused Ports by Shifting to a Blackhole VLAN and Shutdown",
   "Stop Any‑Any Inter‑VLAN Rules – Apply Least‑privilege Port Policies",
   "WAN MTU Too Low? Boost Performance with Path MTU Tuning",
-  "Never bulk‑change switch passwords without a single‑device test"
+  "Never bulk‑change switch passwords without a single‑device test",
+  "Redirect 802.1X Auth Failures to a Restricted VLAN"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8512,6 +8512,37 @@
    },
    "ig_id": "18181768798443989",
    "video_id": "3UPgxF_H7Dk"
+  },
+  "cb350d5f": {
+   "title": "Redirect 802.1X Auth Failures to a Restricted VLAN",
+   "description": "Learn how to automatically move devices that fail 802.1X authentication into a dedicated VLAN, lock down its traffic, and log every attempt. This quick guide shows the exact Cisco IOS commands and monitoring tips you need.\n\n#Shorts #AuthFailVLAN #NetworkSecurity #Cisco #CyberOps #ITInfrastructure",
+   "tags": [
+    "AuthFailVLAN",
+    "NetworkSecurity",
+    "Cisco",
+    "CyberOps",
+    "ITInfrastructure",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop rogue devices from slipping through! Configure an auth‑fail VLAN: authentication failure vlan 200, switchport mode access, switchport access vlan 200. This locks down failed devices, applies a restrictive ACL, and logs every attempt with radius debug. Have you set up an auth‑fail VLAN in your environment? Drop a comment or save/share this quick guide!\n#AuthFailVLAN #NetworkSecurity #Cisco #CyberOps #ITInfrastructure",
+   "linkedin_caption": "Discover how to automatically redirect devices that fail 802.1X authentication into a restricted VLAN, lock down their traffic, and capture every attempt. This quick guide walks you through the essential Cisco IOS steps and monitoring tips. How would you handle auth failures in your network?\n\n——— Türkçe ———\n\n802.1X kimlik doğrulama hatalarını otomatik olarak ayrı bir VLAN’a yönlendirip trafiği kısıtlamayı ve her denemeyi kaydetmeyi öğrenin. Bu kısa rehberde temel Cisco IOS adımlarını ve izleme ipuçlarını bulacaksınız. Ağınızda kimlik doğrulama hatalarını nasıl yönetirsiniz?\n\n#AuthFailVLAN #NetworkSecurity #Cisco",
+   "status": "published",
+   "hook": "Never let a failed 802.1X login leave the port roaming.",
+   "duration_seconds": 29.0,
+   "youtube": {
+    "status": "published",
+    "video_id": "O2rEg67fiJQ"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18132929815833290"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18132929815833290",
+   "video_id": "O2rEg67fiJQ"
   }
  }
 }
