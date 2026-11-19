@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Silent WAN Failover Crashes Sites: Schedule Off-Peak Drills",
   "IPv6 not needed? Disable global routing on switches and routers",
   "Stop Using ignore_errors:yes – Prevent Silent Network Outages",
   "Rogue Routes Poison Routing Tables: Enable OSPF SHA Authentication",
@@ -100,7 +99,8 @@
   "WAN MTU Too Low? Boost Performance with Path MTU Tuning",
   "Never bulk‑change switch passwords without a single‑device test",
   "Redirect 802.1X Auth Failures to a Restricted VLAN",
-  "Primary TACACS+ outage? Configure local fallback to stay online"
+  "Primary TACACS+ outage? Configure local fallback to stay online",
+  "User Port Loops Cause Err‑Disable – Fix with PortFast & BPDU Guard"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8574,6 +8574,37 @@
    },
    "ig_id": "18091259150295404",
    "video_id": "BVhkhiF1SLs"
+  },
+  "5f8bf776": {
+   "title": "User Port Loops Cause Err‑Disable – Fix with PortFast & BPDU Guard",
+   "description": "Plugging an unauthorized mini‑switch into a user port can cause STP loops and a root bridge takeover. Enabling PortFast with BPDU Guard and configuring a 300‑second err‑disable recovery automatically shuts the port, removing the risk and saving manual intervention.\n\n#Shorts #BPDUGuard #NetworkSecurity #CiscoSwitches #STP #ErrDisable",
+   "tags": [
+    "BPDUGuard",
+    "NetworkSecurity",
+    "CiscoSwitches",
+    "STP",
+    "ErrDisable",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever see an err‑disable after plugging a rogue mini‑switch on a user port?\n\nA mini‑switch on an access port can start an STP loop and steal the root bridge. The quick fix is simple: enable PortFast on every access port, turn on BPDU Guard, and set a 300‑second err‑disable recovery. Combining all three stops the loop automatically, saving you from manual intervention.\n\nHave you encountered this in production? Drop a comment!",
+   "linkedin_caption": "Unauthorized mini‑switches can trigger STP loops and root bridge takeover. Enable PortFast & BPDU Guard to auto‑shut ports on err‑disable, cutting manual work. How do you protect user ports in your network? #Shorts #BPDUGuard #NetworkSecurity\n\n——— Türkçe ———\n\nYetkisiz mini‑switch, STP döngüleri ve kök köprü ele geçirilebilecek. PortFast & BPDU Guard ile err‑disable durumunda port otomatik kapanır, manuel müdahaleyi ortadan kaldırır. Kullanıcı portlarınızı ağınızda nasıl koruyorsunuz? #Shorts #BPDUGuard #NetworkSecurity\n\n#Shorts #BPDUGuard #NetworkSecurity",
+   "status": "published",
+   "hook": "Never let a mini‑switch sit on a user port.",
+   "duration_seconds": 24.2,
+   "youtube": {
+    "status": "published",
+    "video_id": "Rg8MmC4KwgY"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18113628998239632"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18113628998239632",
+   "video_id": "Rg8MmC4KwgY"
   }
  }
 }
