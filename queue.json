@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DHCP Snooping storm? Rate‑limit untrusted ports to protect servers",
   "Switch Web GUI Risks: Disable HTTP Server and Enforce SSH",
   "CDP & LLDP Leak Topology: Disable Discovery on Ports",
   "DHCP Starvation Crushes Switch CPU: Rate Limit Edge Ports",
@@ -100,7 +99,8 @@
   "Time Spoofing via NTP? Enforce Per‑Peer SHA‑256 Authentication",
   "LLDP/CDP Leaks on User Ports – Disable Discovery Now",
   "Secure Unused Ports by Shifting to a Blackhole VLAN and Shutdown",
-  "Stop Any‑Any Inter‑VLAN Rules – Apply Least‑privilege Port Policies"
+  "Stop Any‑Any Inter‑VLAN Rules – Apply Least‑privilege Port Policies",
+  "WAN MTU Too Low? Boost Performance with Path MTU Tuning"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8450,6 +8450,37 @@
    },
    "ig_id": "17991347376087349",
    "video_id": "32qYIyjjQAA"
+  },
+  "e7947413": {
+   "title": "WAN MTU Too Low? Boost Performance with Path MTU Tuning",
+   "description": "Fragmented packets on WAN links can cripple throughput. Optimizing MTU and enabling Path MTU Discovery restores speed and stability.\n\n#Shorts #MTUOptimization #NetworkEngineering #CyberSecurity #WAN #Performance",
+   "tags": [
+    "MTUOptimization",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "WAN",
+    "Performance",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever notice your WAN throttle like a traffic jam? Default MTU on WAN interfaces fragments packets, choking throughput. Set the interface MTU to the ISP‑recommended value (1500 or 9000), enable Path MTU Discovery, and make sure ICMP “Fragment‑Needed” messages aren't blocked. Verify your MTU/PMTU after any WAN tweak.\n\nWhich of these have you hit in production? Share below!\n\n#MTUOptimization #NetworkEngineering #CyberSecurity #WAN #Performance",
+   "linkedin_caption": "WAN MTU Too Low? Boost Performance with Path MTU Tuning. Fragmented packets on WAN links can cripple throughput. Optimizing MTU and enabling Path MTU Discovery restores speed and stability. Have any MTU tuning tips?\n\n——— Türkçe ———\n\nWAN MTU Çok Düşük mü? Path MTU Tuning ile performansı artırın. WAN bağlantılarındaki parçalanmış paketler throughput'u düşürebilir. MTU'yu optimize etmek ve Path MTU Discovery'yi etkinleştirmek hız ve stabiliteyi geri getirir. MTU ayarlama ipuçunuz var mı?\n\n#MTUOptimization #NetworkEngineering #Performance",
+   "status": "published",
+   "hook": "Never leave default MTU on WAN interfaces – it fragments traffic.",
+   "duration_seconds": 27.1,
+   "youtube": {
+    "status": "published",
+    "video_id": "d9KFRH74HWs"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18074587334785894"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18074587334785894",
+   "video_id": "d9KFRH74HWs"
   }
  }
 }
