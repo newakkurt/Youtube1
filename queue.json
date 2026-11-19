@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DHCP Starvation Crushes Switch CPU: Rate Limit Edge Ports",
   "Silent WAN Failover Crashes Sites: Schedule Off-Peak Drills",
   "IPv6 not needed? Disable global routing on switches and routers",
   "Stop Using ignore_errors:yes – Prevent Silent Network Outages",
@@ -100,7 +99,8 @@
   "Stop Any‑Any Inter‑VLAN Rules – Apply Least‑privilege Port Policies",
   "WAN MTU Too Low? Boost Performance with Path MTU Tuning",
   "Never bulk‑change switch passwords without a single‑device test",
-  "Redirect 802.1X Auth Failures to a Restricted VLAN"
+  "Redirect 802.1X Auth Failures to a Restricted VLAN",
+  "Primary TACACS+ outage? Configure local fallback to stay online"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8543,6 +8543,37 @@
    },
    "ig_id": "18132929815833290",
    "video_id": "O2rEg67fiJQ"
+  },
+  "85f5ff71": {
+   "title": "Primary TACACS+ outage? Configure local fallback to stay online",
+   "description": "When the primary TACACS+ server crashes, a fallback to the local database keeps authentication alive. Configure the IOS XE fallback command, pre‑create local users, and validate it in a lab before rolling out.\n\n#Shorts #TACACSfallback #NetworkSecurity #CiscoIOS #AAA #NetworkEngineering",
+   "tags": [
+    "TACACSfallback",
+    "NetworkSecurity",
+    "CiscoIOS",
+    "AAA",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Primary TACACS+ outage? Keep your network online by configuring a local fallback. Add ‘tacacs-server host x.x.x.x fallback local’ and make sure local accounts exist, then test in a lab before rolling out network‑wide. Which of these have you hit in production? Tell me in the comments. #TACACSfallback #NetworkSecurity #CiscoIOS #AAA #NetworkEngineering",
+   "linkedin_caption": "Primary TACACS+ outage? A fallback to the local database keeps authentication alive when the primary server crashes. Configure the IOS XE fallback command, pre-create local users, and validate it in a lab before rolling out to stay online. Have you tested your local fallback?\n\n——— Türkçe ———\n\nPrimary TACACS+ kesintisi mi var? Primary server çöktüğünde local database'e fallback yapmak authentication sürecini ayakta tutar. Çevrimiçi kalmak için IOS XE fallback command yapılandırın, local users önceden oluşturun ve dağıtımdan önce lab ortamında doğrulayın. Local fallback yapınızı test ettiniz mi?\n\n#TACACSfallback #NetworkSecurity #CiscoIOS",
+   "status": "published",
+   "hook": "Did your network just lose TACACS+? Primary server down, traffic stalls.",
+   "duration_seconds": 23.66,
+   "youtube": {
+    "status": "published",
+    "video_id": "BVhkhiF1SLs"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18091259150295404"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18091259150295404",
+   "video_id": "BVhkhiF1SLs"
   }
  }
 }
