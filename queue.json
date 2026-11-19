@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Rogue Routes Poison Routing Tables: Enable OSPF SHA Authentication",
   "VLAN Hopping Risks on Trunks: Change Native VLAN 1",
   "HA Split-Brain Outage: Isolate Heartbeat on Direct Ports",
   "Hardcoded Passwords in Python: Use Environment Variables",
@@ -100,7 +99,8 @@
   "Primary TACACS+ outage? Configure local fallback to stay online",
   "User Port Loops Cause Err‑Disable – Fix with PortFast & BPDU Guard",
   "Outdated Network Diagram? Auto‑Sync with NetBox & LibreNMS",
-  "Stop Broadcast Storms: Apply Storm‑Control with Shutdown Action"
+  "Stop Broadcast Storms: Apply Storm‑Control with Shutdown Action",
+  "Rogue DHCP Handing Bad IPs? Enable DHCP Snooping Trust"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8667,6 +8667,37 @@
    },
    "ig_id": "18472304377189115",
    "video_id": "FDWIH9KcAe0"
+  },
+  "4cd61e37": {
+   "title": "Rogue DHCP Handing Bad IPs? Enable DHCP Snooping Trust",
+   "description": "Stop rogue DHCP servers from hijacking default gateways across your LAN. Configure DHCP snooping trust exclusively on verified uplinks and authorized server ports.\n\n#Shorts #dhcpsnooping #networkengineering #cisco #cybersecurity #sysadmin",
+   "tags": [
+    "dhcpsnooping",
+    "networkengineering",
+    "cisco",
+    "cybersecurity",
+    "sysadmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Drowning in rogue DHCP offers? Keep your LAN safe with DHCP snooping.\nEnable it globally to flag every switch port as untrusted, then set ip dhcp snooping trust only on verified uplinks and authorized server ports. Only those trusted links will send DHCP offers and acknowledgements.\nEver seen this in production? Drop a comment!\n#dhcpsnooping #networkengineering #cisco #cybersecurity #sysadmin",
+   "linkedin_caption": "Are rogue DHCP servers handing bad IPs and hijacking default gateways across your LAN? Stop them by enabling DHCP snooping trust exclusively on verified uplinks and authorized server ports. Do you configure DHCP snooping trust on your LAN?\n\n——— Türkçe ———\n\nRogue DHCP sunucularının LAN üzerinde default gateway adreslerini ele geçirmesini engelleyin. DHCP snooping trust yapılandırmasını yalnızca doğrulanmış uplink ve yetkili sunucu portlarında etkinleştirin. LAN ortamınızda DHCP snooping trust yapılandırıyor musunuz?\n\n#dhcpsnooping #networkengineering #cybersecurity",
+   "status": "published",
+   "hook": "Never let untrusted access ports broadcast rogue DHCP offers to your clients.",
+   "duration_seconds": 34.82,
+   "youtube": {
+    "status": "published",
+    "video_id": "HaswL1RgtiI"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17980818426147435"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17980818426147435",
+   "video_id": "HaswL1RgtiI"
   }
  }
 }
