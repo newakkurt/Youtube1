@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Isolate Unused Switch Ports with Blackhole VLAN and Shutdown",
   "DHCP Snooping storm? Rate‑limit untrusted ports to protect servers",
   "Switch Web GUI Risks: Disable HTTP Server and Enforce SSH",
   "CDP & LLDP Leak Topology: Disable Discovery on Ports",
@@ -100,7 +99,8 @@
   "Inter‑VLAN Any‑Any Rule? Switch to Port‑Specific Allow Policy",
   "Time Spoofing via NTP? Enforce Per‑Peer SHA‑256 Authentication",
   "LLDP/CDP Leaks on User Ports – Disable Discovery Now",
-  "Secure Unused Ports by Shifting to a Blackhole VLAN and Shutdown"
+  "Secure Unused Ports by Shifting to a Blackhole VLAN and Shutdown",
+  "Stop Any‑Any Inter‑VLAN Rules – Apply Least‑privilege Port Policies"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8419,6 +8419,37 @@
    },
    "ig_id": "18173086336467840",
    "video_id": "U8b39RQZwaI"
+  },
+  "8774f9ca": {
+   "title": "Stop Any‑Any Inter‑VLAN Rules – Apply Least‑privilege Port Policies",
+   "description": "Learn why Any‑Any inter‑VLAN rules are a security risk and how to replace them with precise port and protocol policies. We also cover logging, monitoring, and handling extra protocols like FTP and SIP.\n\n#Shorts #LeastPrivilege #NetworkSecurity #Firewall #CyberSec #NetworkEngineering",
+   "tags": [
+    "LeastPrivilege",
+    "NetworkSecurity",
+    "Firewall",
+    "CyberSec",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Still blasting traffic with Any‑Any inter‑VLAN rules? Stop now. On FortiGate, replace those blanket rules with port‑and protocol‑specific policies – allow only TCP 80, UDP 53, or whatever your services need. Log each rule, add extra entries for FTP, SIP, or dynamic ports, and keep the Least Privilege mindset: only the ports you truly need. Have you encountered any of these rules in production? Share your experience in the comments. #LeastPrivilege #NetworkSecurity #Firewall #CyberSec #NetworkEngineering",
+   "linkedin_caption": "Discover why Any‑Any inter‑VLAN rules expose your network and how to replace them with precise port and protocol policies. We also explore logging, monitoring, and handling extra protocols like FTP and SIP. Are you ready to enforce least‑privilege firewall rules?\n\n——— Türkçe ———\n\nAny‑Any inter‑VLAN kurallarının ağınızı nasıl riske attığını ve bunları kesin port ve protokol politikalarıyla nasıl değiştirebileceğinizi öğrenin. Logging, monitoring ve FTP, SIP gibi ek protokollerin yönetimini de ele alıyoruz. En düşük ayrıcalıklı firewall kurallarını uygulamaya hazır mısınız?\n\n#LeastPrivilege #NetworkSecurity #Firewall",
+   "status": "published",
+   "hook": "Stop using Any‑Any inter‑VLAN firewall rules on FortiGate.",
+   "duration_seconds": 27.46,
+   "youtube": {
+    "status": "published",
+    "video_id": "32qYIyjjQAA"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17991347376087349"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17991347376087349",
+   "video_id": "32qYIyjjQAA"
   }
  }
 }
