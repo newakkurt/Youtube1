@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop Using ignore_errors:yes – Prevent Silent Network Outages",
   "Rogue Routes Poison Routing Tables: Enable OSPF SHA Authentication",
   "VLAN Hopping Risks on Trunks: Change Native VLAN 1",
   "HA Split-Brain Outage: Isolate Heartbeat on Direct Ports",
@@ -100,7 +99,8 @@
   "Redirect 802.1X Auth Failures to a Restricted VLAN",
   "Primary TACACS+ outage? Configure local fallback to stay online",
   "User Port Loops Cause Err‑Disable – Fix with PortFast & BPDU Guard",
-  "Outdated Network Diagram? Auto‑Sync with NetBox & LibreNMS"
+  "Outdated Network Diagram? Auto‑Sync with NetBox & LibreNMS",
+  "Stop Broadcast Storms: Apply Storm‑Control with Shutdown Action"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8636,6 +8636,37 @@
    },
    "ig_id": "18022462829949546",
    "video_id": "iEUbKmQM7bI"
+  },
+  "a95977ed": {
+   "title": "Stop Broadcast Storms: Apply Storm‑Control with Shutdown Action",
+   "description": "A broadcast storm from a loop or bad NIC can cripple an entire VLAN. Enable storm‑control on all ports, set a low broadcast threshold, and use shutdown (or trap) to keep the VLAN alive.\n\n#Shorts #stormcontrol #NetworkSecurity #Cisco #VLAN #ITOps",
+   "tags": [
+    "stormcontrol",
+    "NetworkSecurity",
+    "Cisco",
+    "VLAN",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Don’t let a broadcast storm bring your VLAN down. Enable storm‑control on every port – even uplinks – set a low 5 % broadcast limit, and pick shutdown (or trap if it’s supported). A tight threshold + aggressive action keeps the VLAN alive. \n\nWhat’s the most common broadcast‑storm trigger you’ve seen in production? Drop a comment. #stormcontrol #NetworkSecurity #Cisco #VLAN #ITOps",
+   "linkedin_caption": "Broadcast storms caused by loops or faulty NICs can bring down an entire VLAN. By enabling storm‑control on every port and configuring a low broadcast threshold with a shutdown (or trap) action, you can keep the VLAN running smoothly. How do you protect your network?\n\n——— Türkçe ———\n\nDöngü veya hatalı NIC kaynaklı yayın fırtınaları bir VLAN'ı tamamen devre dışı bırakabilir. Tüm portlarda storm‑control etkinleştirip düşük bir broadcast eşiği ve shutdown (veya trap) aksiyonu ayarlayarak VLAN'ın çalışmasını sürdürebilirsiniz. Ağınızı nasıl koruyorsunuz?\n\n#stormcontrol #NetworkSecurity #VLAN",
+   "status": "published",
+   "hook": "Never let a broadcast storm take down your VLAN.",
+   "duration_seconds": 26.6,
+   "youtube": {
+    "status": "published",
+    "video_id": "FDWIH9KcAe0"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18472304377189115"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18472304377189115",
+   "video_id": "FDWIH9KcAe0"
   }
  }
 }
