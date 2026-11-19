@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Switch Web GUI Risks: Disable HTTP Server and Enforce SSH",
   "CDP & LLDP Leak Topology: Disable Discovery on Ports",
   "DHCP Starvation Crushes Switch CPU: Rate Limit Edge Ports",
   "Silent WAN Failover Crashes Sites: Schedule Off-Peak Drills",
@@ -100,7 +99,8 @@
   "LLDP/CDP Leaks on User Ports – Disable Discovery Now",
   "Secure Unused Ports by Shifting to a Blackhole VLAN and Shutdown",
   "Stop Any‑Any Inter‑VLAN Rules – Apply Least‑privilege Port Policies",
-  "WAN MTU Too Low? Boost Performance with Path MTU Tuning"
+  "WAN MTU Too Low? Boost Performance with Path MTU Tuning",
+  "Never bulk‑change switch passwords without a single‑device test"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8481,6 +8481,37 @@
    },
    "ig_id": "18074587334785894",
    "video_id": "d9KFRH74HWs"
+  },
+  "0a82d476": {
+   "title": "Never bulk‑change switch passwords without a single‑device test",
+   "description": "Running bulk password changes with Paramiko or Netmiko can lock out your entire network if the script fails. Test the script on a single switch or in a lab first to guarantee safe rollout.\n\n#Shorts #PasswordChangeTest #NetworkEngineering #CyberSecurity #PythonAutomation #SwitchManagement",
+   "tags": [
+    "PasswordChangeTest",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "PythonAutomation",
+    "SwitchManagement",
+    "Shorts"
+   ],
+   "instagram_caption": "Think you can just push a bulk password change and all is well? Never run a bulk password change on live switches. Start with a Paramiko or Netmiko script on one test switch, validate login, command syntax, and error handling before scaling. A single failure can lock out every device, so dry‑run in a lab first. Have you ever hit a lockout after a bulk change? Tell me below. #PasswordChangeTest #NetworkEngineering #CyberSecurity #PythonAutomation #SwitchManagement",
+   "linkedin_caption": "Never bulk‑change switch passwords without a single‑device test. Running bulk changes with Paramiko or Netmiko can lock out your entire network if the script fails. Test the script on a single switch or in a lab first to guarantee safe rollout. Ready to test?\n\n——— Türkçe ———\n\nSwitch şifrelerini toplu olarak değiştirmeden önce tek bir cihaz test edin. Paramiko veya Netmiko ile toplu değişiklik, betik hata verdiğinde tüm ağı kilitleyebilir. Betiği tek bir switchte veya laboratufta önce test edin, güvenli dağıtım için. Test yapmaya hazır mısınız?\n\n#PasswordChangeTest #NetworkEngineering #CyberSecurity",
+   "status": "published",
+   "hook": "Never run a bulk password change on live switches.",
+   "duration_seconds": 20.46,
+   "youtube": {
+    "status": "published",
+    "video_id": "3UPgxF_H7Dk"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18181768798443989"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18181768798443989",
+   "video_id": "3UPgxF_H7Dk"
   }
  }
 }
