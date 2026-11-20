@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Hardcoded Passwords in Python: Use Environment Variables",
   "Silent Switch Config Drift: Audit Golden Config with Ansible",
   "Restrict Admin Access to Trusted IPs and HTTPS/SSH",
   "Stop Ignoring PSU & Fan SNMP Traps – Detect Hardware Failures Early",
@@ -100,7 +99,8 @@
   "Stop Broadcast Storms: Apply Storm‑Control with Shutdown Action",
   "Rogue DHCP Handing Bad IPs? Enable DHCP Snooping Trust",
   "Clock Skew from Rogue NTP? Enforce NTP Authentication",
-  "Blind Switch Config Drift: Track Changes with Git"
+  "Blind Switch Config Drift: Track Changes with Git",
+  "Secure DHCP Offers: Trust Only Uplink Ports"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8760,6 +8760,37 @@
    },
    "ig_id": "18163624978485358",
    "video_id": "-rujIzTg9yI"
+  },
+  "9025399e": {
+   "title": "Secure DHCP Offers: Trust Only Uplink Ports",
+   "description": "Protect your DHCP server by allowing only authorized uplink ports to send offers and acknowledgments. Use DHCP Snooping Trust settings to lock down every other port.\n\n#Shorts #DHCPTrust #NetworkSecurity #DHCP #SwitchHardening #Cisco",
+   "tags": [
+    "DHCPTrust",
+    "NetworkSecurity",
+    "DHCP",
+    "SwitchHardening",
+    "Cisco",
+    "Shorts"
+   ],
+   "instagram_caption": "Never let an untrusted port send DHCP offers! Use DHCP Snooping to monitor traffic and mark only your uplink ports as trusted with 'ip dhcp snooping trust'. Lock down all other ports—only uplinks get DHCP trust. How have you implemented this in your environment? #DHCPTrust #NetworkSecurity #SwitchHardening #DHCP #Cisco",
+   "linkedin_caption": "Protect your DHCP server by securing DHCP offers. Allow only authorized uplink ports to send offers and acknowledgments, and use DHCP Snooping Trust settings to lock down every other port. How do you manage DHCP Snooping Trust settings in your network?\n\n——— Türkçe ———\n\nDHCP offer ve acknowledgment mesajlarını yalnızca yetkili uplink portların göndermesine izin vererek DHCP server güvenliğini sağlayın. Diğer tüm portları sınırlandırmak için DHCP Snooping Trust ayarlarını kullanın. Ağınızda DHCP Snooping Trust ayarlarını nasıl yönetiyorsunuz?\n\n#DHCPTrust #NetworkSecurity #SwitchHardening",
+   "status": "published",
+   "hook": "Never let an untrusted switch port send DHCP offers or acknowledgments.",
+   "duration_seconds": 25.27,
+   "youtube": {
+    "status": "published",
+    "video_id": "kdOYddAag9c"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18123516226968136"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18123516226968136",
+   "video_id": "kdOYddAag9c"
   }
  }
 }
