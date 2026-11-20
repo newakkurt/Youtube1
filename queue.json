@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent VRF Leak in MPLS L3VPN: Enforce RT ACLs",
   "Config drift making switches misbehave? Set golden config alerts",
   "Fake Route Announcements? Stop Them with OSPF/EIGRP MD5 Authentication",
   "Unused IPv6 on Switches? Disable Routing to Reduce Attack Surface",
@@ -100,7 +99,8 @@
   "Secure DHCP Offers: Trust Only Uplink Ports",
   "Cable Tracing Delays Outage Recovery: Standardize Port Labels",
   "Prevent Fiber Link Crashes: Enable Spanning-Tree UDLD on Every Port",
-  "Config Drift Auto‑Fix Leads to Permission Chaos – Use Alert‑First Guard"
+  "Config Drift Auto‑Fix Leads to Permission Chaos – Use Alert‑First Guard",
+  "Stop using TFTP for backups – Switch to SFTP/SCP"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8884,6 +8884,37 @@
    },
    "ig_id": "18027076427715110",
    "video_id": "QbKqpSbZT_8"
+  },
+  "4c8461d1": {
+   "title": "Stop using TFTP for backups – Switch to SFTP/SCP",
+   "description": "TFTP sends configs and images in clear text, making them easy targets. Switch to SFTP or SCP to keep every backup encrypted and safe.\n\n#Shorts #SecureBackups #NetworkSecurity #Cybersecurity #SysAdmin #DataProtection",
+   "tags": [
+    "SecureBackups",
+    "NetworkSecurity",
+    "Cybersecurity",
+    "SysAdmin",
+    "DataProtection",
+    "Shorts"
+   ],
+   "instagram_caption": "TFTP is a no‑go for backups. TFTP sends configs and images in clear text, so credentials are exposed. Switch to SFTP – an SSH‑encrypted channel that's password‑protected and integrity‑checked. Or use SCP for a quick copy; it offers the same SSH security without extra setup. Which method are you using in production? Let me know in the comments! #SecureBackups #NetworkSecurity #Cybersecurity #SysAdmin #DataProtection",
+   "linkedin_caption": "Stop using TFTP for backups – Switch to SFTP/SCP. TFTP sends configs and images in clear text, making them easy targets. Switch to SFTP or SCP to keep every backup encrypted and safe. It ensures every backup is encrypted and secure. Any thoughts?\n\n——— Türkçe ———\n\nTFTP ile yedekleme yapmayı bırakın – SFTP/SCP'ye geçin. TFTP, konfigürasyonları ve görüntüleri düz metin olarak gönderir, bu da onları kolay hedefler yapar. Her yedeklemeyi şifreli ve güvende tutmak için SFTP veya SCP'ye geçin. Bu, her yedeklemenin şifreli ve güvenli olmasını sağlar. Bir düşünceniz var mı?\n\n#SecureBackups #NetworkSecurity #Cybersecurity",
+   "status": "published",
+   "hook": "Stop using TFTP for backups, it leaves credentials exposed.",
+   "duration_seconds": 29.53,
+   "youtube": {
+    "status": "published",
+    "video_id": "kt9SAnoWlNQ"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18033751742687360"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18033751742687360",
+   "video_id": "kt9SAnoWlNQ"
   }
  }
 }
