@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Config drift making switches misbehave? Set golden config alerts",
   "Fake Route Announcements? Stop Them with OSPF/EIGRP MD5 Authentication",
   "Unused IPv6 on Switches? Disable Routing to Reduce Attack Surface",
   "NAC Outage Freezes Switch Ports: Set Critical Auth",
@@ -100,7 +99,8 @@
   "Cable Tracing Delays Outage Recovery: Standardize Port Labels",
   "Prevent Fiber Link Crashes: Enable Spanning-Tree UDLD on Every Port",
   "Config Drift Auto‑Fix Leads to Permission Chaos – Use Alert‑First Guard",
-  "Stop using TFTP for backups – Switch to SFTP/SCP"
+  "Stop using TFTP for backups – Switch to SFTP/SCP",
+  "DHCP Snooping DB slows network? Set custom flash path & tune timeout"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8915,6 +8915,37 @@
    },
    "ig_id": "18033751742687360",
    "video_id": "kt9SAnoWlNQ"
+  },
+  "a1617a2c": {
+   "title": "DHCP Snooping DB slows network? Set custom flash path & tune timeout",
+   "description": "Learn how to keep DHCP Snooping from throttling your switch by using a dedicated flash folder and proper timeout settings. Follow these quick steps to boost stability and performance.\n\n#Shorts #DHCPsnooping #networking #cybersecurity #switches #networkengineer",
+   "tags": [
+    "DHCPsnooping",
+    "networking",
+    "cybersecurity",
+    "switches",
+    "networkengineer",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop your DHCP Snooping from choking your switch! \n\nNever let it write to the default flash directory. Create a dedicated folder on flash and point the snooping database there. Then bump the write‑timeout to a higher value—300 seconds is a good start. Keeping the DB off the default flash and tuning the timeout keeps the switch stable and performing.\n\nWhich of these tweaks have you hit in production? Drop a comment below or save/share if this helped you out!",
+   "linkedin_caption": "Discover how a dedicated flash folder and proper timeout settings can prevent DHCP Snooping from slowing your network. Follow these quick steps to boost stability and performance. Are you ready to fine‑tune your switches?\n\n——— Türkçe ———\n\nDHCP Snooping'in ağınızı yavaşlatmasına engel olmak için özel flash klasör ve uygun timeout ayarlarını nasıl kullanabileceğinizi öğrenin. Hızlı adımlarla stabilite ve performansı artırın. Switches'ınızı ince ayarlamaya hazırsınız mı?\n\n#DHCPsnooping #networking #switches",
+   "status": "published",
+   "hook": "Never let DHCP Snooping write to the default flash directory.",
+   "duration_seconds": 30.53,
+   "youtube": {
+    "status": "published",
+    "video_id": "t-_A3m_sVm4"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18131316298854055"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18131316298854055",
+   "video_id": "t-_A3m_sVm4"
   }
  }
 }
