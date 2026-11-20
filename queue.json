@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop Ignoring PSU & Fan SNMP Traps – Detect Hardware Failures Early",
   "Prevent VRF Leak in MPLS L3VPN: Enforce RT ACLs",
   "Config drift making switches misbehave? Set golden config alerts",
   "Fake Route Announcements? Stop Them with OSPF/EIGRP MD5 Authentication",
@@ -100,7 +99,8 @@
   "Blind Switch Config Drift: Track Changes with Git",
   "Secure DHCP Offers: Trust Only Uplink Ports",
   "Cable Tracing Delays Outage Recovery: Standardize Port Labels",
-  "Prevent Fiber Link Crashes: Enable Spanning-Tree UDLD on Every Port"
+  "Prevent Fiber Link Crashes: Enable Spanning-Tree UDLD on Every Port",
+  "Config Drift Auto‑Fix Leads to Permission Chaos – Use Alert‑First Guard"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8853,6 +8853,37 @@
    },
    "ig_id": "17954608230343237",
    "video_id": "R_c2JPyOi4M"
+  },
+  "850ac977": {
+   "title": "Config Drift Auto‑Fix Leads to Permission Chaos – Use Alert‑First Guard",
+   "description": "Auto‑remediation can backfire when it overwrites planned exceptions. Generate alerts, whitelist legit changes, and forward secured logs to your SIEM for safe correction.\n\n#Shorts #ConfigAlert #NetworkSecurity #ConfigManagement #Automation #CyberOps",
+   "tags": [
+    "ConfigAlert",
+    "NetworkSecurity",
+    "ConfigManagement",
+    "Automation",
+    "CyberOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Auto‑fixing a config drift without an alert first? That’s a recipe for chaos.\nEnable Config Guard to compare live configs against your approved template and whitelist legitimate changes before any remediation. Forward secured logs to your SIEM so you can verify before the fix happens.\nWhat’s your process for preventing unintended permission changes? Let me know in the comments.\n#ConfigAlert #NetworkSecurity #CyberOps #Automation #SIEM",
+   "linkedin_caption": "Auto‑remediation can backfire when it overwrites planned exceptions. In Config Drift Auto‑Fix, permission chaos can erupt—use an Alert‑First Guard. Generate alerts, whitelist legit changes, and forward secured logs to your SIEM for safe correction. Are you prepared to guard against such pitfalls?\n\n——— Türkçe ———\n\nAuto‑remediation, planlanmış istisnaları üzerine yazdığında geri dönüşü olabilir. Config Drift Auto‑Fix'te izin kaosu patlayabilir—Alert‑First Guard kullanın. Uyarılar oluşturun, geçerli değişiklikleri beyaz listeye ekleyin ve güvenli günlükleri SIEM'ye yönlendirin. Siz de bu tuzaklardan korunmaya hazır mısınız?\n\n#Shorts #ConfigAlert #NetworkSecurity",
+   "status": "published",
+   "hook": "Never auto‑fix a config drift without an alert first.",
+   "duration_seconds": 36.2,
+   "youtube": {
+    "status": "published",
+    "video_id": "QbKqpSbZT_8"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18027076427715110"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18027076427715110",
+   "video_id": "QbKqpSbZT_8"
   }
  }
 }
