@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Fake Route Announcements? Stop Them with OSPF/EIGRP MD5 Authentication",
   "Unused IPv6 on Switches? Disable Routing to Reduce Attack Surface",
   "NAC Outage Freezes Switch Ports: Set Critical Auth",
   "Unused Switch Ports: Blackhole VLAN + Shutdown Policy",
@@ -100,7 +99,8 @@
   "Prevent Fiber Link Crashes: Enable Spanning-Tree UDLD on Every Port",
   "Config Drift Auto‑Fix Leads to Permission Chaos – Use Alert‑First Guard",
   "Stop using TFTP for backups – Switch to SFTP/SCP",
-  "DHCP Snooping DB slows network? Set custom flash path & tune timeout"
+  "DHCP Snooping DB slows network? Set custom flash path & tune timeout",
+  "Stop Telnet & HTTP, Secure SSH with Bastion‑Only ACL"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8946,6 +8946,37 @@
    },
    "ig_id": "18131316298854055",
    "video_id": "t-_A3m_sVm4"
+  },
+  "2fcfc047": {
+   "title": "Stop Telnet & HTTP, Secure SSH with Bastion‑Only ACL",
+   "description": "Leaving Telnet and HTTP enabled invites easy compromise. Lock down remote access by disabling those services and limiting SSH to a trusted bastion host via ACL or line access‑class.\n\n#Shorts #SwitchSecurity #network #cybersecurity #ssh #acl",
+   "tags": [
+    "SwitchSecurity",
+    "network",
+    "cybersecurity",
+    "ssh",
+    "acl",
+    "Shorts"
+   ],
+   "instagram_caption": "Still using Telnet or HTTP on your switches? Stop now! Telnet and HTTP give attackers an easy way in. Disable them on every switch and lock down SSH to a trusted bastion host with an ACL or line access‑class. Use a bastion‑only ACL for SSH and turn off the web UI—simple steps that prevent a common attack vector. Have you already locked down your switches? Drop a comment or save this for your next audit. #SwitchSecurity #NetworkSecurity #SSH #ACL #CyberSec",
+   "linkedin_caption": "Stop Telnet & HTTP, secure SSH with Bastion‑Only ACL. Leaving Telnet/HTTP open invites compromise. Disable those services, limit SSH to a trusted bastion host via ACL or line access‑class. Ready to secure your SSH?\n\n——— Türkçe ———\n\nTelnet & HTTP'yi durdurun, SSH'yi Bastion‑Only ACL ile güvence altına alın. Telnet/HTTP açık bırakmak saldırıyı davet eder. Bu servisleri devre dışı bırakın, SSH'yi güvenilir bir bastion host'a ACL veya line access‑class ile sınırlayın. SSH güvenliğini sağlamaya hazır mısınız?\n\n#Shorts #SwitchSecurity #network",
+   "status": "published",
+   "hook": "Never run Telnet on production switches.",
+   "duration_seconds": 23.72,
+   "youtube": {
+    "status": "published",
+    "video_id": "1n-b9rzsDmU"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18119838137104021"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18119838137104021",
+   "video_id": "1n-b9rzsDmU"
   }
  }
 }
