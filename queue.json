@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "VLAN Hopping Risks on Trunks: Change Native VLAN 1",
   "HA Split-Brain Outage: Isolate Heartbeat on Direct Ports",
   "Hardcoded Passwords in Python: Use Environment Variables",
   "Silent Switch Config Drift: Audit Golden Config with Ansible",
@@ -100,7 +99,8 @@
   "User Port Loops Cause Err‑Disable – Fix with PortFast & BPDU Guard",
   "Outdated Network Diagram? Auto‑Sync with NetBox & LibreNMS",
   "Stop Broadcast Storms: Apply Storm‑Control with Shutdown Action",
-  "Rogue DHCP Handing Bad IPs? Enable DHCP Snooping Trust"
+  "Rogue DHCP Handing Bad IPs? Enable DHCP Snooping Trust",
+  "Clock Skew from Rogue NTP? Enforce NTP Authentication"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8698,6 +8698,37 @@
    },
    "ig_id": "17980818426147435",
    "video_id": "HaswL1RgtiI"
+  },
+  "b3e60fec": {
+   "title": "Clock Skew from Rogue NTP? Enforce NTP Authentication",
+   "description": "Unauthenticated NTP servers allow attackers to inject false time data and break critical security tokens. Enforce NTP authentication keys to ensure your network devices only synchronize with trusted peers.\n\n#Shorts #NTPAuthentication #NetworkSecurity #SysAdmin #Cisco #CyberSecurity",
+   "tags": [
+    "NTPAuthentication",
+    "NetworkSecurity",
+    "SysAdmin",
+    "Cisco",
+    "CyberSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Clock skew on your core? That’s a red flag, not a typo. Unauthenticated NTP packets let rogue servers flip your timestamps, breaking TLS certs, ticket lifetimes, and audit trails. The fix? Configure global authentication keys and bind them to every peer. Make cryptographic authentication mandatory so clock tampering is impossible. Have you already locked down NTP on your network? #NTPAuthentication #NetworkSecurity #SysAdmin #Cisco #CyberSecurity",
+   "linkedin_caption": "Clock Skew from Rogue NTP? Enforce NTP Authentication. Unauthenticated NTP servers let attackers inject false time data and break security tokens. Ensure your devices sync only with trusted peers. Are you ready to secure your network time? #NTPAuthentication #NetworkSecurity #CyberSecurity\n\n——— Türkçe ———\n\nClock Skew from Rogue NTP? Enforce NTP Authentication. Unauthenticated NTP servers allow attackers to inject false time data and break critical security tokens. Ensure your network devices sync only with trusted peers. Ağ zamanınızı güvence altına almak için hazırsınız mı? #NTPAuthentication #NetworkSecurity #CyberSecurity\n\n#NTPAuthentication #NetworkSecurity #CyberSecurity",
+   "status": "published",
+   "hook": "Never accept unauthenticated NTP packets on your core network infrastructure.",
+   "duration_seconds": 34.01,
+   "youtube": {
+    "status": "published",
+    "video_id": "K0eWVKsecJk"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17918790327496032"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17918790327496032",
+   "video_id": "K0eWVKsecJk"
   }
  }
 }
