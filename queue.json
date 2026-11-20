@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "HA Split-Brain Outage: Isolate Heartbeat on Direct Ports",
   "Hardcoded Passwords in Python: Use Environment Variables",
   "Silent Switch Config Drift: Audit Golden Config with Ansible",
   "Restrict Admin Access to Trusted IPs and HTTPS/SSH",
@@ -100,7 +99,8 @@
   "Outdated Network Diagram? Auto‑Sync with NetBox & LibreNMS",
   "Stop Broadcast Storms: Apply Storm‑Control with Shutdown Action",
   "Rogue DHCP Handing Bad IPs? Enable DHCP Snooping Trust",
-  "Clock Skew from Rogue NTP? Enforce NTP Authentication"
+  "Clock Skew from Rogue NTP? Enforce NTP Authentication",
+  "Blind Switch Config Drift: Track Changes with Git"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8729,6 +8729,37 @@
    },
    "ig_id": "17918790327496032",
    "video_id": "K0eWVKsecJk"
+  },
+  "870bbc5c": {
+   "title": "Blind Switch Config Drift: Track Changes with Git",
+   "description": "Stop relying on static text dumps to track critical router and switch configurations. Backing up running configs to Git gives your team complete visibility over who modified the network and when.\n\n#Shorts #NetworkAutomation #NetworkEngineering #GitOps #SysAdmin #NetDevOps",
+   "tags": [
+    "NetworkAutomation",
+    "NetworkEngineering",
+    "GitOps",
+    "SysAdmin",
+    "NetDevOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Tired of guessing who made a config change? \n\nBacking up switch configs to Git gives you a timestamped audit trail and turns messy text dumps into a fully accountable log. \n\nGit diff instantly spots syntax drift, while git blame shows who changed it. \n\nHave you integrated Git into your production network? Drop a comment! \n\n#GitOps #NetworkAutomation #NetDevOps #SysAdmin #NetworkEngineering",
+   "linkedin_caption": "Stop relying on static text dumps to track critical router and switch configurations. Backing up running configs to Git stops blind switch config drift and gives your team complete visibility over who modified the network and when. Do you track your network configurations with Git?\n\n——— Türkçe ———\n\nKritik router ve switch konfigürasyonlarını izlemek için statik text dump'lara güvenmeyi bırakın. Running config dosyalarını Git'e yedeklemek, blind switch config drift'i önler ve ekibinize ağda kimin ne zaman değişiklik yaptığını tam olarak gösterir. Ağ konfigürasyonlarınızı Git ile mi takip ediyorsunuz?\n\n#NetworkAutomation #GitOps #NetworkEngineering",
+   "status": "published",
+   "hook": "Always track network config backups in Git for instant change auditability.",
+   "duration_seconds": 30.03,
+   "youtube": {
+    "status": "published",
+    "video_id": "-rujIzTg9yI"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18163624978485358"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18163624978485358",
+   "video_id": "-rujIzTg9yI"
   }
  }
 }
