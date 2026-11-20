@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Restrict Admin Access to Trusted IPs and HTTPS/SSH",
   "Stop Ignoring PSU & Fan SNMP Traps – Detect Hardware Failures Early",
   "Prevent VRF Leak in MPLS L3VPN: Enforce RT ACLs",
   "Config drift making switches misbehave? Set golden config alerts",
@@ -100,7 +99,8 @@
   "Clock Skew from Rogue NTP? Enforce NTP Authentication",
   "Blind Switch Config Drift: Track Changes with Git",
   "Secure DHCP Offers: Trust Only Uplink Ports",
-  "Cable Tracing Delays Outage Recovery: Standardize Port Labels"
+  "Cable Tracing Delays Outage Recovery: Standardize Port Labels",
+  "Prevent Fiber Link Crashes: Enable Spanning-Tree UDLD on Every Port"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8822,6 +8822,37 @@
    },
    "ig_id": "17913436494583015",
    "video_id": "fUPv1BEb6cs"
+  },
+  "282244b4": {
+   "title": "Prevent Fiber Link Crashes: Enable Spanning-Tree UDLD on Every Port",
+   "description": "One‑way fiber failures can silently bring down your network. Enabling UDLD on all fiber ports ensures rapid detection and shutdown of those faulty links.\n\n#Shorts #UDLD #NetworkEngineering #Security #FiberOptics #Cisco",
+   "tags": [
+    "UDLD",
+    "NetworkEngineering",
+    "Security",
+    "FiberOptics",
+    "Cisco",
+    "Shorts"
+   ],
+   "instagram_caption": "Never let a silent fiber failure bring down your network. Enable UDLD globally with ‘spanning-tree udld enable’ on core switches, then set each interface – e.g., ‘interface TenGig0/1’ followed by ‘udld port aggressive’. Every fiber port must run UDLD to stop one‑way link crashes. Which of these have you hit in production? Tell me in the comments.\n#UDLD #NetworkEngineering #FiberOptics #Cisco #Security",
+   "linkedin_caption": "Prevent Fiber Link Crashes: Enable Spanning‑Tree UDLD on Every Port. One‑way fiber failures can silently bring down your network. Enabling UDLD on all fiber ports ensures rapid detection and shutdown of faulty links. Any tips to prevent fiber link crashes? #UDLD #NetworkEngineering #FiberOptics\n\n——— Türkçe ———\n\nFiber Bağlantı Çöküşlerini Önleyin: Her Portta Spanning‑Tree UDLD Etkinleştirin. Tek yönlü fiber hataları sessizce ağınızı düşürebilir. Tüm fiber portlarda UDLD etkinleştirildiğinde, hatalı bağlantılar hızlı tespit edilip kapatılır. Fiber bağlantı çöküşlerini önlemek için önerileriniz var mı? #UDLD #NetworkEngineering #FiberOptics\n\n#UDLD #NetworkEngineering #FiberOptics",
+   "status": "published",
+   "hook": "Never leave UDLD disabled on fiber links; it invites silent failures.",
+   "duration_seconds": 31.3,
+   "youtube": {
+    "status": "published",
+    "video_id": "R_c2JPyOi4M"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17954608230343237"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17954608230343237",
+   "video_id": "R_c2JPyOi4M"
   }
  }
 }
