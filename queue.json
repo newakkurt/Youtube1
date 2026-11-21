@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Unused Switch Ports: Blackhole VLAN + Shutdown Policy",
   "VoIP Roaming Drops: Enable 802.11r Fast BSS Transition",
   "TFTP Exposes Passwords: Secure Config Backups with SCP",
   "Default SNMP Leaks Topology: Restrict Access to NMS ACLs",
@@ -100,7 +99,8 @@
   "DHCP Snooping DB slows network? Set custom flash path & tune timeout",
   "Stop Telnet & HTTP, Secure SSH with Bastion‑Only ACL",
   "Switch SSH Exposed to User VLANs: Isolate with Mgmt VRF",
-  "SNMPv2c community strings expose network – switch to SNMPv3 authPriv"
+  "SNMPv2c community strings expose network – switch to SNMPv3 authPriv",
+  "Unlabeled Racks Stall Recovery: Standardize TIA-606 Port IDs"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9039,6 +9039,37 @@
    },
    "ig_id": "18103424963077418",
    "video_id": "HoF494ctyzw"
+  },
+  "0b624d16": {
+   "title": "Unlabeled Racks Stall Recovery: Standardize TIA-606 Port IDs",
+   "description": "Standardizing patch panel and switch port labeling with TIA-606 eliminates manual cable tracing during critical outages. Tagging both cable endpoints ensures immediate physical isolation and drastically reduces your network recovery time.\n\n#Shorts #NetworkCabling #NetworkEngineering #SysAdmin #DataCenter #NetOps",
+   "tags": [
+    "NetworkCabling",
+    "NetworkEngineering",
+    "SysAdmin",
+    "DataCenter",
+    "NetOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop wasting minutes chasing cables during outages—label them once, solve instantly. With ANSI TIA‑606, print the same rack‑panel‑switch ID on both cable ends and you’ll cut a 30‑minute hunt to a five‑second swap. Do you already label both ends of every cable? Drop your experience below! #TIA606 #NetworkCabling #DataCenter #NetOps #SysAdmin",
+   "linkedin_caption": "Unlabeled Racks Stall Recovery? Standardizing TIA-606 port IDs on patch panels and switches eliminates manual cable tracing during outages. By tagging both cable ends you enable instant physical isolation and cut recovery time. What’s your strategy for port ID standardization?\n\n——— Türkçe ———\n\nUnlabeled Racks Stall Recovery? TIA-606 port ID'lerini patch panel ve switch port etiketlemelerini standartlaştırmak, kritik kesintiler sırasında manuel kablo izleme ihtiyacını ortadan kaldırır. Her iki uçta etiketlemeyle anında fiziksel izoleleme mümkün olur ve kurtarma süresi büyük ölçüde azalır. Port ID standartlaştırma stratejiniz nedir?\n\n#NetworkCabling #TIA606 #SysAdmin",
+   "status": "published",
+   "hook": "Never trace tangled ethernet cables by hand during a production network outage.",
+   "duration_seconds": 29.23,
+   "youtube": {
+    "status": "published",
+    "video_id": "J10AxthlR08"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17979600536934634"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17979600536934634",
+   "video_id": "J10AxthlR08"
   }
  }
 }
