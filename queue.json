@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Root Bridge Election Storms: Hardcode STP Priority on Core",
   "Auto-config push outside maintenance window? Disable cron & GitHub Actions",
   "DHCP starvation crashes switch? Rate‑limit untrusted ports to protect CPU",
   "Physical Port Hijack Risk? Blackhole VLAN + Shutdown Fix",
@@ -100,7 +99,8 @@
   "Unlabeled Racks Stall Recovery: Standardize TIA-606 Port IDs",
   "Eliminate Wi‑Fi handoff drops – enable 802.11r Fast BSS",
   "MAB Devices Stall? Set Reauth & Inactivity Timers Correctly",
-  "VLAN Hopping on Trunks: Set Reserved Native VLAN & Blackhole"
+  "VLAN Hopping on Trunks: Set Reserved Native VLAN & Blackhole",
+  "Remove SNMPv2c Communities and Lock Access with ACL – Secure 3K Devices"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9163,6 +9163,37 @@
    },
    "ig_id": "18200148448393830",
    "video_id": "5w2Q2_YIEsM"
+  },
+  "d3781161": {
+   "title": "Remove SNMPv2c Communities and Lock Access with ACL – Secure 3K Devices",
+   "description": "Public SNMPv2c community strings expose every device in a large network. Switch to SNMPv3 authPriv and lock access with ACLs to protect the entire topology.\n\n#Shorts #SNMPv3 #NetworkSecurity #SNMP #ACL #InfoSec",
+   "tags": [
+    "SNMPv3",
+    "NetworkSecurity",
+    "SNMP",
+    "ACL",
+    "InfoSec",
+    "Shorts"
+   ],
+   "instagram_caption": "Still using the default public SNMP community string on your 3,000‑device network? Swap it out for SNMPv3 authPriv and lock down traffic with an ACL. That’s the fastest way to stop every device from being an open door. Have you already moved to SNMPv3 or stuck with v2c? Drop a comment or save for later. #SNMPv3 #ACL #NetworkSecurity #InfoSec #SNMP",
+   "linkedin_caption": "Public SNMPv2c community strings reveal every device in a large network. In this video we show how to remove those communities, switch to SNMPv3 authPriv and lock access with ACLs to protect the entire topology. How are you securing SNMP in your network?\n\n——— Türkçe ———\n\nGenel SNMPv2c topluluk dizeleri büyük bir ağdaki tüm cihazları ortaya çıkarıyor. Bu videoda toplulukları kaldırmayı, SNMPv3 authPriv'e geçmeyi ve ACL'lerle erişimi kilitleyerek topolojiyi korumayı gösteriyoruz. Ağınızdaki SNMP'yi nasıl güvence altına alıyorsunuz?\n\n#SNMPv3 #NetworkSecurity #InfoSec",
+   "status": "published",
+   "hook": "Stop using default public SNMP strings on every device.",
+   "duration_seconds": 25.83,
+   "youtube": {
+    "status": "published",
+    "video_id": "Gi1CosVV1xQ"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18077956538760184"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18077956538760184",
+   "video_id": "Gi1CosVV1xQ"
   }
  }
 }
