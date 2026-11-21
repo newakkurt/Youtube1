@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "VoIP Roaming Drops: Enable 802.11r Fast BSS Transition",
   "TFTP Exposes Passwords: Secure Config Backups with SCP",
   "Default SNMP Leaks Topology: Restrict Access to NMS ACLs",
   "Root Bridge Election Storms: Hardcode STP Priority on Core",
@@ -100,7 +99,8 @@
   "Stop Telnet & HTTP, Secure SSH with Bastion‑Only ACL",
   "Switch SSH Exposed to User VLANs: Isolate with Mgmt VRF",
   "SNMPv2c community strings expose network – switch to SNMPv3 authPriv",
-  "Unlabeled Racks Stall Recovery: Standardize TIA-606 Port IDs"
+  "Unlabeled Racks Stall Recovery: Standardize TIA-606 Port IDs",
+  "Eliminate Wi‑Fi handoff drops – enable 802.11r Fast BSS"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9070,6 +9070,37 @@
    },
    "ig_id": "17979600536934634",
    "video_id": "J10AxthlR08"
+  },
+  "0c112d03": {
+   "title": "Eliminate Wi‑Fi handoff drops – enable 802.11r Fast BSS",
+   "description": "Activate 802.11r Fast BSS Transition to remove latency during Wi‑Fi handoffs. This simple setting keeps VoIP calls and mobile sessions seamless across access points.\n\n#Shorts #FastBSS #NetworkEngineering #WiFi #Cybersecurity #Engineering",
+   "tags": [
+    "FastBSS",
+    "NetworkEngineering",
+    "WiFi",
+    "Cybersecurity",
+    "Engineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Tired of Wi‑Fi handoffs dropping VoIP calls? Stop letting Wi‑Fi handoffs drop calls and data. Apply the ft‑enable yes command inside the WLAN profile to enable 802.11r Fast BSS Transition. This simple setting removes latency and keeps voice and mobile sessions seamless across APs. Which of these have you hit in production? Tell me in the comments. #FastBSS #WiFi #NetworkEngineering #Cybersecurity #VoIP",
+   "linkedin_caption": "Enable 802.11r Fast BSS Transition to eliminate latency during Wi‑Fi handoffs. This simple setting ensures VoIP calls and mobile sessions remain seamless as devices move between access points. How are you handling handoff latency?\n\n——— Türkçe ———\n\n802.11r Fast BSS Transition'ı etkinleştirerek Wi‑Fi handoff'larındaki gecikmeyi ortadan kaldırın. Bu basit ayar, cihazlar erişim noktaları arasında geçerken VoIP aramaları ve mobil oturumların sorunsuz kalmasını sağlar. Handoff gecikmesini nasıl yönetiyorsunuz?\n\n#FastBSS #NetworkEngineering #WiFi",
+   "status": "published",
+   "hook": "Stop letting Wi‑Fi handoffs drop calls and data.",
+   "duration_seconds": 26.09,
+   "youtube": {
+    "status": "published",
+    "video_id": "8GS9InkRqQQ"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18146732431592850"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18146732431592850",
+   "video_id": "8GS9InkRqQQ"
   }
  }
 }
