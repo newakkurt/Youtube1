@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Physical Port Hijack Risk? Blackhole VLAN + Shutdown Fix",
   "Stop Root Guard Misuse – Enable Only on Trunk Ports",
   "SNMPv2c Communities Leak Topology – Switch to SNMPv3 authPriv and ACL",
   "Stop using TFTP for backups – Switch to SFTP or SCP",
@@ -100,7 +99,8 @@
   "VLAN Hopping on Trunks: Set Reserved Native VLAN & Blackhole",
   "Remove SNMPv2c Communities and Lock Access with ACL – Secure 3K Devices",
   "Limit Unused VTY Lines to Block Brute‑Force Logins",
-  "Control Plane Exposed on User VLANs? Split with Mgmt VRF"
+  "Control Plane Exposed on User VLANs? Split with Mgmt VRF",
+  "VLAN Frozen by Broadcast Storms: Configure Storm-Control"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9256,6 +9256,37 @@
    },
    "ig_id": "18054660086606033",
    "video_id": "yz8ThaKwfNY"
+  },
+  "007d72c8": {
+   "title": "VLAN Frozen by Broadcast Storms: Configure Storm-Control",
+   "description": "A faulty NIC or rogue patch cable can flood an entire VLAN with broadcast traffic and peg switch CPUs. Learn how to configure storm-control thresholds and handle err-disable port recovery properly.\n\n#Shorts #stormcontrol #networkengineering #cisco #switching #ccna",
+   "tags": [
+    "stormcontrol",
+    "networkengineering",
+    "cisco",
+    "switching",
+    "ccna",
+    "Shorts"
+   ],
+   "instagram_caption": "Broadcast storms turning your VLAN into a CPU‑eating monster? A rogue NIC or patch cable can flood every access port, pegging switch CPUs. Apply storm‑control broadcast level 5.0 on edge ports, set the action to shutdown, and enable errdisable recovery so the port restores automatically. Enforce broadcast thresholds on every access interface to keep your VLAN healthy.\n\nWhich storm‑control threshold have you had to enforce in production? Share your experience in the comments.\n#stormcontrol #networkengineering #cisco #switching #ccna",
+   "linkedin_caption": "A faulty NIC or a rogue patch cable can flood a VLAN with broadcast traffic, overwhelming switch CPUs. In this short, I show how to set storm‑control thresholds and correctly recover an err‑disable port. How do you protect your VLANs from broadcast storms?\n\n——— Türkçe ———\n\nArızalı bir NIC ya da kötü bir patch kablosu, bir VLAN'ı broadcast trafiğiyle doldurup switch CPU'larını zorlayabilir. Bu kısa videoda storm‑control eşiklerini nasıl ayarlayacağınızı ve err‑disable portun kurtarma sürecini anlatıyorum. VLAN'larınızı broadcast storm'lara karşı nasıl koruyorsunuz?\n\n#stormcontrol #networkengineering #cisco",
+   "status": "published",
+   "hook": "Stop letting a single faulty NIC pin switch CPUs at 100%.",
+   "duration_seconds": 30.48,
+   "youtube": {
+    "status": "published",
+    "video_id": "Ecm20CT8gYk"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18134458093686258"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18134458093686258",
+   "video_id": "Ecm20CT8gYk"
   }
  }
 }
