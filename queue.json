@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "NAC Outage Freezes Switch Ports: Set Critical Auth",
   "Unused Switch Ports: Blackhole VLAN + Shutdown Policy",
   "VoIP Roaming Drops: Enable 802.11r Fast BSS Transition",
   "TFTP Exposes Passwords: Secure Config Backups with SCP",
@@ -100,7 +99,8 @@
   "Stop using TFTP for backups – Switch to SFTP/SCP",
   "DHCP Snooping DB slows network? Set custom flash path & tune timeout",
   "Stop Telnet & HTTP, Secure SSH with Bastion‑Only ACL",
-  "Switch SSH Exposed to User VLANs: Isolate with Mgmt VRF"
+  "Switch SSH Exposed to User VLANs: Isolate with Mgmt VRF",
+  "SNMPv2c community strings expose network – switch to SNMPv3 authPriv"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9008,6 +9008,37 @@
    },
    "ig_id": "17962167534249493",
    "video_id": "01lM1ZRoGE4"
+  },
+  "fa3ca01b": {
+   "title": "SNMPv2c community strings expose network – switch to SNMPv3 authPriv",
+   "description": "Leaving SNMPv2c community strings like public or private exposes your entire network to easy interception. Switch to SNMPv3 authPriv and lock down access with an ACL that only allows trusted NMS IPs.\n\n#Shorts #SNMPv3 #NetworkSecurity #SNMP #Cisco #CyberSec",
+   "tags": [
+    "SNMPv3",
+    "NetworkSecurity",
+    "SNMP",
+    "Cisco",
+    "CyberSec",
+    "Shorts"
+   ],
+   "instagram_caption": "Think your network is safe with SNMPv2c? The clear‑text community strings like ‘public’ and ‘private’ expose you to anyone on the LAN sniffing them. Switch to SNMPv3 authPriv: configure a group, add a user with auth md5 and priv aes 256, then restrict access with an ACL that only allows your trusted NMS host. No more SNMPv2c, lock it down everywhere. Have you made the switch in your environment? Share your experience or save for future reference.\n#SNMPv3 #NetworkSecurity #CyberSec #Cisco #NMS",
+   "linkedin_caption": "SNMPv2c community strings like public or private expose your network to easy interception. Switch to SNMPv3 authPriv, lock down access with an ACL allowing only trusted NMS IPs. Engineers, what’s your current approach?\n\n——— Türkçe ———\n\nSNMPv2c community strings gibi public veya private, ağınızı kolayca ele geçirilebilir hale getiriyor. SNMPv3 authPriv’e geçin, sadece güvenilir NMS IP’lerine izin veren bir ACL ile erişimi kilitleyin. Mühendisler, şu anda hangi yaklaşımı kullanıyorsunuz?\n\n#SNMPv3 #NetworkSecurity #Cisco",
+   "status": "published",
+   "hook": "Stop using default SNMPv2c community strings like public and private.",
+   "duration_seconds": 50.46,
+   "youtube": {
+    "status": "published",
+    "video_id": "HoF494ctyzw"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18103424963077418"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18103424963077418",
+   "video_id": "HoF494ctyzw"
   }
  }
 }
