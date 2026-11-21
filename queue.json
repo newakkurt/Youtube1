@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Unused IPv6 on Switches? Disable Routing to Reduce Attack Surface",
   "NAC Outage Freezes Switch Ports: Set Critical Auth",
   "Unused Switch Ports: Blackhole VLAN + Shutdown Policy",
   "VoIP Roaming Drops: Enable 802.11r Fast BSS Transition",
@@ -100,7 +99,8 @@
   "Config Drift Auto‑Fix Leads to Permission Chaos – Use Alert‑First Guard",
   "Stop using TFTP for backups – Switch to SFTP/SCP",
   "DHCP Snooping DB slows network? Set custom flash path & tune timeout",
-  "Stop Telnet & HTTP, Secure SSH with Bastion‑Only ACL"
+  "Stop Telnet & HTTP, Secure SSH with Bastion‑Only ACL",
+  "Switch SSH Exposed to User VLANs: Isolate with Mgmt VRF"
  ],
  "items": {
   "dcdc2b1c": {
@@ -8977,6 +8977,37 @@
    },
    "ig_id": "18119838137104021",
    "video_id": "1n-b9rzsDmU"
+  },
+  "44ee2559": {
+   "title": "Switch SSH Exposed to User VLANs: Isolate with Mgmt VRF",
+   "description": "Allowing user VLANs direct SSH access to your switches leaves your control plane exposed despite TACACS authentication. Isolate management traffic into a dedicated VRF and restrict line VTY access strictly to authorized bastion hosts.\n\n#Shorts #ManagementPlane #NetworkSecurity #Cisco #NetworkEngineering #CyberSecurity",
+   "tags": [
+    "ManagementPlane",
+    "NetworkSecurity",
+    "Cisco",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Think your switch is safe just because TACACS says \"yes\"? Never let user VLANs SSH straight to the switch’s management IP. Relying on TACACS alone is reckless when every workstation can probe your line vty ports. Carve your management traffic into a dedicated VRF, bind an access‑class to your bastion, and shut down legacy HTTP/Telnet to lock the control plane. Which of these have you hit in production? Tell me in the comments. #ManagementPlane #NetworkSecurity #Cisco #NetworkEngineering #CyberSecurity",
+   "linkedin_caption": "Switch SSH exposed to User VLANs: isolate with Mgmt VRF. Direct SSH to switches leaves control plane vulnerable even with TACACS. Put management traffic in a dedicated VRF and limit line VTY to authorized bastion hosts. Have you isolated your switches?\n\n——— Türkçe ———\n\nSwitch SSH User VLAN'lere açık: Mgmt VRF ile izole edin. Switch'lara doğrudan SSH, TACACS olsa bile kontrol planını açığa çıkarıyor. Yönetim trafiğini ayrı bir VRF'ye koyun ve line VTY'yi yetkili bastion hostlarına sınırlandırın. Switchlerinizi izole ettiniz mi?\n\n#ManagementPlane #NetworkSecurity #Cisco",
+   "status": "published",
+   "hook": "Never let user VLANs establish SSH sessions to your switch management IP.",
+   "duration_seconds": 31.04,
+   "youtube": {
+    "status": "published",
+    "video_id": "01lM1ZRoGE4"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17962167534249493"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17962167534249493",
+   "video_id": "01lM1ZRoGE4"
   }
  }
 }
