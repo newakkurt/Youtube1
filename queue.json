@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DHCP starvation crashes switch? Rate‑limit untrusted ports to protect CPU",
   "Physical Port Hijack Risk? Blackhole VLAN + Shutdown Fix",
   "Stop Root Guard Misuse – Enable Only on Trunk Ports",
   "SNMPv2c Communities Leak Topology – Switch to SNMPv3 authPriv and ACL",
@@ -100,7 +99,8 @@
   "MAB Devices Stall? Set Reauth & Inactivity Timers Correctly",
   "VLAN Hopping on Trunks: Set Reserved Native VLAN & Blackhole",
   "Remove SNMPv2c Communities and Lock Access with ACL – Secure 3K Devices",
-  "Limit Unused VTY Lines to Block Brute‑Force Logins"
+  "Limit Unused VTY Lines to Block Brute‑Force Logins",
+  "Control Plane Exposed on User VLANs? Split with Mgmt VRF"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9225,6 +9225,37 @@
    },
    "ig_id": "17953178406086300",
    "video_id": "eF8NWbovAAQ"
+  },
+  "aa0b79d4": {
+   "title": "Control Plane Exposed on User VLANs? Split with Mgmt VRF",
+   "description": "Exposing switch management interfaces to user subnets leaves your control plane open to lateral attacks. Segregate your management VLAN into an isolated VRF to stop unauthorized access cold.\n\n#Shorts #ManagementPlane #NetworkEngineering #Cisco #NetworkSecurity #SysAdmin",
+   "tags": [
+    "ManagementPlane",
+    "NetworkEngineering",
+    "Cisco",
+    "NetworkSecurity",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Did you ever route a switch’s mgmt IP into a user VLAN? That’s a recipe for control‑plane chaos. Create a dedicated management VLAN, assign it to its own VRF, and strip it from the default routing table. That move keeps the control plane out of reach of user subnets and stops lateral attacks in their tracks. Have you isolated your mgmt plane in production? Drop a comment.\n#ManagementPlane #NetworkEngineering #Cisco #NetworkSecurity #VRF",
+   "linkedin_caption": "Exposing switch management interfaces to user VLANs leaves the control plane vulnerable to lateral attacks. By isolating the management VLAN in its own VRF, you can block unauthorized access and protect the network core. How do you secure your management plane?\n\n——— Türkçe ———\n\nSwitch yönetim arayüzlerini kullanıcı VLAN'larına açmak, kontrol düzlemini yatay saldırılara açık bırakır. Yönetim VLAN'ını ayrı bir VRF içinde izole ederek yetkisiz erişimi engelleyebilir ve ağ çekirdeğini koruyabilirsiniz. Yönetim düzleminizi nasıl güvence altına alıyorsunuz?\n\n#NetworkSecurity #ManagementPlane #SysAdmin",
+   "status": "published",
+   "hook": "Never route switch management IPs across standard user VLAN subnets.",
+   "duration_seconds": 24.99,
+   "youtube": {
+    "status": "published",
+    "video_id": "yz8ThaKwfNY"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18054660086606033"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18054660086606033",
+   "video_id": "yz8ThaKwfNY"
   }
  }
 }
