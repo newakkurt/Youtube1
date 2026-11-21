@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "TFTP Exposes Passwords: Secure Config Backups with SCP",
   "Default SNMP Leaks Topology: Restrict Access to NMS ACLs",
   "Root Bridge Election Storms: Hardcode STP Priority on Core",
   "Auto-config push outside maintenance window? Disable cron & GitHub Actions",
@@ -100,7 +99,8 @@
   "Switch SSH Exposed to User VLANs: Isolate with Mgmt VRF",
   "SNMPv2c community strings expose network – switch to SNMPv3 authPriv",
   "Unlabeled Racks Stall Recovery: Standardize TIA-606 Port IDs",
-  "Eliminate Wi‑Fi handoff drops – enable 802.11r Fast BSS"
+  "Eliminate Wi‑Fi handoff drops – enable 802.11r Fast BSS",
+  "MAB Devices Stall? Set Reauth & Inactivity Timers Correctly"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9101,6 +9101,37 @@
    },
    "ig_id": "18146732431592850",
    "video_id": "8GS9InkRqQQ"
+  },
+  "2c9fad67": {
+   "title": "MAB Devices Stall? Set Reauth & Inactivity Timers Correctly",
+   "description": "If you're using FortiNAC or RADIUS with MAC Authentication Bypass, mis‑configured reauth and inactivity timers can leave slow‑boot devices offline. Properly set these timers to match your longest boot time and keep MAB devices connected.\n\n#Shorts #MABTimers #NetworkSecurity #NAC #ITOps #CyberDefense",
+   "tags": [
+    "MABTimers",
+    "NetworkSecurity",
+    "NAC",
+    "ITOps",
+    "CyberDefense",
+    "Shorts"
+   ],
+   "instagram_caption": "Slow‑boot MAB devices stuck? Tune your timers.\n\nStop letting those devices get stuck in MAB. In FortiNAC or RADIUS, adjust the reauthentication timer and set the inactivity timer so idle MAB sessions don’t drop prematurely. Align both timers with the longest device start‑up time to keep everything online.\n\nWhat timer headaches have you tackled in production? Drop a comment.\n\n#MABTimers #NetworkSecurity #NAC #ITOps #CyberDefense",
+   "linkedin_caption": "If your FortiNAC or RADIUS setup with MAC Authentication Bypass has mis‑configured reauth and inactivity timers, devices may go offline during slow boot. Set timers to match longest boot time and keep MAB devices connected. Ready to tweak MAB timers?\n\n——— Türkçe ———\n\nFortiNAC veya RADIUS ile MAC Authentication Bypass kullandığınızda, reauth ve inactivity timer’lar yanlış ayarlandığında cihazlar yavaş başlatma sırasında çevrimdışı kalabilir. Timer’ları en uzun boot süresine göre ayarlayın ve MAB cihazlarının bağlı kalmasını sağlayın. MAB zamanlayıcılarını ayarlamaya hazır mısınız?\n\n#NetworkSecurity #NAC #ITOps",
+   "status": "published",
+   "hook": "Stop letting slow‑boot devices get stuck in MAB.",
+   "duration_seconds": 26.01,
+   "youtube": {
+    "status": "published",
+    "video_id": "LAdM_WrB9Qk"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18140446924702220"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18140446924702220",
+   "video_id": "LAdM_WrB9Qk"
   }
  }
 }
