@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Default SNMP Leaks Topology: Restrict Access to NMS ACLs",
   "Root Bridge Election Storms: Hardcode STP Priority on Core",
   "Auto-config push outside maintenance window? Disable cron & GitHub Actions",
   "DHCP starvation crashes switch? Rate‑limit untrusted ports to protect CPU",
@@ -100,7 +99,8 @@
   "SNMPv2c community strings expose network – switch to SNMPv3 authPriv",
   "Unlabeled Racks Stall Recovery: Standardize TIA-606 Port IDs",
   "Eliminate Wi‑Fi handoff drops – enable 802.11r Fast BSS",
-  "MAB Devices Stall? Set Reauth & Inactivity Timers Correctly"
+  "MAB Devices Stall? Set Reauth & Inactivity Timers Correctly",
+  "VLAN Hopping on Trunks: Set Reserved Native VLAN & Blackhole"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9132,6 +9132,37 @@
    },
    "ig_id": "18140446924702220",
    "video_id": "LAdM_WrB9Qk"
+  },
+  "cf2e8c43": {
+   "title": "VLAN Hopping on Trunks: Set Reserved Native VLAN & Blackhole",
+   "description": "Leaving default native VLAN 1 on trunks can trigger CDP errors and expose switches to double-tagging attacks. Learn how to isolate native VLANs across trunk ends and blackhole unused switchports properly.\n\n#Shorts #VLANHopping #NetworkSecurity #Cisco #Switching #CyberSecurity",
+   "tags": [
+    "VLANHopping",
+    "NetworkSecurity",
+    "Cisco",
+    "Switching",
+    "CyberSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Trunking on VLAN 1? That’s a recipe for double‑tagging attacks. Switch your native VLAN to a reserved value like 4095 on both ends of every trunk and shut idle ports into a blackhole VLAN. This eliminates STP errors and blocks attackers from hijacking traffic. Have you run into this in your own network? Drop a comment or save this for your next switch config. #VLANHopping #NetworkSecurity #Cisco #Switching #CyberSecurity",
+   "linkedin_caption": "Leaving default native VLAN 1 on trunks can cause CDP errors and expose switches to double‑tagging attacks. Learn how to set a reserved native VLAN and blackhole unused switchports to keep your network safe. Are you ready to secure your trunk links? #VLANHopping #NetworkSecurity #Cisco\n\n——— Türkçe ———\n\nDefault native VLAN 1’i trunk’lerde bırakmak CDP hatalarına yol açabilir ve anahtarları double-tagging saldırılarına maruz bırakabilir. Reserved native VLAN ayarlayıp kullanılmayan switchportları blackhole yaparak ağınızı koruma yöntemini öğrenin. Kalkanı güçlendirmeye hazır mısınız? #VLANHopping #NetworkSecurity #Cisco\n\n#VLANHopping #NetworkSecurity #Cisco",
+   "status": "published",
+   "hook": "Never leave trunk ports on default VLAN 1 across your switches.",
+   "duration_seconds": 28.47,
+   "youtube": {
+    "status": "published",
+    "video_id": "5w2Q2_YIEsM"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18200148448393830"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18200148448393830",
+   "video_id": "5w2Q2_YIEsM"
   }
  }
 }
