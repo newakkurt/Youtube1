@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Auto-config push outside maintenance window? Disable cron & GitHub Actions",
   "DHCP starvation crashes switch? Rate‑limit untrusted ports to protect CPU",
   "Physical Port Hijack Risk? Blackhole VLAN + Shutdown Fix",
   "Stop Root Guard Misuse – Enable Only on Trunk Ports",
@@ -100,7 +99,8 @@
   "Eliminate Wi‑Fi handoff drops – enable 802.11r Fast BSS",
   "MAB Devices Stall? Set Reauth & Inactivity Timers Correctly",
   "VLAN Hopping on Trunks: Set Reserved Native VLAN & Blackhole",
-  "Remove SNMPv2c Communities and Lock Access with ACL – Secure 3K Devices"
+  "Remove SNMPv2c Communities and Lock Access with ACL – Secure 3K Devices",
+  "Limit Unused VTY Lines to Block Brute‑Force Logins"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9194,6 +9194,37 @@
    },
    "ig_id": "18077956538760184",
    "video_id": "Gi1CosVV1xQ"
+  },
+  "9a9a5d73": {
+   "title": "Limit Unused VTY Lines to Block Brute‑Force Logins",
+   "description": "Limiting unused VTY lines stops simultaneous brute‑force login attempts. Follow these simple commands to lock down your device.\n\n#Shorts #VTYsecurity #networksecurity #cybersecurity #networkengineering #infosec",
+   "tags": [
+    "VTYsecurity",
+    "networksecurity",
+    "cybersecurity",
+    "networkengineering",
+    "infosec",
+    "Shorts"
+   ],
+   "instagram_caption": "Think your router’s VTYs are safe? Think again.\n\nLeaving unused VTY lines open invites brute‑force attacks. Tighten the count and set a session limit to keep your device in check.\n\nUse a minimal range like 'line vty 0 4' and cap sessions with 'session-limit 5'. Shut down idle slots with 'line vty 5 15 shutdown'. Never exceed the needed VTY count; keep it minimal.\n\nHave you hit these limits in production? Drop a comment or save for future reference.\n\n#VTYsecurity #networksecurity #cybersecurity #networkengineering #infosec",
+   "linkedin_caption": "Learn how to limit unused VTY lines to block brute‑force logins. By stopping simultaneous brute‑force attempts, you lock down your device with simple commands. Protect your network—follow these steps. Engineers, how will you secure your VTY lines?\n\n——— Türkçe ———\n\nUnused VTY satırlarını sınırlayarak brute‑force girişlerini engeller. Aynı anda gerçekleşen brute‑force giriş denemeleri durdurularak cihazınız basit komutlarla kilitlenir. Ağınızı koruyun – bu adımları izleyin. Mühendisler, VTY satırlarını nasıl güvence altına alırsınız?\n\n#VTYsecurity #networksecurity #infosec",
+   "status": "published",
+   "hook": "Leave unused VTY lines open and invite brute‑force attacks.",
+   "duration_seconds": 28.99,
+   "youtube": {
+    "status": "published",
+    "video_id": "eF8NWbovAAQ"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17953178406086300"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17953178406086300",
+   "video_id": "eF8NWbovAAQ"
   }
  }
 }
