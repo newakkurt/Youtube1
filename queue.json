@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Switch Reboot Wipes Sticky MACs: Run Write Memory",
   "Firewall GUI Exposed: Restrict Admin Access to Secure IPs",
   "Rogue Switches on Edge Ports: Cap Port Security Max MAC",
   "Prevent Fake OSPF/EIGRP Announcements with MD5/SHA Authentication",
@@ -100,7 +99,8 @@
   "VLAN Frozen by Broadcast Storms: Configure Storm-Control",
   "Prevent Multicast Drops: Baseline Access Port Storm-Control",
   "Stop DHCP Rate‑Limit on Trusted Uplinks – Preserve IP Allocation",
-  "Stop Unused Switch Ports Backdoor Risk – Blackhole VLAN & Shutdown"
+  "Stop Unused Switch Ports Backdoor Risk – Blackhole VLAN & Shutdown",
+  "Unauthenticated First-Hop Redundancy? Add MD5 Auth to HSRP, VRRP, GLBP"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9380,6 +9380,37 @@
    },
    "ig_id": "18128425339901383",
    "video_id": "d8yfzY_HEQE"
+  },
+  "8537e255": {
+   "title": "Unauthenticated First-Hop Redundancy? Add MD5 Auth to HSRP, VRRP, GLBP",
+   "description": "Learn how to lock down HSRP, VRRP, and GLBP with identical MD5 passwords. Authentication blocks rogue routers, but remember to protect CLI access as well.\n\n#Shorts #FirstHopAuth #NetworkSecurity #Cisco #RouterHardening #SysAdmin",
+   "tags": [
+    "FirstHopAuth",
+    "NetworkSecurity",
+    "Cisco",
+    "RouterHardening",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Think your First‑Hop redundancy is secure? Think again.\n\nAdd MD5 auth to HSRP, VRRP, and GLBP: \n- HSRP: `standby authentication md5 MySecret`\n- VRRP: `vrrp authentication md5 MySecret`\n- GLBP: `glbp authentication md5 MySecret` – keep the same password on all routers.\n\nAuthentication stops rogue routers, but don’t forget to lock CLI access with role‑based passwords.\n\nWhat authentication method have you deployed in production? Share in the comments!\n\n#FirstHopAuth #NetworkSecurity #Cisco #RouterHardening #SysAdmin",
+   "linkedin_caption": "Secure your first‑hop redundancy by adding MD5 authentication to HSRP, VRRP, and GLBP. Same passwords stop rogue routers, but keep CLI access protected too. How do you secure your first‑hop redundancy?\n\n——— Türkçe ———\n\nHSRP, VRRP ve GLBP’ye MD5 auth ekleyerek ilk‑hop yedekliliğinizi koruyun. Aynı şifreler kötü niyetli yönlendiricileri bloke eder, ama CLI erişimini de korumayı unutmayın. İlk‑hop yedekliliğinizi nasıl güvenleştirirsiniz?\n\n#NetworkSecurity #Cisco #RouterHardening",
+   "status": "published",
+   "hook": "Never add a router without authentication on First-Hop Redundancy.",
+   "duration_seconds": 42.38,
+   "youtube": {
+    "status": "published",
+    "video_id": "XphZAZbRsbE"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17978006934172719"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17978006934172719",
+   "video_id": "XphZAZbRsbE"
   }
  }
 }
