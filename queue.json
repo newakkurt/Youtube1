@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Rogue Switches on Edge Ports: Cap Port Security Max MAC",
   "Prevent Fake OSPF/EIGRP Announcements with MD5/SHA Authentication",
   "DHCP Snooping Rate‑Limit: Stop Storms with 15 pps on Untrusted Ports",
   "Syslog Event Order Confusion: Enable Millisecond Timestamps",
@@ -100,7 +99,8 @@
   "Stop DHCP Rate‑Limit on Trusted Uplinks – Preserve IP Allocation",
   "Stop Unused Switch Ports Backdoor Risk – Blackhole VLAN & Shutdown",
   "Unauthenticated First-Hop Redundancy? Add MD5 Auth to HSRP, VRRP, GLBP",
-  "Never Lose DHCP Snooping Bindings – Export to TFTP Before Reload"
+  "Never Lose DHCP Snooping Bindings – Export to TFTP Before Reload",
+  "Routing Leaks on Access Ports: Fix with Passive Interface"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9442,6 +9442,37 @@
    },
    "ig_id": "18147589516579213",
    "video_id": "ymUMesRsNqU"
+  },
+  "21911a66": {
+   "title": "Routing Leaks on Access Ports: Fix with Passive Interface",
+   "description": "Broadcasting routing updates to access layer ports leaks network topology and invites rogue adjacencies. Configure passive-interface default under OSPF or EIGRP to secure your edge.\n\n#Shorts #PassiveInterface #NetworkEngineering #Cisco #CyberSecurity #RoutingSecurity",
+   "tags": [
+    "PassiveInterface",
+    "NetworkEngineering",
+    "Cisco",
+    "CyberSecurity",
+    "RoutingSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Did you know your access ports could be silently leaking your routing secrets? End hosts don’t need routing updates, so broadcasting hellos on user ports wastes CPU and exposes your topology. The fix? Set passive-interface default under OSPF or EIGRP, then enable only your core uplinks. That silences edge ports and stops rogue neighbors. Have you run into this in production? Share your story in the comments. #PassiveInterface #NetworkSecurity #Cisco #OSPF #EIGRP",
+   "linkedin_caption": "Routing leaks on access ports expose your network topology and invite rogue adjacencies. Configure passive‑interface default under OSPF or EIGRP to stop unwanted broadcasts and secure the edge. How do you protect your edge?\n\n——— Türkçe ———\n\nAccess portlarda yönlendirme sızıntıları ağ topolojinizi ifşa eder ve sahte komşulukları davet eder. OSPF veya EIGRP altında passive‑interface default yapılandırarak istenmeyen yayınları durdurup kenarı güvenli hâle getirebilirsiniz. Kenarınızı nasıl koruyorsunuz?\n\n#PassiveInterface #NetworkEngineering #RoutingSecurity",
+   "status": "yt_failed",
+   "hook": "Never leak dynamic routing updates down to user access ports.",
+   "duration_seconds": 34.27,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18155934184532186"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18155934184532186",
+   "file_id": "BAACAgQAAxkDAAIGZGsDJIonorkCtnGTA2RvUr4-zhmxAALFHgACpichUFi3ismqlVvwPQQ",
+   "message_id": 1636
   }
  }
 }
