@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop Root Guard Misuse – Enable Only on Trunk Ports",
   "SNMPv2c Communities Leak Topology – Switch to SNMPv3 authPriv and ACL",
   "Stop using TFTP for backups – Switch to SFTP or SCP",
   "Switch Reboot Wipes Sticky MACs: Run Write Memory",
@@ -100,7 +99,8 @@
   "Remove SNMPv2c Communities and Lock Access with ACL – Secure 3K Devices",
   "Limit Unused VTY Lines to Block Brute‑Force Logins",
   "Control Plane Exposed on User VLANs? Split with Mgmt VRF",
-  "VLAN Frozen by Broadcast Storms: Configure Storm-Control"
+  "VLAN Frozen by Broadcast Storms: Configure Storm-Control",
+  "Prevent Multicast Drops: Baseline Access Port Storm-Control"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9287,6 +9287,37 @@
    },
    "ig_id": "18134458093686258",
    "video_id": "Ecm20CT8gYk"
+  },
+  "8094a038": {
+   "title": "Prevent Multicast Drops: Baseline Access Port Storm-Control",
+   "description": "Aggressive storm-control thresholds can silently drop legitimate multicast video and industrial control traffic. Learn how to configure storm-control traps to baseline access ports before enabling port shutdown.\n\n#Shorts #StormControl #NetworkEngineering #CiscoSwitch #SysAdmin #VLAN",
+   "tags": [
+    "StormControl",
+    "NetworkEngineering",
+    "CiscoSwitch",
+    "SysAdmin",
+    "VLAN",
+    "Shorts"
+   ],
+   "instagram_caption": "Tried cutting storm‑control too hard? You’re risking multicast loss. Never set aggressive storm‑control thresholds on user ports without baseline monitoring – a bad NIC or loop can flood broadcast traffic and freeze your entire VLAN. Configure broadcast and multicast storm‑control thresholds with trap alerts before enforcing port shutdown so live traffic stays intact. Overly strict limits can kill industrial multicast streams, so monitor first, then tighten. Have you hit a storm‑control threshold in production? Share your experience. #StormControl #NetworkEngineering #CiscoSwitch #VLAN #SysAdmin",
+   "linkedin_caption": "Aggressive storm‑control thresholds can silently drop legitimate multicast video and industrial control traffic. In this short, I show how to set storm‑control traps and baseline access ports before enabling port shutdown, protecting your network. How do you safeguard multicast traffic on your switches?\n\n——— Türkçe ———\n\nAgresif storm‑control eşikleri, meşru multicast video ve endüstriyel kontrol trafiğini sessizce düşürebilir. Bu kısa videoda, storm‑control tuzaklarını ayarlamayı ve port kapatma öncesinde erişim portlarını baseline etmeyi gösteriyorum, ağınızı koruyarak. Anahtarlarınızda multicast trafiğini nasıl koruyorsunuz?\n\n#StormControl #NetworkEngineering #CiscoSwitch",
+   "status": "published",
+   "hook": "Never set aggressive storm-control thresholds on user ports without baseline monitoring.",
+   "duration_seconds": 27.68,
+   "youtube": {
+    "status": "published",
+    "video_id": "_C9ILSQA4VM"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17999585670101817"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17999585670101817",
+   "video_id": "_C9ILSQA4VM"
   }
  }
 }
