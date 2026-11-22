@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop using TFTP for backups – Switch to SFTP or SCP",
   "Switch Reboot Wipes Sticky MACs: Run Write Memory",
   "Firewall GUI Exposed: Restrict Admin Access to Secure IPs",
   "Rogue Switches on Edge Ports: Cap Port Security Max MAC",
@@ -100,7 +99,8 @@
   "Control Plane Exposed on User VLANs? Split with Mgmt VRF",
   "VLAN Frozen by Broadcast Storms: Configure Storm-Control",
   "Prevent Multicast Drops: Baseline Access Port Storm-Control",
-  "Stop DHCP Rate‑Limit on Trusted Uplinks – Preserve IP Allocation"
+  "Stop DHCP Rate‑Limit on Trusted Uplinks – Preserve IP Allocation",
+  "Stop Unused Switch Ports Backdoor Risk – Blackhole VLAN & Shutdown"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9349,6 +9349,37 @@
    },
    "ig_id": "18652345426022023",
    "video_id": "cb3LMYHMvDA"
+  },
+  "39adfccd": {
+   "title": "Stop Unused Switch Ports Backdoor Risk – Blackhole VLAN & Shutdown",
+   "description": "Unused switch ports are easy entry points for attackers. Move them to a blackhole VLAN and shut them down to keep your network safe.\n\n#Shorts #BlackholeVLAN #NetworkSecurity #Cisco #Cybersecurity #ITOps",
+   "tags": [
+    "BlackholeVLAN",
+    "NetworkSecurity",
+    "Cisco",
+    "Cybersecurity",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Is that idle port on your switch still open? Never leave an unused port active—it’s a door to attackers. In production, we move idle interfaces to a blackhole VLAN and immediately shut them down to block physical access. Have you quarantined unused ports? #BlackholeVLAN #NetworkSecurity #Cisco #Cybersecurity #ITOps",
+   "linkedin_caption": "Unused switch ports are easy entry points for attackers. By moving them to a blackhole VLAN and shutting them down, you reduce the risk and keep your network safe. Engineers, how do you secure idle ports? #BlackholeVLAN #NetworkSecurity #Cybersecurity\n\n——— Türkçe ———\n\nUnused switch portları, saldırganlar için kolay giriş noktasıdır. Bu portları bir blackhole VLAN’a taşıyıp kapatarak riski azaltır ve ağınızı güvenli tutarsınız. Mühendisler, boş portları nasıl güvenli hâle getiriyorsunuz? #BlackholeVLAN #NetworkSecurity #Cybersecurity\n\n#BlackholeVLAN #NetworkSecurity #Cybersecurity",
+   "status": "published",
+   "hook": "Never leave unused switch ports active—they’re open doors.",
+   "duration_seconds": 22.26,
+   "youtube": {
+    "status": "published",
+    "video_id": "d8yfzY_HEQE"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18128425339901383"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18128425339901383",
+   "video_id": "d8yfzY_HEQE"
   }
  }
 }
