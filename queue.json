@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "SNMPv2c Communities Leak Topology – Switch to SNMPv3 authPriv and ACL",
   "Stop using TFTP for backups – Switch to SFTP or SCP",
   "Switch Reboot Wipes Sticky MACs: Run Write Memory",
   "Firewall GUI Exposed: Restrict Admin Access to Secure IPs",
@@ -100,7 +99,8 @@
   "Limit Unused VTY Lines to Block Brute‑Force Logins",
   "Control Plane Exposed on User VLANs? Split with Mgmt VRF",
   "VLAN Frozen by Broadcast Storms: Configure Storm-Control",
-  "Prevent Multicast Drops: Baseline Access Port Storm-Control"
+  "Prevent Multicast Drops: Baseline Access Port Storm-Control",
+  "Stop DHCP Rate‑Limit on Trusted Uplinks – Preserve IP Allocation"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9318,6 +9318,37 @@
    },
    "ig_id": "17999585670101817",
    "video_id": "_C9ILSQA4VM"
+  },
+  "536387bc": {
+   "title": "Stop DHCP Rate‑Limit on Trusted Uplinks – Preserve IP Allocation",
+   "description": "Applying DHCP rate‑limits on trusted uplink ports can choke legitimate server traffic and halt IP allocation. Remove the limit or isolate those ports to keep your network running smoothly.\n\n#Shorts #DHCPUplink #NetworkEngineering #Cybersecurity #DataCenter #ITOps",
+   "tags": [
+    "DHCPUplink",
+    "NetworkEngineering",
+    "Cybersecurity",
+    "DataCenter",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Don’t let a DHCP rate‑limit choke your trusted uplinks—servers depend on those packets. Remove the limit or move trusted ports to a dedicated VLAN and keep DHCP traffic flowing smoothly. Have you hit a DHCP drop on an uplink? Drop a comment below or save this for your next design. #DHCP #NetworkEngineering #Cybersecurity #ITOps #DataCenter",
+   "linkedin_caption": "Stop DHCP Rate‑Limit on Trusted Uplinks – Preserve IP Allocation. Applying DHCP rate‑limits on trusted uplink ports can choke legitimate server traffic and halt IP allocation. Remove the limit or isolate those ports to keep your network running smoothly. Are you ready to optimize your network?\n\n——— Türkçe ———\n\nStop DHCP Rate‑Limit on Trusted Uplinks – Preserve IP Allocation. Güvenilir uplink portlarına DHCP rate‑limits uygulamak, meşru sunucu trafiğini tıkayabilir ve IP allocation'ı durdurabilir. Limit'i kaldırın veya bu portları izole edin, böylece ağınız sorunsuz çalışmaya devam eder. Ağınızı optimize etmeye hazır mısınız?\n\n#DHCPUplink #NetworkEngineering #Cybersecurity",
+   "status": "published",
+   "hook": "Never rate-limit DHCP on trusted uplink ports.",
+   "duration_seconds": 22.2,
+   "youtube": {
+    "status": "published",
+    "video_id": "cb3LMYHMvDA"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18652345426022023"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18652345426022023",
+   "video_id": "cb3LMYHMvDA"
   }
  }
 }
