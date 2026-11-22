@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent Fake OSPF/EIGRP Announcements with MD5/SHA Authentication",
   "DHCP Snooping Rate‑Limit: Stop Storms with 15 pps on Untrusted Ports",
   "Syslog Event Order Confusion: Enable Millisecond Timestamps",
   "STP Loops on Trunks: Enable UDLD Aggressive and Loop Guard",
@@ -100,7 +99,8 @@
   "Stop Unused Switch Ports Backdoor Risk – Blackhole VLAN & Shutdown",
   "Unauthenticated First-Hop Redundancy? Add MD5 Auth to HSRP, VRRP, GLBP",
   "Never Lose DHCP Snooping Bindings – Export to TFTP Before Reload",
-  "Routing Leaks on Access Ports: Fix with Passive Interface"
+  "Routing Leaks on Access Ports: Fix with Passive Interface",
+  "Avoid BPDU Filter Mistakes on Access Ports – Preserve Loop Protection"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9473,6 +9473,37 @@
    "ig_id": "18155934184532186",
    "file_id": "BAACAgQAAxkDAAIGZGsDJIonorkCtnGTA2RvUr4-zhmxAALFHgACpichUFi3ismqlVvwPQQ",
    "message_id": 1636
+  },
+  "5fe16f47": {
+   "title": "Avoid BPDU Filter Mistakes on Access Ports – Preserve Loop Protection",
+   "description": "Enabling BPDU Filter on the wrong ports disables STP loop protection, exposing your network to storms. Learn the safe way to use BPDU Filter or switch to BPDU Guard for edge ports.\n\n#Shorts #BPDUFilter #NetworkEngineering #SwitchSecurity #SpanningTree #LoopPrevention",
+   "tags": [
+    "BPDUFilter",
+    "NetworkEngineering",
+    "SwitchSecurity",
+    "SpanningTree",
+    "LoopPrevention",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop breaking STP loop protection with a single config mistake. Never enable BPDU Filter on a user access port – it disables the BPDUs that guard against storms. Use BPDU Filter only on edge or isolated uplinks, or better yet, enable BPDU Guard on the edge. Which of these have you hit in production? Comment below. #BPDUFilter #NetworkEngineering #SwitchSecurity #SpanningTree #LoopPrevention",
+   "linkedin_caption": "Enabling BPDU Filter on the wrong access ports disables STP loop protection, exposing your network to storms. To avoid these mistakes and preserve loop protection, learn the safe way to use BPDU Filter or switch to BPDU Guard for edge ports. Which one do you prefer on your edge ports?\n\n——— Türkçe ———\n\nBPDU Filter'ı yanlış access port'larda etkinleştirmek STP loop protection özelliğini devre dışı bırakır ve ağınızı storm riskine maruz bırakır. Loop protection'ı korumak için BPDU Filter'ın güvenli kullanımını öğrenin veya edge port'lar için BPDU Guard'a geçin. Edge port'larınızda hangisini tercih ediyorsunuz?\n\n#BPDUFilter #BPDUGuard #NetworkEngineering",
+   "status": "yt_failed",
+   "hook": "Never enable BPDU Filter on a user access port.",
+   "duration_seconds": 30.1,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18128576293920474"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18128576293920474",
+   "file_id": "BAACAgQAAxkDAAIGaGsDL8TAlyNlaXARA5Z-v6nhOjGEAALOHgACpichUKLIcRD1f5pYPQQ",
+   "message_id": 1640
   }
  }
 }
