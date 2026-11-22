@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "STP Loops on Trunks: Enable UDLD Aggressive and Loop Guard",
   "Incident Outages Drop Syslog: Expand Switch Buffer and Queue",
   "Mini Switch Hijack Causes Err‑Disable – Enable PortFast & BPDU Guard",
   "Broadcast Storm Cripples VLAN – Apply Storm-Control Broadcast Level 30.0",
@@ -100,7 +99,8 @@
   "Routing Leaks on Access Ports: Fix with Passive Interface",
   "Avoid BPDU Filter Mistakes on Access Ports – Preserve Loop Protection",
   "HA heartbeat causing failover issues? Isolate on dedicated ports",
-  "Rogue DHCP Offers? Secure Uplink Ports with DHCP Snooping Trust"
+  "Rogue DHCP Offers? Secure Uplink Ports with DHCP Snooping Trust",
+  "Loop Guard & UDLD: Prevent Trunk Failures"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9560,6 +9560,37 @@
     "status": "skipped",
     "reason": "long-form distribution not enabled"
    }
+  },
+  "fb0444cd": {
+   "title": "Loop Guard & UDLD: Prevent Trunk Failures",
+   "description": "Discover why Loop Guard and UDLD must work together on every trunk. Follow the quick steps to keep STP and fiber links stable.\n\n#Shorts #LoopGuardUDLD #NetworkEngineering #CiscoSwitches #STPProtection #FiberLinks",
+   "tags": [
+    "LoopGuardUDLD",
+    "NetworkEngineering",
+    "CiscoSwitches",
+    "STPProtection",
+    "FiberLinks",
+    "Shorts"
+   ],
+   "instagram_caption": "A single mis‑configured trunk can cripple the campus for 30 seconds—did that ever happen to you? Loop Guard stops STP topology loss by detecting loops on every trunk. UDLD aggressive on fiber ports quickly flags link loops. Enable both on each trunk port, and you’re protecting both the switch and the fiber. Follow the quick steps in the video. Have you enabled Loop Guard and UDLD on all your trunks? Share your experience in the comments.\n#LoopGuardUDLD #NetworkEngineering #CiscoSwitches #STPProtection #FiberLinks",
+   "linkedin_caption": "Loop Guard & UDLD are essential partners for every trunk. This short video walks you through quick steps to keep STP and fiber links stable, preventing trunk failures. Got any thoughts on keeping trunks stable? #LoopGuardUDLD #NetworkEngineering #CiscoSwitches\n\n——— Türkçe ———\n\nLoop Guard & UDLD, her trunk için gerekli bir eşleşme. Bu kısa video, STP ve fiber bağlantılarını stabilize etmek için hızlı adımları gösterir, trunk hatalarını önler. Sürücüleri sabit tutmak için herhangi bir öneriniz var mı? #LoopGuardUDLD #NetworkEngineering #CiscoSwitches\n\n#LoopGuardUDLD #NetworkEngineering #CiscoSwitches",
+   "status": "yt_failed",
+   "hook": "One mis‑configured trunk caused a 30‑second outage across the campus.",
+   "duration_seconds": 25.54,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18142093831559418"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18142093831559418",
+   "file_id": "BAACAgQAAxkDAAIGc2sDf8ohPTwfiZ2hvhmvO5-yt6jNAAJsHwACpichUOpBtqPmQ4USPQQ",
+   "message_id": 1651
   }
  }
 }
