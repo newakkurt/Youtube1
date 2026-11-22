@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DHCP Snooping Rate‑Limit: Stop Storms with 15 pps on Untrusted Ports",
   "Syslog Event Order Confusion: Enable Millisecond Timestamps",
   "STP Loops on Trunks: Enable UDLD Aggressive and Loop Guard",
   "Incident Outages Drop Syslog: Expand Switch Buffer and Queue",
@@ -100,7 +99,8 @@
   "Unauthenticated First-Hop Redundancy? Add MD5 Auth to HSRP, VRRP, GLBP",
   "Never Lose DHCP Snooping Bindings – Export to TFTP Before Reload",
   "Routing Leaks on Access Ports: Fix with Passive Interface",
-  "Avoid BPDU Filter Mistakes on Access Ports – Preserve Loop Protection"
+  "Avoid BPDU Filter Mistakes on Access Ports – Preserve Loop Protection",
+  "HA heartbeat causing failover issues? Isolate on dedicated ports"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9504,6 +9504,37 @@
    "ig_id": "18128576293920474",
    "file_id": "BAACAgQAAxkDAAIGaGsDL8TAlyNlaXARA5Z-v6nhOjGEAALOHgACpichUKLIcRD1f5pYPQQ",
    "message_id": 1640
+  },
+  "b5b7375d": {
+   "title": "HA heartbeat causing failover issues? Isolate on dedicated ports",
+   "description": "Learn why shared ports can break firewall HA heartbeats and how isolating them on dedicated links fixes the issue. Follow the simple three‑step setup for reliable failover.\n\n#Shorts #HAheartbeat #NetworkEngineering #Cybersecurity #FirewallHA #ITInfrastructure",
+   "tags": [
+    "HAheartbeat",
+    "NetworkEngineering",
+    "Cybersecurity",
+    "FirewallHA",
+    "ITInfrastructure",
+    "Shorts"
+   ],
+   "instagram_caption": "Is your HA heartbeat sharing a production port? That can silently break failover. Keep the heartbeat on its own physical interface and link it with a direct cross‑cable for isolation—simple, reliable, and no surprises. Follow the three‑step guide to set it up and keep your firewalls talking when the primary goes down. Have you hit this in production? Tell me below or share if you found it useful. #HAheartbeat #NetworkEngineering #Cybersecurity #FirewallHA #ITInfrastructure",
+   "linkedin_caption": "Shared ports can unintentionally break firewall HA heartbeats, leading to unexpected failovers. In this short video I show why isolating the heartbeat on dedicated links eliminates the problem, and walk you through a simple three‑step configuration to ensure reliable failover. What’s your approach to isolating HA traffic?\n\n——— Türkçe ———\n\nPaylaşılan portlar, firewall HA heartbeat'lerini istemeden bozabilir ve beklenmeyen geçişlere yol açabilir. Bu kısa videoda heartbeat'i özel bağlantılara izole etmenin sorunu nasıl ortadan kaldırdığını gösteriyorum ve güvenilir geçiş için basit üç adımlı yapılandırmayı adım adım anlatıyorum. HA trafiğini izole etmek için yaklaşımınız nedir?\n\n#HAheartbeat #NetworkEngineering #ITInfrastructure",
+   "status": "yt_failed",
+   "hook": "Never let HA heartbeat share a production port.",
+   "duration_seconds": 25.47,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18052054157820074"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18052054157820074",
+   "file_id": "BAACAgQAAxkDAAIGbGsDVPl2DxO9ertSFHIC24uJK9IpAAIzHwACpichUM5mLyygH5nWPQQ",
+   "message_id": 1644
   }
  }
 }
