@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Syslog Event Order Confusion: Enable Millisecond Timestamps",
   "STP Loops on Trunks: Enable UDLD Aggressive and Loop Guard",
   "Incident Outages Drop Syslog: Expand Switch Buffer and Queue",
   "Mini Switch Hijack Causes Err‑Disable – Enable PortFast & BPDU Guard",
@@ -100,7 +99,8 @@
   "Never Lose DHCP Snooping Bindings – Export to TFTP Before Reload",
   "Routing Leaks on Access Ports: Fix with Passive Interface",
   "Avoid BPDU Filter Mistakes on Access Ports – Preserve Loop Protection",
-  "HA heartbeat causing failover issues? Isolate on dedicated ports"
+  "HA heartbeat causing failover issues? Isolate on dedicated ports",
+  "Rogue DHCP Offers? Secure Uplink Ports with DHCP Snooping Trust"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9535,6 +9535,31 @@
    "ig_id": "18052054157820074",
    "file_id": "BAACAgQAAxkDAAIGbGsDVPl2DxO9ertSFHIC24uJK9IpAAIzHwACpichUM5mLyygH5nWPQQ",
    "message_id": 1644
+  },
+  "long_8f06b8e5": {
+   "title": "Rogue DHCP Offers? Secure Uplink Ports with DHCP Snooping Trust",
+   "description": "Untrusted switch ports can masquerade as DHCP servers, handing out wrong IPs and breaking the network. DHCP Snooping Trust lets you lock DHCP offers and acknowledgments to only the authorized uplink ports. In this video we walk through the exact CLI needed to protect your DHCP infrastructure.\n\nChapters:\n0:00 Rogue DHCP Offers? Secure Uplink Ports with DHCP Snooping Trust\n0:23 Symptoms of Untrusted DHCP Traffic\n0:36 Why the Problem Happens\n0:55 Where the Issue Appears in the Network\n1:07 Correct DHCP Snooping Configuration\n1:24 Verify Trust and Bindings\n1:38 Common Mistakes to Avoid\n1:49 3‑Point Recap\n1:55 Your Turn: Which Ports Have You Trusted?\n\n#DHCPTrust #NetworkSecurity #Cisco #DHCP #Switching",
+   "tags": [
+    "DHCPTrust",
+    "NetworkSecurity",
+    "Cisco",
+    "DHCP",
+    "Switching"
+   ],
+   "status": "yt_failed",
+   "format": "long",
+   "duration_seconds": 135.37,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "skipped",
+    "reason": "16:9 long-form video"
+   },
+   "linkedin": {
+    "status": "skipped",
+    "reason": "long-form distribution not enabled"
+   }
   }
  }
 }
