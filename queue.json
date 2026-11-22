@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Firewall GUI Exposed: Restrict Admin Access to Secure IPs",
   "Rogue Switches on Edge Ports: Cap Port Security Max MAC",
   "Prevent Fake OSPF/EIGRP Announcements with MD5/SHA Authentication",
   "DHCP Snooping Rate‑Limit: Stop Storms with 15 pps on Untrusted Ports",
@@ -100,7 +99,8 @@
   "Prevent Multicast Drops: Baseline Access Port Storm-Control",
   "Stop DHCP Rate‑Limit on Trusted Uplinks – Preserve IP Allocation",
   "Stop Unused Switch Ports Backdoor Risk – Blackhole VLAN & Shutdown",
-  "Unauthenticated First-Hop Redundancy? Add MD5 Auth to HSRP, VRRP, GLBP"
+  "Unauthenticated First-Hop Redundancy? Add MD5 Auth to HSRP, VRRP, GLBP",
+  "Never Lose DHCP Snooping Bindings – Export to TFTP Before Reload"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9411,6 +9411,37 @@
    },
    "ig_id": "17978006934172719",
    "video_id": "XphZAZbRsbE"
+  },
+  "ea438faf": {
+   "title": "Never Lose DHCP Snooping Bindings – Export to TFTP Before Reload",
+   "description": "If you forget to back up the DHCP snooping binding table, a switch reload wipes it clean, causing DHCP‑related drops. Export the table to TFTP or save it to flash with the proper command to keep your network running smoothly.\n\n#Shorts #DHCPBindingBackup #NetworkEngineering #CiscoIOS #SwitchSecurity #DHCP",
+   "tags": [
+    "DHCPBindingBackup",
+    "NetworkEngineering",
+    "CiscoIOS",
+    "SwitchSecurity",
+    "DHCP",
+    "Shorts"
+   ],
+   "instagram_caption": "Reloading a switch without a DHCP snooping backup? That’s a recipe for dropped sessions.\n\nNever let a switch wipe its DHCP‑snooping bindings clean—use `copy dhcp-snooping binding-table tftp:` or, on IOS‑XE, `copy dhcp-snooping binding-table flash:` before you hit reload. The table stays where you want it, so your network keeps running.\n\nHow do you ensure your DHCP snooping data survives a reboot? Save or share if this helps!",
+   "linkedin_caption": "Never lose your DHCP snooping bindings—export to TFTP before a reload. Forgetting to back up the binding table can wipe it clean, causing DHCP drops. Keep your network running smoothly. Engineers, have you set up your backup strategy? #DHCPBindingBackup #NetworkEngineering #SwitchSecurity\n\n——— Türkçe ———\n\nDHCP snooping bağlarını asla kaybetmeyin – yeniden başlatmadan önce TFTP’ye aktarın. Binding table’ı yedeklemeyi unutmak, temizlenmesine ve DHCP düşmesine neden olabilir. Ağınızı sorunsuz çalıştırın. Mühendisler, yedekleme stratejinizi ayarladınız mı? #DHCPBindingBackup #NetworkEngineering #SwitchSecurity\n\n#DHCPBindingBackup #NetworkEngineering #SwitchSecurity",
+   "status": "published",
+   "hook": "Never reload a switch without backing up DHCP snooping bindings.",
+   "duration_seconds": 32.23,
+   "youtube": {
+    "status": "published",
+    "video_id": "ymUMesRsNqU"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18147589516579213"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18147589516579213",
+   "video_id": "ymUMesRsNqU"
   }
  }
 }
