@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Incident Outages Drop Syslog: Expand Switch Buffer and Queue",
   "Mini Switch Hijack Causes Err‑Disable – Enable PortFast & BPDU Guard",
   "Broadcast Storm Cripples VLAN – Apply Storm-Control Broadcast Level 30.0",
   "Prevent DHCP Floods on Untrusted Ports – Set 15 pps Rate‑Limit",
@@ -100,7 +99,8 @@
   "Avoid BPDU Filter Mistakes on Access Ports – Preserve Loop Protection",
   "HA heartbeat causing failover issues? Isolate on dedicated ports",
   "Rogue DHCP Offers? Secure Uplink Ports with DHCP Snooping Trust",
-  "Loop Guard & UDLD: Prevent Trunk Failures"
+  "Loop Guard & UDLD: Prevent Trunk Failures",
+  "Inter‑VLAN Any‑Any Rules Leak Traffic – Switch to Port‑Based ACLs"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9591,6 +9591,37 @@
    "ig_id": "18142093831559418",
    "file_id": "BAACAgQAAxkDAAIGc2sDf8ohPTwfiZ2hvhmvO5-yt6jNAAJsHwACpichUOpBtqPmQ4USPQQ",
    "message_id": 1651
+  },
+  "7395699d": {
+   "title": "Inter‑VLAN Any‑Any Rules Leak Traffic – Switch to Port‑Based ACLs",
+   "description": "Many engineers leave an open Any‑Any rule between VLANs, exposing the network. Use least‑privilege, port‑ and protocol‑specific ACLs on FortiGate to lock down inter‑VLAN traffic.\n\n#Shorts #LeastPrivilege #NetworkSecurity #FirewallConfig #VLANSegmentation #CyberDefense",
+   "tags": [
+    "LeastPrivilege",
+    "NetworkSecurity",
+    "FirewallConfig",
+    "VLANSegmentation",
+    "CyberDefense",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever left an Any‑Any rule open between VLANs? Stop it. Create a least‑privilege ACL on your FortiGate, specifying each port and protocol—e.g., TCP 443 for web traffic—so only the services you need are allowed. Never use Any‑Any. Have you tightened your inter‑VLAN rules lately? Share in the comments. #LeastPrivilege #NetworkSecurity #VLANSegmentation #FirewallConfig",
+   "linkedin_caption": "Many engineers leave an open Any‑Any rule between VLANs, exposing the network. Switch to Port‑Based ACLs on FortiGate and apply least‑privilege, port‑ and protocol‑specific rules to lock down inter‑VLAN traffic. Are you protecting your VLANs?\n\n——— Türkçe ———\n\nBirçok mühendis VLAN'lar arasında açık Any‑Any kuralı bırakarak ağı açık tutuyor. FortiGate'de Port‑Based ACL'lerle en az ayrıcalık, port‑ve protokol‑özellikli kurallar uygulayarak inter‑VLAN trafiklerini kilitleyin. VLAN'larınızı koruyor musunuz?\n\n#LeastPrivilege #NetworkSecurity #VLANSegmentation",
+   "status": "yt_failed",
+   "hook": "Stop allowing Any‑Any across VLANs on FortiGate firewalls.",
+   "duration_seconds": 30.53,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18131994226886293"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18131994226886293",
+   "file_id": "BAACAgQAAxkDAAIGeGsDrhun-w8tnM9FhVCabKp4YR9cAAJ6HwACpichUDr4rrTnNmytPQQ",
+   "message_id": 1656
   }
  }
 }
