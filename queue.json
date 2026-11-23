@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Broadcast Storm Cripples VLAN – Apply Storm-Control Broadcast Level 30.0",
   "Prevent DHCP Floods on Untrusted Ports – Set 15 pps Rate‑Limit",
   "Stop Syslog Debug Flood: Filter to Critical & Error Only",
   "Prevent DHCP starvation on untrusted ports with 15 pps rate‑limit",
@@ -100,7 +99,8 @@
   "Rogue DHCP Offers? Secure Uplink Ports with DHCP Snooping Trust",
   "Loop Guard & UDLD: Prevent Trunk Failures",
   "Inter‑VLAN Any‑Any Rules Leak Traffic – Switch to Port‑Based ACLs",
-  "Config Drift Alert First, Not Auto-Fix: Preserve Planned Exceptions"
+  "Config Drift Alert First, Not Auto-Fix: Preserve Planned Exceptions",
+  "Never Let STP Root Bridge Pick Itself – Set Core Priority Low"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9653,6 +9653,37 @@
    "ig_id": "18070355645546688",
    "file_id": "BAACAgQAAxkDAAIGfmsD5fEVCsL_E1GSA49_bchmUNgPAAKLHwACpichUDT_2Yt6cP3cPQQ",
    "message_id": 1662
+  },
+  "438129d5": {
+   "title": "Never Let STP Root Bridge Pick Itself – Set Core Priority Low",
+   "description": "Leaving Root Bridge election to default can cause loops and outages. Manually assign the lowest STP priority to your core switches to lock the Root Bridge in place.\n\n#Shorts #STPRootFix #network #security #STP #engineering",
+   "tags": [
+    "STPRootFix",
+    "network",
+    "security",
+    "STP",
+    "engineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Tired of unpredictable Root Bridge elections? Leaving defaults can spin loops and bring outages. Lock the Root in place by setting your core switches to the lowest STP priority – 0 on vlan 1. Have you dealt with this in production? Drop a comment or save for next time. #STP #network #security #engineering #Shorts",
+   "linkedin_caption": "Leaving the STP Root Bridge election to its defaults can introduce loops and outages. By manually setting the lowest priority on your core switches, you lock the Root Bridge where it belongs, keeping the topology stable. How do you safeguard your network?\n\n——— Türkçe ———\n\nSTP Root Bridge seçiminde varsayılanları bırakmak döngüler ve kesintilere yol açabilir. Çekirdek anahtarlarınıza en düşük önceliği manuel olarak atayarak Root Bridge’i sabitleyin ve topolojinin istikrarını koruyun. Ağınızı nasıl koruyorsunuz?\n\n#STPRootFix #network #engineering",
+   "status": "yt_failed",
+   "hook": "Never let the Root Bridge be chosen by chance.",
+   "duration_seconds": 20.65,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17967303846218339"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17967303846218339",
+   "file_id": "BAACAgQAAxkDAAIGhGsEAm3GpDk0pehWnOf_x9pKIJcDAAL1HwACpichUJSk_cUfHvvyPQQ",
+   "message_id": 1668
   }
  }
 }
