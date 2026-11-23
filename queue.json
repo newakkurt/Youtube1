@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Mini Switch Hijack Causes Err‑Disable – Enable PortFast & BPDU Guard",
   "Broadcast Storm Cripples VLAN – Apply Storm-Control Broadcast Level 30.0",
   "Prevent DHCP Floods on Untrusted Ports – Set 15 pps Rate‑Limit",
   "Stop Syslog Debug Flood: Filter to Critical & Error Only",
@@ -100,7 +99,8 @@
   "HA heartbeat causing failover issues? Isolate on dedicated ports",
   "Rogue DHCP Offers? Secure Uplink Ports with DHCP Snooping Trust",
   "Loop Guard & UDLD: Prevent Trunk Failures",
-  "Inter‑VLAN Any‑Any Rules Leak Traffic – Switch to Port‑Based ACLs"
+  "Inter‑VLAN Any‑Any Rules Leak Traffic – Switch to Port‑Based ACLs",
+  "Config Drift Alert First, Not Auto-Fix: Preserve Planned Exceptions"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9622,6 +9622,37 @@
    "ig_id": "18131994226886293",
    "file_id": "BAACAgQAAxkDAAIGeGsDrhun-w8tnM9FhVCabKp4YR9cAAJ6HwACpichUDr4rrTnNmytPQQ",
    "message_id": 1656
+  },
+  "824b50a7": {
+   "title": "Config Drift Alert First, Not Auto-Fix: Preserve Planned Exceptions",
+   "description": "Auto-fixing config drift can break your carefully crafted exceptions. Generate an alarm first, then verify before any remediation.\n\n#Shorts #ConfigDriftAlert #NetworkSecurity #Cisco #Automation #ITOps",
+   "tags": [
+    "ConfigDriftAlert",
+    "NetworkSecurity",
+    "Cisco",
+    "Automation",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "⚠️ Config drift? Don’t auto‑fix blindly. Raise an alarm first—enable monitoring with a template comparison tool and set the alert to trigger before any remediation runs. Protect planned exceptions, avoid unintended outages. Generate an alarm first, then verify before any remediation. Which incidents have you avoided in production? Comment below.\n#ConfigDriftAlert #NetworkSecurity #Cisco #Automation #ITOps",
+   "linkedin_caption": "Config drift can silently undo the exceptions you built into your network. Instead of auto‑fixing, trigger an alert first, review the change and only then apply remediation. Protect your planned exceptions and keep control. How do you handle config drift in your environment?\n\n——— Türkçe ———\n\nConfig drift, ağınızda oluşturduğunuz istisnaları sessizce ortadan kaldırabilir. Auto‑fix yerine önce bir alarm oluşturun, değişikliği inceleyin ve ardından iyileştirme yapın. Planlı istisnalarınızı koruyun ve kontrolü elinizde tutun. Config drift’i ortamınızda nasıl yönetiyorsunuz?\n\n#ConfigDriftAlert #NetworkSecurity #Automation",
+   "status": "yt_failed",
+   "hook": "Never auto-fix live config drift—raise an alarm first.",
+   "duration_seconds": 20.48,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18070355645546688"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18070355645546688",
+   "file_id": "BAACAgQAAxkDAAIGfmsD5fEVCsL_E1GSA49_bchmUNgPAAKLHwACpichUDT_2Yt6cP3cPQQ",
+   "message_id": 1662
   }
  }
 }
