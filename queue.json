@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent DHCP starvation on untrusted ports with 15 pps rate‑limit",
   "Weak IPsec Phase1/2? Switch to AES-256 & SHA-256",
   "Default SNMP Communities Leak Topology – Lock Access with ACL",
   "Zero Roaming Drops: Enable 802.11r Fast BSS Transition",
@@ -100,7 +99,8 @@
   "Config Drift Alert First, Not Auto-Fix: Preserve Planned Exceptions",
   "Never Let STP Root Bridge Pick Itself – Set Core Priority Low",
   "Prevent rogue routers: Add MD5 auth to HSRP, VRRP, GLBP",
-  "Primary TACACS+ Failure? Configure Local AAA Fallback Correctly"
+  "Primary TACACS+ Failure? Configure Local AAA Fallback Correctly",
+  "Overloaded Switch CPU from Bulk Python Commands? Add Pauses & Concurrency Limits"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9746,6 +9746,37 @@
    "ig_id": "18098470193668930",
    "file_id": "BAACAgQAAxkDAAIGjmsEcttmZx1yav2a0188UBnUEszNAAL_HwACpicpUNAZLOicRxfvPQQ",
    "message_id": 1678
+  },
+  "93b31952": {
+   "title": "Overloaded Switch CPU from Bulk Python Commands? Add Pauses & Concurrency Limits",
+   "description": "Sending commands to thousands of devices can choke switch CPUs. Use sleep intervals or concurrency limits in your Python scripts to keep the network stable.\n\n#Shorts #SwitchAutomation #networkengineer #cybersecurity #automation #python",
+   "tags": [
+    "SwitchAutomation",
+    "networkengineer",
+    "cybersecurity",
+    "automation",
+    "python",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever watched a switch CPU skyrocket when you blast Python commands? Add a short pause between each command or cap parallel jobs with async/thread pools to keep that CPU under 70%. It keeps the network stable and your automation running smooth. Which technique has saved your network in production? Drop a comment! #networkautomation #cybersecurity #python #switches #networkengineer",
+   "linkedin_caption": "Sending bulk Python commands to thousands of devices can overload a switch CPU. Add pauses or set concurrency limits to keep the network stable. They keep the network stable and avoid sudden CPU spikes. What’s your strategy for managing heavy command loads?\n\n——— Türkçe ———\n\nBinlerce cihazı hedef alan bulk Python komutları, bir switch CPU'sunu aşırı yükleyebilir. Ağın stabil kalması için duraklamalar ekleyin veya concurrency limitleri belirleyin. Bu yöntemler ağın stabil kalmasını sağlar ve ani CPU artışlarını önler. Ağ üzerindeki yoğun komut yüklerini yönetmek için stratejiniz nedir?\n\n#SwitchAutomation #networkengineer #python",
+   "status": "yt_failed",
+   "hook": "Stop blasting thousands of switches with nonstop Python commands.",
+   "duration_seconds": 20.98,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18126110218965091"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18126110218965091",
+   "file_id": "BAACAgQAAxkDAAIGlGsEg_shuvbQw9KSrIZ2J1c799W6AAIXIAACpicpUCw204qFEzwfPQQ",
+   "message_id": 1684
   }
  }
 }
