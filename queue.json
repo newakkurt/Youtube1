@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Weak IPsec Phase1/2? Switch to AES-256 & SHA-256",
   "Default SNMP Communities Leak Topology – Lock Access with ACL",
   "Zero Roaming Drops: Enable 802.11r Fast BSS Transition",
   "Prevent password leaks in Git: Use .gitignore & pre‑commit hooks",
@@ -100,7 +99,8 @@
   "Never Let STP Root Bridge Pick Itself – Set Core Priority Low",
   "Prevent rogue routers: Add MD5 auth to HSRP, VRRP, GLBP",
   "Primary TACACS+ Failure? Configure Local AAA Fallback Correctly",
-  "Overloaded Switch CPU from Bulk Python Commands? Add Pauses & Concurrency Limits"
+  "Overloaded Switch CPU from Bulk Python Commands? Add Pauses & Concurrency Limits",
+  "Stop Switch CPU Spikes When Mass‑Configuring with Python"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9777,6 +9777,37 @@
    "ig_id": "18126110218965091",
    "file_id": "BAACAgQAAxkDAAIGlGsEg_shuvbQw9KSrIZ2J1c799W6AAIXIAACpicpUCw204qFEzwfPQQ",
    "message_id": 1684
+  },
+  "89b32cd9": {
+   "title": "Stop Switch CPU Spikes When Mass‑Configuring with Python",
+   "description": "Mass configuration scripts can overload switch CPUs, causing instability. Add sleep delays or limit concurrency to keep your network healthy.\n\n#Shorts #SwitchCPU #NetworkEngineering #PythonAutomation #NetworkSecurity #SysAdmin",
+   "tags": [
+    "SwitchCPU",
+    "NetworkEngineering",
+    "PythonAutomation",
+    "NetworkSecurity",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop your switches from crashing while mass‑configuring in Python! If your scripts are flooding the CPU, add short sleeps or throttle concurrency to give the switch breathing room. Rule of thumb: limit async sessions or insert time.sleep() between commands. Which of these have you hit in production? Tell me in the comments. #SwitchCPU #PythonAutomation #NetworkSecurity #SysAdmin #Shorts",
+   "linkedin_caption": "Stop Switch CPU Spikes When Mass‑Configuring with Python—mass configuration scripts can overload switch CPUs, causing instability. Add sleep delays or limit concurrency to keep your network healthy. Ready to manage your switches more safely? #NetworkEngineering #PythonAutomation #SysAdmin\n\n——— Türkçe ———\n\nSwitch CPU Spikes'i durdurun: Mass‑Configuring with Python ile; mass configuration scripts, switch CPUs overload yaparak instability oluşturuyor. Sleep delays ekleyin veya concurrency'yı sınırlayarak network health'i koruyun. Daha güvenli yönetim için hazır mısınız? #NetworkEngineering #PythonAutomation #SysAdmin\n\n#NetworkEngineering #PythonAutomation #SysAdmin",
+   "status": "yt_failed",
+   "hook": "Stop flooding switches with rapid Python commands.",
+   "duration_seconds": 20.38,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17879369406637140"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17879369406637140",
+   "file_id": "BAACAgQAAxkDAAIGmmsEv95etYBYdg-2DY7O67buXLp5AAKlIAACpicpUPmBvLtGig_HPQQ",
+   "message_id": 1690
   }
  }
 }
