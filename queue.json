@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent DHCP Floods on Untrusted Ports – Set 15 pps Rate‑Limit",
   "Stop Syslog Debug Flood: Filter to Critical & Error Only",
   "Prevent DHCP starvation on untrusted ports with 15 pps rate‑limit",
   "Weak IPsec Phase1/2? Switch to AES-256 & SHA-256",
@@ -100,7 +99,8 @@
   "Loop Guard & UDLD: Prevent Trunk Failures",
   "Inter‑VLAN Any‑Any Rules Leak Traffic – Switch to Port‑Based ACLs",
   "Config Drift Alert First, Not Auto-Fix: Preserve Planned Exceptions",
-  "Never Let STP Root Bridge Pick Itself – Set Core Priority Low"
+  "Never Let STP Root Bridge Pick Itself – Set Core Priority Low",
+  "Prevent rogue routers: Add MD5 auth to HSRP, VRRP, GLBP"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9684,6 +9684,37 @@
    "ig_id": "17967303846218339",
    "file_id": "BAACAgQAAxkDAAIGhGsEAm3GpDk0pehWnOf_x9pKIJcDAAL1HwACpichUJSk_cUfHvvyPQQ",
    "message_id": 1668
+  },
+  "1e628e5f": {
+   "title": "Prevent rogue routers: Add MD5 auth to HSRP, VRRP, GLBP",
+   "description": "Learn how to stop unauthorized routers from joining your first‑hop redundancy group by using MD5 authentication. A quick CLI walk‑through shows key‑chain creation and protocol‑wide application.\n\n#Shorts #FirstHopAuth #NetworkSecurity #Routing #CiscoIOS #Redundancy",
+   "tags": [
+    "FirstHopAuth",
+    "NetworkSecurity",
+    "Routing",
+    "CiscoIOS",
+    "Redundancy",
+    "Shorts"
+   ],
+   "instagram_caption": "Think your HSRP is safe? Think again.\n\nRogue routers can slip into your first‑hop redundancy group when default authentication is left on. The fix is to enable MD5 authentication on HSRP, VRRP, and GLBP—create a key‑chain and apply it across all the protocols. This stops unauthorized devices from becoming active.\n\nWhich protocols have you secured? Drop a comment or save this tip.\n\n#FirstHopAuth #NetworkSecurity #Routing #CiscoIOS #Redundancy",
+   "linkedin_caption": "Stop unauthorized routers from joining your first‑hop redundancy group by adding MD5 authentication to HSRP, VRRP, and GLBP. Watch a quick CLI walk‑through that shows how to create a key‑chain and apply it across the protocols. How will you protect your first‑hop redundancy?\n\n——— Türkçe ———\n\nİzin verilmeyen yönlendiricilerin ilk‑hop rezerve grubuna katılmasını önlemek için HSRP, VRRP ve GLBP’ye MD5 kimlik doğrulaması ekleyin. Hızlı CLI geçişinde anahtar‑zincir oluşturma ve tüm protokollere uygulama gösteriliyor. İlk hop rezerve güvenliğini nasıl sağlamalısınız?\n\n#FirstHopAuth #NetworkSecurity #Routing",
+   "status": "yt_failed",
+   "hook": "Never trust default HSRP without authentication, it invites rogue routers.",
+   "duration_seconds": 50.57,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18127946986718790"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18127946986718790",
+   "file_id": "BAACAgQAAxkDAAIGimsELPTdKAQhW6pUJX1YdPMnDEBMAAKaHwACpicpUNmUaZ_RmnbQPQQ",
+   "message_id": 1674
   }
  }
 }
