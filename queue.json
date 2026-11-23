@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop Syslog Debug Flood: Filter to Critical & Error Only",
   "Prevent DHCP starvation on untrusted ports with 15 pps rate‑limit",
   "Weak IPsec Phase1/2? Switch to AES-256 & SHA-256",
   "Default SNMP Communities Leak Topology – Lock Access with ACL",
@@ -100,7 +99,8 @@
   "Inter‑VLAN Any‑Any Rules Leak Traffic – Switch to Port‑Based ACLs",
   "Config Drift Alert First, Not Auto-Fix: Preserve Planned Exceptions",
   "Never Let STP Root Bridge Pick Itself – Set Core Priority Low",
-  "Prevent rogue routers: Add MD5 auth to HSRP, VRRP, GLBP"
+  "Prevent rogue routers: Add MD5 auth to HSRP, VRRP, GLBP",
+  "Primary TACACS+ Failure? Configure Local AAA Fallback Correctly"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9715,6 +9715,37 @@
    "ig_id": "18127946986718790",
    "file_id": "BAACAgQAAxkDAAIGimsELPTdKAQhW6pUJX1YdPMnDEBMAAKaHwACpicpUNmUaZ_RmnbQPQQ",
    "message_id": 1674
+  },
+  "4240c18b": {
+   "title": "Primary TACACS+ Failure? Configure Local AAA Fallback Correctly",
+   "description": "When the primary TACACS+ server fails, a local fallback prevents AAA outages. Configure the correct commands and verify IOS support to keep your network secure.\n\n#Shorts #TACACSfallback #NetworkSecurity #Cisco #AAA #CyberOps",
+   "tags": [
+    "TACACSfallback",
+    "NetworkSecurity",
+    "Cisco",
+    "AAA",
+    "CyberOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever lost AAA when your primary TACACS+ server goes dark? A local fallback keeps your login flow running. Use `tacacs-server host 10.0.0.5 fallback local` and back it up with `aaa authentication login default group tacacs+ local`. Fallback only works on IOS/IOS‑XE models that support it and may need a license. What’s your fallback story? Drop a comment or save for later. \n#TACACSfallback #AAA #NetworkSecurity #Cisco #CyberOps",
+   "linkedin_caption": "Primary TACACS+ Failure? Configure Local AAA Fallback Correctly. When the primary server goes down, a local fallback stops AAA outages and protects your network. Learn the essential steps to verify IOS support and keep security intact. How do you ensure a reliable fallback?\n\n——— Türkçe ———\n\nPrimary TACACS+ Failure? Configure Local AAA Fallback Correctly. Birincil sunucu devre dışı kaldığında, yerel fallback AAA kesintilerini önler ve ağınızı korur. IOS desteğini doğrulama ve güvenliği sürdürme adımlarını öğrenin. Güvenilir bir geri dönüşü nasıl sağlıyorsunuz?\n\n#TACACSfallback #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Never let your AAA collapse when the primary TACACS+ server goes down.",
+   "duration_seconds": 31.18,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18098470193668930"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18098470193668930",
+   "file_id": "BAACAgQAAxkDAAIGjmsEcttmZx1yav2a0188UBnUEszNAAL_HwACpicpUNAZLOicRxfvPQQ",
+   "message_id": 1678
   }
  }
 }
