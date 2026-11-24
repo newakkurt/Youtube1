@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Block Fake OSPF/EIGRP Announcements with MD5/SHA Authentication",
   "Loop Guard on Core Trunk Ports – Prevent One‑Way Fiber Cut Loops",
   "Dynamic VLAN & 802.1X: Fully Isolate Guest and Quarantine VLANs",
   "Clean Fiber Patch Cables to Stop High dBm Losses",
@@ -100,7 +99,8 @@
   "Native VLAN mismatch opens VLAN hopping – use VLAN 4094 and verify trunks",
   "Broadcast Storm Cripples VLAN – Enable Storm-Control Threshold",
   "Fiber Trunk Failures? Enable Loop Guard and UDLD",
-  "Broadcast Storm Cripples VLAN? Set Storm-Control Threshold & Action"
+  "Broadcast Storm Cripples VLAN? Set Storm-Control Threshold & Action",
+  "Avoid Video Drops: Tune Storm‑Control Thresholds Correctly"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10025,6 +10025,37 @@
    "ig_id": "18116488873872830",
    "file_id": "BAACAgQAAxkDAAIGvGsFw_1Srq6U6_5c-AqxAaweq6n5AAK1HwACBVExUNsKf87KZbzOPQQ",
    "message_id": 1724
+  },
+  "6e01a6eb": {
+   "title": "Avoid Video Drops: Tune Storm‑Control Thresholds Correctly",
+   "description": "Aggressive storm‑control thresholds can unintentionally drop industrial protocol traffic and IP camera video streams. Always monitor real‑time traffic and set a conservative burst rate before applying storm‑control.\n\n#Shorts #StormControl #NetworkEngineering #Cybersecurity #SwitchConfig #IndustrialIoT",
+   "tags": [
+    "StormControl",
+    "NetworkEngineering",
+    "Cybersecurity",
+    "SwitchConfig",
+    "IndustrialIoT",
+    "Shorts"
+   ],
+   "instagram_caption": "⚡️ Don’t let storm‑control drop your video! ⚡️\n\nSetting storm‑control too low on factory switches can silently kill critical IP camera streams. Start with a conservative burst‑rate—about 100 Mbps—and confirm real‑time peaks with sFlow/NetFlow before tightening limits.\n\nWhat thresholds are you using in your network? Drop a comment or save for later reference! #StormControl #NetworkEngineering #IndustrialIoT #Cybersecurity",
+   "linkedin_caption": "Avoid video drops by tuning storm‑control thresholds correctly. Aggressive thresholds can drop industrial protocol traffic and IP camera video streams. Monitor real‑time traffic and set a conservative burst rate before applying storm‑control. Any thoughts?\n\n——— Türkçe ———\n\nVideo drops'ı önlemek için storm‑control thresholds'ı doğru ayarlayın. Aggressive thresholds industrial protocol traffic ve IP camera video streams'ı düşürebilir. Gerçek zamanlı trafik izleyin ve conservative burst rate ayarlayın before applying storm‑control. Ne düşünüyorsunuz?\n\n#StormControl #NetworkEngineering #Cybersecurity",
+   "status": "yt_failed",
+   "hook": "Never set storm‑control too low on factory switches.",
+   "duration_seconds": 23.48,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17929736535434227"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17929736535434227",
+   "file_id": "BAACAgQAAxkDAAIGwmsFz3JoEppdfAjo-EgAAeBAzRE3sAAC0R8AAgVRMVBitkJ-vM-H4j0E",
+   "message_id": 1730
   }
  }
 }
