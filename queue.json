@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Zero Roaming Drops: Enable 802.11r Fast BSS Transition",
   "Prevent password leaks in Git: Use .gitignore & pre‑commit hooks",
   "Untrusted DHCP Floods Crashing Switch? Set 15 pps Rate‑Limit",
   "Faulty NIC Freezes VLAN: Enable Storm-Control Shutdown",
@@ -100,7 +99,8 @@
   "Primary TACACS+ Failure? Configure Local AAA Fallback Correctly",
   "Overloaded Switch CPU from Bulk Python Commands? Add Pauses & Concurrency Limits",
   "Stop Switch CPU Spikes When Mass‑Configuring with Python",
-  "Slow Devices Drop on MAB: Tune Switch Inactivity Timers"
+  "Slow Devices Drop on MAB: Tune Switch Inactivity Timers",
+  "Detect Config Drift Before It Breaks Your Network"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9839,6 +9839,37 @@
    "ig_id": "17916212499484777",
    "file_id": "BAACAgQAAxkDAAIGnmsE68ntS8ZE0vNWw8PwpeSjDbejAAJ7IwACBVEpUFytPoqyAgioPQQ",
    "message_id": 1694
+  },
+  "c01bdeb6": {
+   "title": "Detect Config Drift Before It Breaks Your Network",
+   "description": "Learn how to create a golden configuration baseline with rConfig, pull live configs using Netmiko or Ansible, and detect config drift with an external diff tool. Automating this process prevents unexpected outages caused by unnoticed configuration changes.\n\n#Shorts #ConfigDrift #NetworkAutomation #CyberSecurity #Ansible #Netmiko",
+   "tags": [
+    "ConfigDrift",
+    "NetworkAutomation",
+    "CyberSecurity",
+    "Ansible",
+    "Netmiko",
+    "Shorts"
+   ],
+   "instagram_caption": "Never assume live configs match your golden template. Create a read‑only golden backup with rConfig, pull the running configs with Netmiko, then run an external diff (difflib or ciscoconfparse) to spot any drift—think a missing ACL line. Schedule the diff nightly and alert on any mismatch so outages don’t surprise you.\n\nWhich of these have you hit in production? Tell me in the comments.\n\n#ConfigDrift #NetworkAutomation #CyberSecurity #Netmiko #Ansible",
+   "linkedin_caption": "Detect Config Drift Before It Breaks Your Network with rConfig, Netmiko or Ansible. Create a golden configuration baseline, pull live configs, use an external diff tool to spot changes, automate the process and avoid outages. Engineers, how do you detect config drift?\n\n——— Türkçe ———\n\nrConfig, Netmiko veya Ansible ile golden configuration baseline oluşturun, canlı konfigürasyonları çekin, bir diff tool kullanarak konfig kaymasını tespit edin, süreci otomatikleştirerek beklenmeyen kesintileri önleyin. Mühendisler, konfig kaymasını nasıl tespit edersiniz?\n\n#ConfigDrift #NetworkAutomation #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Never assume live configs match your golden template.",
+   "duration_seconds": 23.08,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18076518632502824"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18076518632502824",
+   "file_id": "BAACAgQAAxkDAAIGpGsFAAENXqiljKDql8q8XYfH4jSD8AACvB4AAgVRMVA23DVEIbE0xD0E",
+   "message_id": 1700
   }
  }
 }
