@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Guest & Quarantine VLANs Still Communicating? Fully Isolate Them",
   "Block Fake OSPF/EIGRP Announcements with MD5/SHA Authentication",
   "Loop Guard on Core Trunk Ports – Prevent One‑Way Fiber Cut Loops",
   "Dynamic VLAN & 802.1X: Fully Isolate Guest and Quarantine VLANs",
@@ -100,7 +99,8 @@
   "Reboot Wipes DHCP Snooping: Configure Persistent Database",
   "Native VLAN mismatch opens VLAN hopping – use VLAN 4094 and verify trunks",
   "Broadcast Storm Cripples VLAN – Enable Storm-Control Threshold",
-  "Fiber Trunk Failures? Enable Loop Guard and UDLD"
+  "Fiber Trunk Failures? Enable Loop Guard and UDLD",
+  "Broadcast Storm Cripples VLAN? Set Storm-Control Threshold & Action"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9994,6 +9994,37 @@
    "ig_id": "18121353542056177",
    "file_id": "BAACAgQAAxkDAAIGtmsFfdMVU265P3JYFkH8QXy1hpm_AAIwHwACBVExUN0OJGIV44gdPQQ",
    "message_id": 1718
+  },
+  "61481e38": {
+   "title": "Broadcast Storm Cripples VLAN? Set Storm-Control Threshold & Action",
+   "description": "Learn how to properly set storm-control thresholds on access ports and choose safe actions. Avoid VLAN-wide outages by monitoring first, then tightening the limits.\n\n#Shorts #StormControl #NetworkEngineering #Cisco #SwitchSecurity #ITOps",
+   "tags": [
+    "StormControl",
+    "NetworkEngineering",
+    "Cisco",
+    "SwitchSecurity",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Did a broadcast storm just bring down your VLAN? Set storm‑control thresholds on every access port—broadcast, multicast, and unicast. Start with a generous limit, watch traffic, and tighten only after you’ve verified the pattern. Choose trap or shutdown, but always monitor before locking in the action. What threshold did you hit first in production? Drop your number in the comments. #StormControl #NetworkEngineering #Cisco #SwitchSecurity #ITOps",
+   "linkedin_caption": "Broadcast Storm Cripples VLAN? Set Storm‑Control Threshold & Action – learn how to set storm‑control thresholds on access ports and pick safe actions. Avoid VLAN‑wide outages by monitoring first, then tightening limits. Ready to fine‑tune your storm‑control settings? #Shorts #StormControl #NetworkEngineering\n\n——— Türkçe ———\n\nBroadcast Storm Cripples VLAN? Set Storm‑Control Threshold & Action – storm‑control thresholds’ı access ports’ta nasıl ayarlayacağınızı ve safe actions’ı nasıl seçeceğinizi öğrenin. VLAN‑wide outages’ı önlemek için önce monitor, sonra limits tighten. Storm‑control ayarlarınızı ince ayarlamaya hazır mısınız? #Shorts #StormControl #NetworkEngineering\n\n#Shorts #StormControl #NetworkEngineering",
+   "status": "yt_failed",
+   "hook": "Never ignore broadcast storms on access ports.",
+   "duration_seconds": 20.99,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18116488873872830"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18116488873872830",
+   "file_id": "BAACAgQAAxkDAAIGvGsFw_1Srq6U6_5c-AqxAaweq6n5AAK1HwACBVExUNsKf87KZbzOPQQ",
+   "message_id": 1724
   }
  }
 }
