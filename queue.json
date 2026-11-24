@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Untrusted DHCP Floods Crashing Switch? Set 15 pps Rate‑Limit",
   "Faulty NIC Freezes VLAN: Enable Storm-Control Shutdown",
   "DHCP Rate‑Limit on Trusted Uplinks Blocks Server Traffic – Disable It",
   "Guest & Quarantine VLANs Still Communicating? Fully Isolate Them",
@@ -100,7 +99,8 @@
   "Stop Switch CPU Spikes When Mass‑Configuring with Python",
   "Slow Devices Drop on MAB: Tune Switch Inactivity Timers",
   "Detect Config Drift Before It Breaks Your Network",
-  "Reboot Wipes DHCP Snooping: Configure Persistent Database"
+  "Reboot Wipes DHCP Snooping: Configure Persistent Database",
+  "Native VLAN mismatch opens VLAN hopping – use VLAN 4094 and verify trunks"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9901,6 +9901,37 @@
    "ig_id": "18114379970260857",
    "file_id": "BAACAgQAAxkDAAIGqGsFD-vftA_U9B86ASgl0D43OObGAALBHgACBVExUOdoY1l6Cjl-PQQ",
    "message_id": 1704
+  },
+  "8dcf4b45": {
+   "title": "Native VLAN mismatch opens VLAN hopping – use VLAN 4094 and verify trunks",
+   "description": "Leaving the native VLAN at its default value lets attackers exploit VLAN hopping and causes CDP/STP errors. Use an isolated VLAN 4094 as the native VLAN, verify both ends match, and move any idle ports there before shutting them down.\n\n#Shorts #NativeVLANFix #NetworkSecurity #Cisco #VLAN #CyberSec",
+   "tags": [
+    "NativeVLANFix",
+    "NetworkSecurity",
+    "Cisco",
+    "VLAN",
+    "CyberSec",
+    "Shorts"
+   ],
+   "instagram_caption": "Don’t let the default native VLAN be a silent gateway for attackers. Switch both ends of the trunk to an unused VLAN like 4094, move idle ports there, and then shut them down—after you’ve verified with show interface trunk that the native VLANs match. Have you hit this in production? #Shorts #NativeVLANFix #NetworkSecurity #Cisco #CyberSec",
+   "linkedin_caption": "Native VLAN mismatch opens VLAN hopping – use VLAN 4094 and verify trunks. Leaving the native VLAN at its default lets attackers exploit hopping and trigger CDP/STP errors. Switch to an isolated VLAN 4094, ensure both ends match, and move idle ports before shutting down. Got a similar setup?\n\n——— Türkçe ———\n\nNative VLAN mismatch opens VLAN hopping – use VLAN 4094 and verify trunks. Native VLAN default değerini bırakmak saldırganların VLAN hopping’ı kullanmasını ve CDP/STP hatalarını tetiklemesini sağlar. Isolated VLAN 4094’e geçin, her iki uçta da eşleşmeyi doğrulayın ve boş portları kapatmadan önce buraya taşıyın. Benzer bir kurulumunuz var mı?\n\n#Shorts #NativeVLANFix #NetworkSecurity",
+   "status": "yt_failed",
+   "hook": "Never leave the native VLAN default on a trunk.",
+   "duration_seconds": 25.27,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18080696102733702"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18080696102733702",
+   "file_id": "BAACAgQAAxkDAAIGrGsFN6I3B6kIwBCeUe5S_cdWlWoyAALYHgACBVExUDcQmIx8C42vPQQ",
+   "message_id": 1708
   }
  }
 }
