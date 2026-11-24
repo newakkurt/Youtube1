@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Faulty NIC Freezes VLAN: Enable Storm-Control Shutdown",
   "DHCP Rate‑Limit on Trusted Uplinks Blocks Server Traffic – Disable It",
   "Guest & Quarantine VLANs Still Communicating? Fully Isolate Them",
   "Block Fake OSPF/EIGRP Announcements with MD5/SHA Authentication",
@@ -100,7 +99,8 @@
   "Slow Devices Drop on MAB: Tune Switch Inactivity Timers",
   "Detect Config Drift Before It Breaks Your Network",
   "Reboot Wipes DHCP Snooping: Configure Persistent Database",
-  "Native VLAN mismatch opens VLAN hopping – use VLAN 4094 and verify trunks"
+  "Native VLAN mismatch opens VLAN hopping – use VLAN 4094 and verify trunks",
+  "Broadcast Storm Cripples VLAN – Enable Storm-Control Threshold"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9932,6 +9932,37 @@
    "ig_id": "18080696102733702",
    "file_id": "BAACAgQAAxkDAAIGrGsFN6I3B6kIwBCeUe5S_cdWlWoyAALYHgACBVExUDcQmIx8C42vPQQ",
    "message_id": 1708
+  },
+  "8a397a2e": {
+   "title": "Broadcast Storm Cripples VLAN – Enable Storm-Control Threshold",
+   "description": "A single loop or faulty NIC can generate a broadcast storm that disables an entire VLAN. Learn how to configure storm-control thresholds and set trap or shutdown actions to protect your network.\n\n#Shorts #stormcontrol #NetworkEngineering #CyberSecurity #VLAN #ITOps",
+   "tags": [
+    "stormcontrol",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "VLAN",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Single loop can bring down an entire VLAN. Protect yourself by enabling storm‑control on every access port with a safe threshold.\n\nChoose trap or shutdown as the action – that stops the storm instantly. Don’t leave a port unprotected. Have you encountered a broadcast storm in production? Drop a comment below.\n\n#stormcontrol #NetworkEngineering #CyberSecurity #VLAN #ITOps",
+   "linkedin_caption": "Discover how a single loop or faulty NIC can cripple an entire VLAN by generating a broadcast storm. This video explains setting storm‑control thresholds and choosing trap or shutdown actions to shield your network. What strategies do you use to prevent broadcast storms?\n\n——— Türkçe ———\n\nTek bir döngü veya hatalı NIC, broadcast storm yaratarak tüm VLAN'ı devre dışı bırakabilir. Bu video, storm‑control thresholds belirleme ve trap veya shutdown actions seçerek ağınızı korumanın yollarını gösteriyor. Broadcast storm'ları önlemek için hangi stratejileri kullanıyorsunuz?\n\n#NetworkEngineering #StormControl #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Stop letting a single loop crash your entire VLAN.",
+   "duration_seconds": 18.72,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18180947221444651"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18180947221444651",
+   "file_id": "BAACAgQAAxkDAAIGsmsFU0psr6iVZxkSm4vwfWQvq33BAAICHwACBVExUF1j9WydFFvUPQQ",
+   "message_id": 1714
   }
  }
 }
