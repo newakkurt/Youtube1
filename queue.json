@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DHCP Rate‑Limit on Trusted Uplinks Blocks Server Traffic – Disable It",
   "Guest & Quarantine VLANs Still Communicating? Fully Isolate Them",
   "Block Fake OSPF/EIGRP Announcements with MD5/SHA Authentication",
   "Loop Guard on Core Trunk Ports – Prevent One‑Way Fiber Cut Loops",
@@ -100,7 +99,8 @@
   "Detect Config Drift Before It Breaks Your Network",
   "Reboot Wipes DHCP Snooping: Configure Persistent Database",
   "Native VLAN mismatch opens VLAN hopping – use VLAN 4094 and verify trunks",
-  "Broadcast Storm Cripples VLAN – Enable Storm-Control Threshold"
+  "Broadcast Storm Cripples VLAN – Enable Storm-Control Threshold",
+  "Fiber Trunk Failures? Enable Loop Guard and UDLD"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9963,6 +9963,37 @@
    "ig_id": "18180947221444651",
    "file_id": "BAACAgQAAxkDAAIGsmsFU0psr6iVZxkSm4vwfWQvq33BAAICHwACBVExUF1j9WydFFvUPQQ",
    "message_id": 1714
+  },
+  "c20e0878": {
+   "title": "Fiber Trunk Failures? Enable Loop Guard and UDLD",
+   "description": "Learn why UDLD and Loop Guard are complementary on Cisco switches. We'll show the exact commands to protect both fiber and copper trunks from STP failures.\n\n#Shorts #LoopGuardUDLD #NetworkEngineering #CiscoSwitches #STPSecurity #DataCenter",
+   "tags": [
+    "LoopGuardUDLD",
+    "NetworkEngineering",
+    "CiscoSwitches",
+    "STPSecurity",
+    "DataCenter",
+    "Shorts"
+   ],
+   "instagram_caption": "Trunk failure on a silent fiber? The culprit’s often a missing Loop Guard or UDLD. Make sure every fiber port has `udld port aggressive` and every trunk has `spanning-tree loopguard default`. Pairing them stops silent drops and keeps STP stable. Have you run into these in your network? Let me know below! #LoopGuard #UDLD #Cisco #NetworkEngineering #STP",
+   "linkedin_caption": "Discover why UDLD and Loop Guard complement each other on Cisco switches. In this video we’ll show exact commands to protect fiber and copper trunks from STP failures. Have you considered how loop guard and UDLD protect your network?\n\n——— Türkçe ———\n\nUDLD ve Loop Guard'ın Cisco anahtarlarında nasıl tamamlayıcı olduklarını keşfedin. Bu videoda, fiber ve bakır trunk'ları STP hatalarına karşı korumak için tam komutları göstereceğiz. Döngü koruma ve UDLD ağınızı nasıl korur, düşündünüz mü?\n\n#LoopGuardUDLD #NetworkEngineering #CiscoSwitches",
+   "status": "yt_failed",
+   "hook": "Never trust a trunk without Loop Guard and UDLD.",
+   "duration_seconds": 25.27,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18121353542056177"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18121353542056177",
+   "file_id": "BAACAgQAAxkDAAIGtmsFfdMVU265P3JYFkH8QXy1hpm_AAIwHwACBVExUN0OJGIV44gdPQQ",
+   "message_id": 1718
   }
  }
 }
