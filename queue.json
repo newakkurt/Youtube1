@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Default SNMP Communities Leak Topology – Lock Access with ACL",
   "Zero Roaming Drops: Enable 802.11r Fast BSS Transition",
   "Prevent password leaks in Git: Use .gitignore & pre‑commit hooks",
   "Untrusted DHCP Floods Crashing Switch? Set 15 pps Rate‑Limit",
@@ -100,7 +99,8 @@
   "Prevent rogue routers: Add MD5 auth to HSRP, VRRP, GLBP",
   "Primary TACACS+ Failure? Configure Local AAA Fallback Correctly",
   "Overloaded Switch CPU from Bulk Python Commands? Add Pauses & Concurrency Limits",
-  "Stop Switch CPU Spikes When Mass‑Configuring with Python"
+  "Stop Switch CPU Spikes When Mass‑Configuring with Python",
+  "Slow Devices Drop on MAB: Tune Switch Inactivity Timers"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9808,6 +9808,37 @@
    "ig_id": "17879369406637140",
    "file_id": "BAACAgQAAxkDAAIGmmsEv95etYBYdg-2DY7O67buXLp5AAKlIAACpicpUPmBvLtGig_HPQQ",
    "message_id": 1690
+  },
+  "a3a4751c": {
+   "title": "Slow Devices Drop on MAB: Tune Switch Inactivity Timers",
+   "description": "Default MAB session timers frequently disconnect slow-booting devices before network authentication finishes. Adjust your switch inactivity intervals and FortiNAC reauth timers to prevent unneeded port quarantine drops.\n\n#Shorts #NetworkAccessControl #NetworkEngineering #CyberSecurity #SysAdmin #NetworkSecurity",
+   "tags": [
+    "NetworkAccessControl",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "SysAdmin",
+    "NetworkSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Don’t let slow‑booting IoT or medical gear get quarantined by default MAB timers. Keep those switch inactivity intervals and FortiNAC reauth windows long enough to finish authentication. Match the timers to your slowest boot device before you enforce automated port access control. Which of these have you hit in production? Tell me in the comments. #NetworkAccessControl #NetworkEngineering #CyberSecurity #SysAdmin #NetworkSecurity",
+   "linkedin_caption": "Discover why slow devices drop during MAB and how tuning switch inactivity timers can keep them connected. Learn to adjust switch inactivity intervals and FortiNAC reauth timers to avoid unnecessary port quarantine. What strategies will you adopt to improve MAB stability? #NetworkEngineering #CyberSecurity #SysAdmin\n\n——— Türkçe ———\n\nSlow cihazların MAB sırasında neden bağlantıdan koptuğunu keşfedin ve switch’in inactivity timers’ı ayarlayarak bağlantılarını koruyun. Switch inactivity intervals ve FortiNAC reauth timers’ı ayarlayarak gereksiz port quarantine düşmelerini önleyebilirsiniz. MAB istikrarını artırmak için hangi stratejileri benimseceksiniz? #NetworkEngineering #CyberSecurity #SysAdmin\n\n#NetworkEngineering #CyberSecurity #SysAdmin",
+   "status": "yt_failed",
+   "hook": "Never leave default inactivity timers on switch ports running RADIUS or MAB.",
+   "duration_seconds": 28.01,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17916212499484777"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17916212499484777",
+   "file_id": "BAACAgQAAxkDAAIGnmsE68ntS8ZE0vNWw8PwpeSjDbejAAJ7IwACBVEpUFytPoqyAgioPQQ",
+   "message_id": 1694
   }
  }
 }
