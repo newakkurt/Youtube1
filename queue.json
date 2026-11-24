@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Loop Guard on Core Trunk Ports – Prevent One‑Way Fiber Cut Loops",
   "Dynamic VLAN & 802.1X: Fully Isolate Guest and Quarantine VLANs",
   "Clean Fiber Patch Cables to Stop High dBm Losses",
   "Prevent DHCP Flood Crashes – Set 15 pps Snooping Rate‑Limit",
@@ -100,7 +99,8 @@
   "Broadcast Storm Cripples VLAN – Enable Storm-Control Threshold",
   "Fiber Trunk Failures? Enable Loop Guard and UDLD",
   "Broadcast Storm Cripples VLAN? Set Storm-Control Threshold & Action",
-  "Avoid Video Drops: Tune Storm‑Control Thresholds Correctly"
+  "Avoid Video Drops: Tune Storm‑Control Thresholds Correctly",
+  "802.1X Auth‑Fail Devices Dropping Into Production? Use a Quarantine VLAN"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10056,6 +10056,37 @@
    "ig_id": "17929736535434227",
    "file_id": "BAACAgQAAxkDAAIGwmsFz3JoEppdfAjo-EgAAeBAzRE3sAAC0R8AAgVRMVBitkJ-vM-H4j0E",
    "message_id": 1730
+  },
+  "da147ba6": {
+   "title": "802.1X Auth‑Fail Devices Dropping Into Production? Use a Quarantine VLAN",
+   "description": "When 802.1X authentication fails, devices can still access the network if no quarantine is defined. Configuring an Auth‑Fail VLAN and linking it to a restricted policy isolates those devices and protects your production traffic.\n\n#Shorts #AuthFailVLAN #NetworkSecurity #Cisco #8021X #NetworkEngineering",
+   "tags": [
+    "AuthFailVLAN",
+    "NetworkSecurity",
+    "Cisco",
+    "8021X",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Tired of rogue devices slipping past your switch? \n\nDon’t let an 802.1X auth‑fail device roam free on an access port. Enable port‑control auto, assign an Auth‑Fail VLAN (e.g., 999) and tie that VLAN to a restricted policy—so failed devices stay quarantined and can’t touch production. \n\nWhich of these have you hit in production? Tell me in the comments.\n\n#AuthFailVLAN #NetworkSecurity #8021X #Cisco #NetworkEngineering",
+   "linkedin_caption": "If 802.1X auth‑fails, devices still reach the network without a quarantine VLAN. Adding an Auth‑Fail VLAN linked to a restricted policy isolates those devices and shields production traffic. Are you ensuring proper isolation for failed authentications?\n\n——— Türkçe ———\n\n802.1X auth‑fails durumunda cihazlar hala ağa erişebiliyor, çünkü quarantine VLAN yok. Auth‑Fail VLAN ekleyip kısıtlı bir policy ile bağlayarak cihazları izole edebilir ve üretim trafiğini koruyabilirsiniz. Auth‑fails cihazlarını izole etmeyi düşünüyor musunuz?\n\n#AuthFailVLAN #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Never let a failed 802.1X device roam free on an access port.",
+   "duration_seconds": 26.26,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17982687011919853"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17982687011919853",
+   "file_id": "BAACAgQAAxkDAAIGxmsF-s3Kl25ZCEkzPQi3A4WuMgzWAAIjIAACBVExUB1Ipo7sk8cfPQQ",
+   "message_id": 1734
   }
  }
 }
