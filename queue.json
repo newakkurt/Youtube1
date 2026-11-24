@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent password leaks in Git: Use .gitignore & pre‑commit hooks",
   "Untrusted DHCP Floods Crashing Switch? Set 15 pps Rate‑Limit",
   "Faulty NIC Freezes VLAN: Enable Storm-Control Shutdown",
   "DHCP Rate‑Limit on Trusted Uplinks Blocks Server Traffic – Disable It",
@@ -100,7 +99,8 @@
   "Overloaded Switch CPU from Bulk Python Commands? Add Pauses & Concurrency Limits",
   "Stop Switch CPU Spikes When Mass‑Configuring with Python",
   "Slow Devices Drop on MAB: Tune Switch Inactivity Timers",
-  "Detect Config Drift Before It Breaks Your Network"
+  "Detect Config Drift Before It Breaks Your Network",
+  "Reboot Wipes DHCP Snooping: Configure Persistent Database"
  ],
  "items": {
   "dcdc2b1c": {
@@ -9870,6 +9870,37 @@
    "ig_id": "18076518632502824",
    "file_id": "BAACAgQAAxkDAAIGpGsFAAENXqiljKDql8q8XYfH4jSD8AACvB4AAgVRMVA23DVEIbE0xD0E",
    "message_id": 1700
+  },
+  "82aece9b": {
+   "title": "Reboot Wipes DHCP Snooping: Configure Persistent Database",
+   "description": "By default, switch reboots wipe the volatile DHCP snooping database from RAM and disrupt connected hosts. Protect your bindings across reloads by configuring a persistent database agent path in flash or TFTP.\n\n#Shorts #dhcpsnooping #networking #cisco #switchsecurity #networkengineering",
+   "tags": [
+    "dhcpsnooping",
+    "networking",
+    "cisco",
+    "switchsecurity",
+    "networkengineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever reboot a switch and watch DHCP snooping vanish? Save the table to flash or TFTP before rebooting so your bindings stick across reloads and keep port security intact. Have you configured a persistent snooping database in production? Let us know below! #dhcpsnooping #cisco #switchsecurity #networking #networkengineering",
+   "linkedin_caption": "Switch reboots normally erase the DHCP snooping database stored in RAM, causing disruptions for attached hosts. Learn how to safeguard those bindings by setting a persistent database agent path in flash or TFTP, ensuring continuity across reloads. Have you implemented this in your designs?\n\n——— Türkçe ———\n\nSwitch yeniden başlatıldığında RAM'de tutulan DHCP snooping veritabanı silinir ve bağlı cihazlar etkilenir. Flash veya TFTP'de kalıcı bir veritabanı ajan yolu tanımlayarak bu bağlamaları korumayı öğrenin, yeniden yüklemeler arasında sürekliliği sağlayın. Bu yaklaşımı tasarımlarınızda uyguladınız mı?\n\n#dhcpsnooping #cisco #networksecurity",
+   "status": "yt_failed",
+   "hook": "Never reload a switch before saving its volatile DHCP snooping table.",
+   "duration_seconds": 30.32,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18114379970260857"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18114379970260857",
+   "file_id": "BAACAgQAAxkDAAIGqGsFD-vftA_U9B86ASgl0D43OObGAALBHgACBVExUOdoY1l6Cjl-PQQ",
+   "message_id": 1704
   }
  }
 }
