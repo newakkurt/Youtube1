@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Tighten SSL VPN idle timeout to stop session hijacking",
   "IP Source Guard only checks IP – add Port‑Security for MAC validation",
   "WAN MTU Fragmentation Slowing Traffic? Align MTU & Enable PMTU",
   "Source Routing Hijacks: Disable Globally with Cisco, Juniper, Arista",
@@ -100,7 +99,8 @@
   "Root Guard Misuse on Access Ports – Enable Only on Edge Trunks",
   "Eliminate Wi‑Fi Handover Drops with 802.11r Fast BSS Transition",
   "Bulk password change script fails – test on one switch first",
-  "Avoid Manual Port Restores: Set Err‑Disable Recovery Timer"
+  "Avoid Manual Port Restores: Set Err‑Disable Recovery Timer",
+  "Native VLAN 1 on Trunks Enables VLAN Hopping – Use Isolated VLAN"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10273,6 +10273,37 @@
    "ig_id": "18133895644696452",
    "file_id": "BAACAgQAAxkDAAIG6GsGzsofkK80M2Au4SSUj3GD_ZBIAAKyIgACBVE5UG2CYFArjssaPQQ",
    "message_id": 1768
+  },
+  "9a215852": {
+   "title": "Native VLAN 1 on Trunks Enables VLAN Hopping – Use Isolated VLAN",
+   "description": "Leaving the native VLAN set to the default VLAN 1 creates a double‑tagging vulnerability known as VLAN hopping. Assign an isolated native VLAN on both ends of the trunk to block the attack.\n\n#Shorts #VLANHoppingFix #NetworkSecurity #Cybersecurity #NetworkEngineering #SwitchConfig",
+   "tags": [
+    "VLANHoppingFix",
+    "NetworkSecurity",
+    "Cybersecurity",
+    "NetworkEngineering",
+    "SwitchConfig",
+    "Shorts"
+   ],
+   "instagram_caption": "Don’t leave VLAN 1 hanging on your trunk. Leaving native VLAN 1 exposes you to VLAN‑hopping, a double‑tagging attack. The fix? Pick a dedicated native VLAN ID that isn’t used elsewhere and apply the same isolated ID on both ends of the trunk. Never let the native VLAN stay at its default. Have you encountered this in your production switches? Drop a comment or save for later. #VLANHoppingFix #NetworkSecurity #NetworkEngineering #SwitchConfig #Cybersecurity",
+   "linkedin_caption": "Leaving the native VLAN set to the default VLAN 1 on trunks creates a double‑tagging vulnerability—VLAN hopping. By assigning an isolated native VLAN on both ends, you block the attack. This simple change prevents attackers from exploiting the trunk and keeps your network safe. Have you secured your trunks?\n\n——— Türkçe ———\n\nKumanda üzerinde native VLAN 1’i varsayılan olarak bırakmak, double‑tagging zafiyetine—VLAN hopping’e yol açar. Her iki uçta isolated native VLAN atayarak trunk’u engeller. Bu basit değişiklik, saldırganların trunk’u kötüye kullanmasını önler ve ağınızı güvende tutar. Kumanda güvenliğini sağladınız mı?\n\n#VLANHoppingFix #NetworkSecurity #Cybersecurity",
+   "status": "yt_failed",
+   "hook": "Leaving native VLAN 1 on a trunk invites VLAN hopping.",
+   "duration_seconds": 20.43,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18083857658725094"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18083857658725094",
+   "file_id": "BAACAgQAAxkDAAIG7msHFVbsX7rxLYdh7sRHnSGaOIFGAAKKHgACjvQ4UE3YX-k2D9owPQQ",
+   "message_id": 1774
   }
  }
 }
