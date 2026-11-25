@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Console Port Hacked? Strong Password and Exec‑Timeout Fix",
   "Tighten SSL VPN idle timeout to stop session hijacking",
   "IP Source Guard only checks IP – add Port‑Security for MAC validation",
   "WAN MTU Fragmentation Slowing Traffic? Align MTU & Enable PMTU",
@@ -100,7 +99,8 @@
   "DHCP Snooping Bindings Vanish? Save DB with Custom Flash Path & Timeout",
   "Root Guard Misuse on Access Ports – Enable Only on Edge Trunks",
   "Eliminate Wi‑Fi Handover Drops with 802.11r Fast BSS Transition",
-  "Bulk password change script fails – test on one switch first"
+  "Bulk password change script fails – test on one switch first",
+  "Avoid Manual Port Restores: Set Err‑Disable Recovery Timer"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10242,6 +10242,37 @@
    "ig_id": "17973141428964049",
    "file_id": "BAACAgQAAxkDAAIG4msGpgJ9pg6k6oaAVyOt_jwlMggTAAJ1IgACBVE5UFyOMpFIU-H8PQQ",
    "message_id": 1762
+  },
+  "bc7b7f8e": {
+   "title": "Avoid Manual Port Restores: Set Err‑Disable Recovery Timer",
+   "description": "Leaving the err‑disable recovery timer unset forces engineers to physically reset each shut port. Setting a 300‑second timer automates recovery and saves valuable time.\n\n#Shorts #errdisable #network #cybersecurity #networkengineer #switches",
+   "tags": [
+    "errdisable",
+    "network",
+    "cybersecurity",
+    "networkengineer",
+    "switches",
+    "Shorts"
+   ],
+   "instagram_caption": "Still resetting ports manually every time a switch shuts? ⏱️ Set the err‑disable recovery timer to 5 minutes and let your network breathe on its own. This small change eliminates those field‑trip headaches and keeps traffic flowing smoothly. Have you hit err‑disable issues in production? Tell me in the comments! #errdisable #networking #cybersecurity #switches #networkengineer",
+   "linkedin_caption": "Avoid manual port restores by setting the err‑disable recovery timer. Unsetting it forces physical resets; a 300‑second timer automates recovery, saving time. Engineers, any thoughts?\n\n——— Türkçe ———\n\nManuel port yeniden başlatmalarından kaçının; err‑disable recovery timer'ı ayarlayın. Ayarlanmaması fiziksel resetleri zorunlu kılar; 300‑second timer otomatik kurtarır, zaman kazandırır. Mühendisler, herhangi bir düşünceniz var mı?\n\n#network #errdisable #cybersecurity",
+   "status": "yt_failed",
+   "hook": "Never leave the err‑disable recovery timer at zero.",
+   "duration_seconds": 20.7,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18133895644696452"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18133895644696452",
+   "file_id": "BAACAgQAAxkDAAIG6GsGzsofkK80M2Au4SSUj3GD_ZBIAAKyIgACBVE5UG2CYFArjssaPQQ",
+   "message_id": 1768
   }
  }
 }
