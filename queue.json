@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Clean Fiber Patch Cables to Stop High dBm Losses",
   "Prevent DHCP Flood Crashes – Set 15 pps Snooping Rate‑Limit",
   "Config Drift Breaks Audits: Compare Golden Configs with Ansible",
   "BGP Prefix Limit Stops Full-Table Floods on Edge Routers",
@@ -100,7 +99,8 @@
   "Broadcast Storm Cripples VLAN? Set Storm-Control Threshold & Action",
   "Avoid Video Drops: Tune Storm‑Control Thresholds Correctly",
   "802.1X Auth‑Fail Devices Dropping Into Production? Use a Quarantine VLAN",
-  "Broadcast storm knocks out VLAN – enable storm‑control trap or shutdown"
+  "Broadcast storm knocks out VLAN – enable storm‑control trap or shutdown",
+  "DHCP Snooping Bindings Vanish? Save DB with Custom Flash Path & Timeout"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10118,6 +10118,37 @@
    "ig_id": "17920329927259982",
    "file_id": "BAACAgQAAxkDAAIGzGsGHp_O723iCKD7wqjqO3luRMOfAALrIQACBVE5UAxeklOABFFyPQQ",
    "message_id": 1740
+  },
+  "a81f4518": {
+   "title": "DHCP Snooping Bindings Vanish? Save DB with Custom Flash Path & Timeout",
+   "description": "Learn how to protect your DHCP snooping database from disappearing after reloads by placing it in a dedicated flash folder and fine‑tuning the write timeout. These simple steps keep switch performance smooth and bindings persistent.\n\n#Shorts #DHCPsnooping #networking #cybersecurity #switches #dhcp",
+   "tags": [
+    "DHCPsnooping",
+    "networking",
+    "cybersecurity",
+    "switches",
+    "dhcp",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever seen your DHCP snooping bindings vanish after a reboot? Use a dedicated flash folder for the snooping DB and set the write timeout low enough to keep the CPU happy. This keeps the DB persistent and the switch performance smooth. Custom paths and tuned timeouts are the secret to avoiding binding loss in production. Did you run into this issue? Drop a comment or save for future reference. #DHCPsnooping #networksecurity #networkengineering #switchconfig #cybersecurity",
+   "linkedin_caption": "Discover how to keep your DHCP snooping bindings from disappearing after a reload. By moving the database to a dedicated flash folder and adjusting the write timeout, you ensure persistent records and smooth switch performance. What’s your practice for DB resilience?\n\n——— Türkçe ———\n\nDHCP snooping bağlamalarının yeniden yüklemeden sonra kaybolmasını önlemenin yolunu keşfedin. Veritabanını özel bir flash klasörüne taşıyarak ve yazma zaman aşımını ayarlayarak kalıcı kayıtlar ve sorunsuz anahtar performansı sağlarsınız. Bunu nasıl yönetiyorsunuz?\n\n#DHCPsnooping #networking #cybersecurity",
+   "status": "yt_failed",
+   "hook": "Stop losing DHCP snooping bindings after a reboot.",
+   "duration_seconds": 18.67,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18106972070567822"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18106972070567822",
+   "file_id": "BAACAgQAAxkDAAIG0msGTIzQbTATliEGKxFe-8bsddk3AAL6IQACBVE5UEPB0pLmEE-IPQQ",
+   "message_id": 1746
   }
  }
 }
