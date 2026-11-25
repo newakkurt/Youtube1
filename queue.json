@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent DHCP Flood Crashes – Set 15 pps Snooping Rate‑Limit",
   "Config Drift Breaks Audits: Compare Golden Configs with Ansible",
   "BGP Prefix Limit Stops Full-Table Floods on Edge Routers",
   "Console Port Hacked? Strong Password and Exec‑Timeout Fix",
@@ -100,7 +99,8 @@
   "Avoid Video Drops: Tune Storm‑Control Thresholds Correctly",
   "802.1X Auth‑Fail Devices Dropping Into Production? Use a Quarantine VLAN",
   "Broadcast storm knocks out VLAN – enable storm‑control trap or shutdown",
-  "DHCP Snooping Bindings Vanish? Save DB with Custom Flash Path & Timeout"
+  "DHCP Snooping Bindings Vanish? Save DB with Custom Flash Path & Timeout",
+  "Root Guard Misuse on Access Ports – Enable Only on Edge Trunks"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10149,6 +10149,37 @@
    "ig_id": "18106972070567822",
    "file_id": "BAACAgQAAxkDAAIG0msGTIzQbTATliEGKxFe-8bsddk3AAL6IQACBVE5UEPB0pLmEE-IPQQ",
    "message_id": 1746
+  },
+  "737a5701": {
+   "title": "Root Guard Misuse on Access Ports – Enable Only on Edge Trunks",
+   "description": "Root Guard should only protect edge and distribution trunk ports, preventing unwanted root bridge elections. Enabling it on access ports adds unnecessary complexity and can hide real topology issues.\n\n#Shorts #RootGuard #NetworkSecurity #Cisco #STP #NetworkEngineering",
+   "tags": [
+    "RootGuard",
+    "NetworkSecurity",
+    "Cisco",
+    "STP",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop misusing Root Guard on access ports! Root Guard is only for edge or distribution trunk links to keep the port from becoming the root bridge. Enabling it on an access port adds complexity and can mask real topology problems. Have you seen this in production? Drop your experiences in the comments or share this with your team. #RootGuard #NetworkSecurity #Cisco #STP #NetworkEngineering",
+   "linkedin_caption": "Root Guard misuse on access ports – only enable on edge trunks to protect your topology and prevent unwanted root bridge elections. Turning it on at access adds unnecessary complexity and can mask real issues. What do you think?\n\n——— Türkçe ———\n\nRoot Guard’ün erişim portlarında yanlış kullanımı – sadece edge trunk’larda etkinleştirilmeli, ağınızın topolojisini korur ve istenmeyen root bridge seçimini engeller. Erişimde açmak gereksiz karmaşıklık getirir ve gerçek sorunları gizleyebilir. Ne düşünüyorsunuz?\n\n#RootGuard #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Never enable Root Guard on access ports—it's not needed.",
+   "duration_seconds": 20.99,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18383485567300911"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18383485567300911",
+   "file_id": "BAACAgQAAxkDAAIG2GsGULZ2VoL-T5TnBqce22sFGifyAAL7IQACBVE5UIMuGjKDSgm8PQQ",
+   "message_id": 1752
   }
  }
 }
