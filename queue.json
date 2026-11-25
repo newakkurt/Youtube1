@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "IP Source Guard only checks IP – add Port‑Security for MAC validation",
   "WAN MTU Fragmentation Slowing Traffic? Align MTU & Enable PMTU",
   "Source Routing Hijacks: Disable Globally with Cisco, Juniper, Arista",
   "Prevent Err‑Disable Loops: Enable PortFast + BPDU Guard Recovery",
@@ -100,7 +99,8 @@
   "Eliminate Wi‑Fi Handover Drops with 802.11r Fast BSS Transition",
   "Bulk password change script fails – test on one switch first",
   "Avoid Manual Port Restores: Set Err‑Disable Recovery Timer",
-  "Native VLAN 1 on Trunks Enables VLAN Hopping – Use Isolated VLAN"
+  "Native VLAN 1 on Trunks Enables VLAN Hopping – Use Isolated VLAN",
+  "Public Wi‑Fi Guest Network Leaks Traffic? Enable Client Isolation"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10304,6 +10304,37 @@
    "ig_id": "18083857658725094",
    "file_id": "BAACAgQAAxkDAAIG7msHFVbsX7rxLYdh7sRHnSGaOIFGAAKKHgACjvQ4UE3YX-k2D9owPQQ",
    "message_id": 1774
+  },
+  "dbbdf114": {
+   "title": "Public Wi‑Fi Guest Network Leaks Traffic? Enable Client Isolation",
+   "description": "Guest Wi‑Fi traffic can be intercepted by other users if client isolation is off. Learn the exact commands for Cisco and Aruba and when to enable this feature on public networks.\n\n#Shorts #ClientIsolation #NetworkSecurity #WiFi #CyberSec #ITOps",
+   "tags": [
+    "ClientIsolation",
+    "NetworkSecurity",
+    "WiFi",
+    "CyberSec",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop letting guest Wi‑Fi users sniff each other’s traffic. On Cisco APs, use ‘client‑isolation enable’ under the WLAN profile. Aruba switches use ‘no client‑unicast’, and many platforms set it via the web UI or API. Enable client isolation on all public guest networks unless you need inter‑client communication. Which of these have you hit in production? Tell me in the comments.\n#ClientIsolation #WiFiSecurity #CyberSec #NetworkSecurity #ITOps",
+   "linkedin_caption": "Guest Wi‑Fi traffic can be intercepted by other users when client isolation is disabled. In this short you’ll see why enabling client isolation matters on public networks and get the exact Cisco and Aruba commands to secure your guest network. Engineers, have you enabled it yet?\n\n——— Türkçe ———\n\nKonuk Wi‑Fi trafiği, client isolation devre dışı bırakıldığında diğer kullanıcılar tarafından ele geçirilebilir. Bu kısa videoda public ağlarda client isolation’ın neden kritik olduğunu ve Cisco ile Aruba için tam komutları öğrenerek konuk ağınızı nasıl güvence altına alacağınızı göreceksiniz. Mühendisler, bunu etkinleştirdiniz mi?\n\n#ClientIsolation #NetworkSecurity #WiFi",
+   "status": "yt_failed",
+   "hook": "Stop letting guest Wi‑Fi users sniff each other’s traffic.",
+   "duration_seconds": 23.99,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18178987639409927"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18178987639409927",
+   "file_id": "BAACAgQAAxkDAAIG9GsHGV7MVIj8p6R7FSj2TNsrqIv1AAKXHgACjvQ4UC9EkUE9yU95PQQ",
+   "message_id": 1780
   }
  }
 }
