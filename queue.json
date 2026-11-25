@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "BGP Prefix Limit Stops Full-Table Floods on Edge Routers",
   "Console Port Hacked? Strong Password and Exec‑Timeout Fix",
   "Tighten SSL VPN idle timeout to stop session hijacking",
   "IP Source Guard only checks IP – add Port‑Security for MAC validation",
@@ -100,7 +99,8 @@
   "Broadcast storm knocks out VLAN – enable storm‑control trap or shutdown",
   "DHCP Snooping Bindings Vanish? Save DB with Custom Flash Path & Timeout",
   "Root Guard Misuse on Access Ports – Enable Only on Edge Trunks",
-  "Eliminate Wi‑Fi Handover Drops with 802.11r Fast BSS Transition"
+  "Eliminate Wi‑Fi Handover Drops with 802.11r Fast BSS Transition",
+  "Bulk password change script fails – test on one switch first"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10211,6 +10211,37 @@
    "ig_id": "17898198750426648",
    "file_id": "BAACAgQAAxkDAAIG3GsGiSg2ykbJQ0W1G-gjuW4-sK4pAAItIgACBVE5UBUIL_LeUEuEPQQ",
    "message_id": 1756
+  },
+  "53625f53": {
+   "title": "Bulk password change script fails – test on one switch first",
+   "description": "Changing passwords across many devices with Python can save time, but a mistake can lock you out. Always test your Paramiko or Netmiko script on a single switch or lab before running it network‑wide.\n\n#Shorts #PasswordChangeTest #NetworkEngineering #Automation #Python #BestPractices",
+   "tags": [
+    "PasswordChangeTest",
+    "NetworkEngineering",
+    "Automation",
+    "Python",
+    "BestPractices",
+    "Shorts"
+   ],
+   "instagram_caption": "Bulk password change script fails? Don’t let this happen again. First, run your Paramiko/Netmiko script on a single switch or lab. Add a dry‑run flag, check the logs, then scale out only after you’re confident everything is right. This keeps you from locking yourself out of production gear. Have you ever hit a lockout when doing mass changes? Share your story below! Save and tag a teammate who needs to see this. #PasswordChangeTest #NetworkEngineering #Python #Automation #BestPractices",
+   "linkedin_caption": "Bulk password change script fails – test on one switch first. Changing passwords across many devices with Python can save time, but a mistake can lock you out. Always test your Paramiko or Netmiko script on a single switch or lab before running it network‑wide. How do you validate your automation before scaling?\n\n——— Türkçe ———\n\nBulk password change script fails – test on one switch first. Birden fazla cihazda Python ile şifre değiştirmek zaman kazandırır, ama bir hata kilitlenmeye yol açabilir. Paramiko veya Netmiko scriptinizi tek bir switch ya da laboratuvar ortamında test edin, ardından tüm ağa uygulayın. Bu otomasyonu ölçeklendirmeden önce nasıl doğruluyorsunuz?\n\n#Shorts #NetworkEngineering #Automation",
+   "status": "yt_failed",
+   "hook": "Never run bulk password changes on production switches without a trial.",
+   "duration_seconds": 20.86,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17973141428964049"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17973141428964049",
+   "file_id": "BAACAgQAAxkDAAIG4msGpgJ9pg6k6oaAVyOt_jwlMggTAAJ1IgACBVE5UFyOMpFIU-H8PQQ",
+   "message_id": 1762
   }
  }
 }
