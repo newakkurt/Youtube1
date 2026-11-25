@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Config Drift Breaks Audits: Compare Golden Configs with Ansible",
   "BGP Prefix Limit Stops Full-Table Floods on Edge Routers",
   "Console Port Hacked? Strong Password and Exec‑Timeout Fix",
   "Tighten SSL VPN idle timeout to stop session hijacking",
@@ -100,7 +99,8 @@
   "802.1X Auth‑Fail Devices Dropping Into Production? Use a Quarantine VLAN",
   "Broadcast storm knocks out VLAN – enable storm‑control trap or shutdown",
   "DHCP Snooping Bindings Vanish? Save DB with Custom Flash Path & Timeout",
-  "Root Guard Misuse on Access Ports – Enable Only on Edge Trunks"
+  "Root Guard Misuse on Access Ports – Enable Only on Edge Trunks",
+  "Eliminate Wi‑Fi Handover Drops with 802.11r Fast BSS Transition"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10180,6 +10180,37 @@
    "ig_id": "18383485567300911",
    "file_id": "BAACAgQAAxkDAAIG2GsGULZ2VoL-T5TnBqce22sFGifyAAL7IQACBVE5UIMuGjKDSgm8PQQ",
    "message_id": 1752
+  },
+  "3d51f02d": {
+   "title": "Eliminate Wi‑Fi Handover Drops with 802.11r Fast BSS Transition",
+   "description": "Learn how to eliminate Wi‑Fi handoff drops by enabling 802.11r Fast BSS Transition across your enterprise network. This quick guide shows the exact settings you need for VoIP phones, tablets, and mobile devices.\n\n#Shorts #FastBSS #NetworkEngineering #WiFi #Cybersecurity #ITInfrastructure",
+   "tags": [
+    "FastBSS",
+    "NetworkEngineering",
+    "WiFi",
+    "Cybersecurity",
+    "ITInfrastructure",
+    "Shorts"
+   ],
+   "instagram_caption": "Tired of VoIP freezes when users roam? Stop letting handoffs freeze your VoIP calls.\n\nEnable Fast BSS Transition (802.11r) on your APs to pre‑authenticate roaming devices. Set the same Mobility Domain ID and PMK cache across all APs for seamless transition and always activate 802.11r for zero‑second handoff on mobile devices.\n\nWhich of these have you hit in production? Tell me in the comments.\n\n#FastBSS #WiFi #NetworkEngineering #VoIP #Cybersecurity",
+   "linkedin_caption": "Discover how to eliminate Wi‑Fi handoff drops by enabling 802.11r Fast BSS Transition across your enterprise network. This quick guide walks you through the exact settings for VoIP phones, tablets, and mobile devices, ensuring seamless connectivity. How are you handling handoffs?\n\n——— Türkçe ———\n\n802.11r Fast BSS Transition'ı etkinleştirerek Wi‑Fi handoff düşüşlerini ortadan kaldırın. Bu hızlı rehber, VoIP telefonlar, tabletler ve mobil cihazlar için gereken tam ayarları göstererek sorunsuz bağlantı sağlar. Handoffları nasıl yönetiyorsunuz?\n\n#FastBSS #NetworkEngineering #WiFi",
+   "status": "yt_failed",
+   "hook": "Stop letting handoffs freeze your VoIP calls.",
+   "duration_seconds": 25.09,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17898198750426648"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17898198750426648",
+   "file_id": "BAACAgQAAxkDAAIG3GsGiSg2ykbJQ0W1G-gjuW4-sK4pAAItIgACBVE5UBUIL_LeUEuEPQQ",
+   "message_id": 1756
   }
  }
 }
