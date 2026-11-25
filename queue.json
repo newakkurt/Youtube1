@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "WAN MTU Fragmentation Slowing Traffic? Align MTU & Enable PMTU",
   "Source Routing Hijacks: Disable Globally with Cisco, Juniper, Arista",
   "Prevent Err‑Disable Loops: Enable PortFast + BPDU Guard Recovery",
   "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links",
@@ -100,7 +99,8 @@
   "Bulk password change script fails – test on one switch first",
   "Avoid Manual Port Restores: Set Err‑Disable Recovery Timer",
   "Native VLAN 1 on Trunks Enables VLAN Hopping – Use Isolated VLAN",
-  "Public Wi‑Fi Guest Network Leaks Traffic? Enable Client Isolation"
+  "Public Wi‑Fi Guest Network Leaks Traffic? Enable Client Isolation",
+  "Sticky MAC Vanishes After Reload – Save Startup-Config Now"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10335,6 +10335,37 @@
    "ig_id": "18178987639409927",
    "file_id": "BAACAgQAAxkDAAIG9GsHGV7MVIj8p6R7FSj2TNsrqIv1AAKXHgACjvQ4UC9EkUE9yU95PQQ",
    "message_id": 1780
+  },
+  "1bd21752": {
+   "title": "Sticky MAC Vanishes After Reload – Save Startup-Config Now",
+   "description": "Learn why sticky MAC addresses disappear after a switch reboot and how to prevent it. Follow the exact commands to enable sticky MAC and permanently save the configuration.\n\n#Shorts #StickyMAC #NetworkEngineering #PortSecurity #Cisco #ITOps",
+   "tags": [
+    "StickyMAC",
+    "NetworkEngineering",
+    "PortSecurity",
+    "Cisco",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Your sticky MAC just vanished after a reboot? 😱\n\nDon’t assume it stays – enable sticky MAC learning with `switchport port-security mac-address sticky` and then persist it with `copy running-config startup-config` (or `write memory`). Test before you reload, or you’ll lose the learned address.\n\nHave you hit sticky MAC issues in production? Tell us in the comments!\n\n#StickyMAC #NetworkEngineering #Cisco #PortSecurity #ITOps",
+   "linkedin_caption": "Sticky MAC vanishes after a switch reload. Discover why this happens and how to keep it persistent by saving the startup‑config. Follow the steps to enable sticky MAC and lock the config in place. How do you ensure sticky MAC persistence?\n\n——— Türkçe ———\n\nSticky MAC, bir switch yeniden başlatıldığında kayboluyor. Nedenini öğrenin ve startup‑config’ı kaydederek kalıcı hale getirmenin yolunu keşfedin. Sticky MAC'ı etkinleştirip konfigürasyonu kilitlemek için adımları izleyin. Sticky MAC kalıcılığını nasıl sağlıyorsunuz?\n\n#StickyMAC #NetworkEngineering #Cisco",
+   "status": "yt_failed",
+   "hook": "Never assume sticky MAC survives a reboot—test it before you reload.",
+   "duration_seconds": 25.35,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17920563393524784"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17920563393524784",
+   "file_id": "BAACAgQAAxkDAAIG-GsHQrZbAV7i-jCMxXwvnYpQBUb2AAL9HgACjvQ4UJ5hPp3hXQicPQQ",
+   "message_id": 1784
   }
  }
 }
