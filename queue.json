@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent Err‑Disable Loops: Enable PortFast + BPDU Guard Recovery",
   "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links",
   "Static SNMP Communities Leak Data – Automate v3 User Rotation",
   "Storage VLAN Packet Loss: Enable 9000 MTU End to End",
@@ -100,7 +99,8 @@
   "Native VLAN 1 on Trunks Enables VLAN Hopping – Use Isolated VLAN",
   "Public Wi‑Fi Guest Network Leaks Traffic? Enable Client Isolation",
   "Sticky MAC Vanishes After Reload – Save Startup-Config Now",
-  "Prevent Auto‑Config Pushes Outside Maintenance Windows"
+  "Prevent Auto‑Config Pushes Outside Maintenance Windows",
+  "DHCP Snooping starvation on user ports? Set 15 pps rate‑limit"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10397,6 +10397,37 @@
    "ig_id": "18101302310445551",
    "file_id": "BAACAgQAAxkDAAIG_msHauB8tKKF8ScH0nU4wz3bFCBAAAIxHwACjvQ4UKSMn4WOWZq0PQQ",
    "message_id": 1790
+  },
+  "bed52820": {
+   "title": "DHCP Snooping starvation on user ports? Set 15 pps rate‑limit",
+   "description": "Untrusted edge ports can exhaust your DHCP pool with a single rogue device. Applying a 15 pps DHCP Snooping rate‑limit stops starvation attacks and keeps the core server reachable.\n\n#Shorts #DHCPRateLimit #NetworkSecurity #Cisco #Switching #DHCP",
+   "tags": [
+    "DHCPRateLimit",
+    "NetworkSecurity",
+    "Cisco",
+    "Switching",
+    "DHCP",
+    "Shorts"
+   ],
+   "instagram_caption": "Did a rogue device just starve your DHCP pool? Never leave untrusted ports without a rate‑limit. Enable DHCP Snooping, mark the port untrusted, and apply a 15‑packet‑per‑second cap with ‘ip dhcp snooping limit rate 15’. This stops starvation attacks and keeps your core server reachable.\nHave you hit this in production? Comment below and save or share with your network team.\n#DHCPRateLimit #NetworkSecurity #Cisco #Switching #DHCP",
+   "linkedin_caption": "User‑facing edge ports can let a single rogue device drain your DHCP pool. By applying a 15 pps DHCP Snooping rate‑limit you stop starvation attacks and keep the core server reachable. It’s a simple configuration change that safeguards availability without impacting legitimate traffic. How do you protect your DHCP pool on edge ports?\n\n——— Türkçe ———\n\nUç kullanıcı portları, tek bir kötü niyetli cihazın DHCP havuzunuzu boşaltmasına izin verebilir. 15 pps DHCP Snooping rate‑limit uygulayarak açlık saldırılarını durdurur ve çekirdek sunucunun erişilebilirliğini korursunuz. Bu, meşru trafiği etkilemeden kullanılabilirliği güvence altına alan basit bir yapılandırma değişikliğidir. DHCP havuzunuzu kenar portlarında nasıl koruyorsunuz?\n\n#DHCPRateLimit #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Never leave untrusted ports without DHCP Snooping rate‑limit.",
+   "duration_seconds": 22.39,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17898349149654465"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17898349149654465",
+   "file_id": "BAACAgQAAxkDAAIHBGsHknWAtoLY4RxjJnD8mEZKuauDAAJNHwACjvQ4UAPxPJxbIXIRPQQ",
+   "message_id": 1796
   }
  }
 }
