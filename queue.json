@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Hardcoded Passwords in Python: Use Env Vars or Ansible Vault",
   "Ports Stuck in Err-Disable? Configure Auto Recovery Timer",
   "Broadcast Storm Freezes VLAN: Set Storm-Control Action",
   "EtherChannel Overloading One Link? Fix Load-Balancing",
@@ -100,7 +99,8 @@
   "Stop LLDP/CDP Leaks: Disable Discovery on All Ports",
   "Block Auto Config Pushes Outside Maintenance – Enable MAINTENANCE_MODE",
   "Clean Fiber Patch Cables: Stop High dBm Loss & Link Drops",
-  "Automation Failure Halts Config Push: Enable any_errors_fatal"
+  "Automation Failure Halts Config Push: Enable any_errors_fatal",
+  "Schedule off‑hours failover drills to avoid WAN outages"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10614,6 +10614,37 @@
    "ig_id": "18100121291662719",
    "file_id": "BAACAgQAAxkDAAIHKmsIjly9MxgrHc9HwMTjDdNh56qZAAIpJAACjvRAULQAAaoGOKDGIz0E",
    "message_id": 1834
+  },
+  "022aa238": {
+   "title": "Schedule off‑hours failover drills to avoid WAN outages",
+   "description": "Running failover drills during off‑hours ensures your WAN stays resilient without impacting users. Schedule them regularly and verify the backup path after each test.\n\n#Shorts #FailoverDrill #NetworkEngineering #WAN #SDWAN #Resilience",
+   "tags": [
+    "FailoverDrill",
+    "NetworkEngineering",
+    "WAN",
+    "SDWAN",
+    "Resilience",
+    "Shorts"
+   ],
+   "instagram_caption": "Never run failover tests during live traffic—your users will thank you. Use your SD‑WAN orchestrator to schedule a nightly drill, then verify the backup path is active and review alert logs. Doing this outside production windows keeps your WAN resilient without impacting users.\n\nWhich of these have you hit in production? Tell me in the comments.\n\n#FailoverDrill #SDWAN #NetworkEngineering #Resilience #WAN",
+   "linkedin_caption": "Running failover drills during off-hours ensures your WAN stays resilient without impacting users. Schedule these drills regularly to avoid WAN outages and verify the backup path after each test. How often do you run failover drills?\n\n——— Türkçe ———\n\nOff-hours sırasında failover drill yapmak, kullanıcıları etkilemeden WAN yapınızın resilient kalmasını sağlar. WAN kesintilerini önlemek için bu testleri düzenli schedule edin ve her testten sonra backup path doğrulayın. Ne sıklıkla failover drill yapıyorsunuz?\n\n#WAN #FailoverDrill #Resilience",
+   "status": "yt_failed",
+   "hook": "Never run failover tests during live traffic.",
+   "duration_seconds": 20.0,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18132750127849396"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18132750127849396",
+   "file_id": "BAACAgQAAxkDAAIHMGsIu6AFspExBfBdeaHF1aZ8N2_XAAJjJAACjvRAUNtJXAi4vKjjPQQ",
+   "message_id": 1840
   }
  }
 }
