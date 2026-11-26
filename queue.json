@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links",
   "Static SNMP Communities Leak Data – Automate v3 User Rotation",
   "Storage VLAN Packet Loss: Enable 9000 MTU End to End",
   "Multicast Storm Control Breaks Factory Feeds: Set Action Trap First",
@@ -100,7 +99,8 @@
   "Public Wi‑Fi Guest Network Leaks Traffic? Enable Client Isolation",
   "Sticky MAC Vanishes After Reload – Save Startup-Config Now",
   "Prevent Auto‑Config Pushes Outside Maintenance Windows",
-  "DHCP Snooping starvation on user ports? Set 15 pps rate‑limit"
+  "DHCP Snooping starvation on user ports? Set 15 pps rate‑limit",
+  "Never hardcode passwords in Python – use env vars or Ansible Vault"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10428,6 +10428,37 @@
    "ig_id": "17898349149654465",
    "file_id": "BAACAgQAAxkDAAIHBGsHknWAtoLY4RxjJnD8mEZKuauDAAJNHwACjvQ4UAPxPJxbIXIRPQQ",
    "message_id": 1796
+  },
+  "0d7fe240": {
+   "title": "Never hardcode passwords in Python – use env vars or Ansible Vault",
+   "description": "Hard‑coding credentials is a silent security risk for any automation script. Use environment variables or Ansible Vault to keep passwords out of your code.\n\n#Shorts #SecurePython #NetworkSecurity #Automation #Python #DevOps",
+   "tags": [
+    "SecurePython",
+    "NetworkSecurity",
+    "Automation",
+    "Python",
+    "DevOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever left a password in your Python script? \n\nHard‑coding credentials is a silent risk. Use environment variables and os.getenv() or encrypt them with Ansible Vault and fetch via the lookup plugin. Keep secrets out of code for a simple security win.\n\nHave you switched to env vars or Ansible Vault in your ops? Drop a comment below. #SecurePython #NetworkSecurity #Automation #Python #DevOps",
+   "linkedin_caption": "Hard‑coding credentials turns any automation script into a hidden vulnerability. Keep passwords out of your source by relying on environment variables or Ansible Vault. Protect your Python projects and strengthen your DevOps pipeline. How do you safeguard secrets in your code?\n\n——— Türkçe ———\n\nHard‑coding kimlik bilgileri, herhangi bir otomasyon betiğini gizli bir zafiyete dönüştürür. Parolaları, environment variables veya Ansible Vault kullanarak kodunuzun dışında tutun. Python projelerinizi koruyun ve DevOps sürecinizi güçlendirin. Kodunuzda gizli bilgileri nasıl güvence altına alıyorsunuz?\n\n#SecurePython #Automation #Python",
+   "status": "yt_failed",
+   "hook": "Never hardcode passwords in your Python automation scripts.",
+   "duration_seconds": 19.99,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17917955733472447"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "17917955733472447",
+   "file_id": "BAACAgQAAxkDAAIHCmsHokl6pxJTa1HH4rxvqxhXwdYTAAJQHwACjvQ4UNf-RTMBKXNrPQQ",
+   "message_id": 1802
   }
  }
 }
