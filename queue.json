@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Multicast Storm Control Breaks Factory Feeds: Set Action Trap First",
   "Emergency Cable Tracing Slows Recovery – Enforce Port Labels",
   "Manual CLI Edits Break Switches: Diff Golden Configs",
   "Hardcoded Passwords in Python: Use Env Vars or Ansible Vault",
@@ -100,7 +99,8 @@
   "DHCP Snooping starvation on user ports? Set 15 pps rate‑limit",
   "Never hardcode passwords in Python – use env vars or Ansible Vault",
   "Untrusted ports get DHCP starvation – set per‑port rate limit",
-  "Stop LLDP/CDP Leaks: Disable Discovery on All Ports"
+  "Stop LLDP/CDP Leaks: Disable Discovery on All Ports",
+  "Block Auto Config Pushes Outside Maintenance – Enable MAINTENANCE_MODE"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10521,6 +10521,37 @@
    "ig_id": "18145306477613085",
    "file_id": "BAACAgQAAxkDAAIHFmsH-CYjqsl0vQABfwABKVekR5iPGU8AAgEjAAKO9EBQ4w4_VbbeGnE9BA",
    "message_id": 1814
+  },
+  "5f73a0de": {
+   "title": "Block Auto Config Pushes Outside Maintenance – Enable MAINTENANCE_MODE",
+   "description": "Running auto-configuration scripts outside approved windows can cause outages and security gaps. Use a MAINTENANCE_MODE flag, pre-check it in your cron or GitHub Action jobs, and log any unauthorized attempts.\n\n#Shorts #maintenanceMode #networkautomation #networksecurity #devops #sysadmin",
+   "tags": [
+    "maintenanceMode",
+    "networkautomation",
+    "networksecurity",
+    "devops",
+    "sysadmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Don’t let auto‑configs run you into outages! Always gate your push scripts with a MAINTENANCE_MODE flag. In your cron or GitHub Actions, pre‑check the flag, exit if it’s false and log an alert so the team knows something went off‑track. When the flag is true, you can safely deploy and keep the network stable. Have you seen a mis‑timed push cause a service dip in your environment? Drop a comment below or save this for your ops playbook. #maintenanceMode #networkautomation #networksecurity #devops #sysadmin",
+   "linkedin_caption": "Running auto‑configuration scripts outside approved windows can trigger outages and security gaps. Enable a MAINTENANCE_MODE flag, pre‑check it in your cron or GitHub Action jobs, and log any unauthorized attempts. How do you handle maintenance windows?\n\n——— Türkçe ———\n\nOnaylı pencereler dışında otomatik yapılandırma betiklerini çalıştırmak kesintilere ve güvenlik boşluklarına yol açabilir. MAINTENANCE_MODE bayrağını etkinleştirin, cron veya GitHub Action işlerinde önceden kontrol edin ve yetkisiz denemeleri kaydedin. Bakım pencerelerini nasıl yönetiyorsunuz?\n\n#maintenanceMode #networkautomation #devops",
+   "status": "yt_failed",
+   "hook": "Never push configs automatically when you're not in a maintenance window.",
+   "duration_seconds": 25.66,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18139507837732552"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18139507837732552",
+   "file_id": "BAACAgQAAxkDAAIHGmsIIJ9lNyZatl8ojr_rc_-tuczHAAJYIwACjvRAUDTX1ryUeYV1PQQ",
+   "message_id": 1818
   }
  }
 }
