@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Storage VLAN Packet Loss: Enable 9000 MTU End to End",
   "Multicast Storm Control Breaks Factory Feeds: Set Action Trap First",
   "Emergency Cable Tracing Slows Recovery – Enforce Port Labels",
   "Manual CLI Edits Break Switches: Diff Golden Configs",
@@ -100,7 +99,8 @@
   "Prevent Auto‑Config Pushes Outside Maintenance Windows",
   "DHCP Snooping starvation on user ports? Set 15 pps rate‑limit",
   "Never hardcode passwords in Python – use env vars or Ansible Vault",
-  "Untrusted ports get DHCP starvation – set per‑port rate limit"
+  "Untrusted ports get DHCP starvation – set per‑port rate limit",
+  "Stop LLDP/CDP Leaks: Disable Discovery on All Ports"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10490,6 +10490,37 @@
    "ig_id": "18122203889087075",
    "file_id": "BAACAgQAAxkDAAIHEGsH2ke2u4ZpXaUC_oFhsPmX_hDUAAJtHwACjvQ4UCSh61l3bDw3PQQ",
    "message_id": 1808
+  },
+  "8f3eb8ae": {
+   "title": "Stop LLDP/CDP Leaks: Disable Discovery on All Ports",
+   "description": "Leaving LLDP or CDP enabled on access ports can reveal your topology to attackers. Disable them globally or per‑port to seal the discovery leak.\n\n#Shorts #LLDPdisable #NetworkSecurity #Cisco #SwitchHardening #ITOps",
+   "tags": [
+    "LLDPdisable",
+    "NetworkSecurity",
+    "Cisco",
+    "SwitchHardening",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Think your switch is invisible? Think again—open LLDP and CDP expose your topology to attackers. On Cisco IOS, run 'no lldp run' and 'no cdp run' globally, or use 'no lldp transmit' and 'no cdp enable' on edge ports only. Don’t leave discovery enabled on user ports—seal the leak. Which of these have you hit in production? Tell me in the comments. #LLDPdisable #CDP #NetworkSecurity #Cisco #SwitchHardening",
+   "linkedin_caption": "Leaving LLDP or CDP enabled on access ports can expose your network layout to attackers. In this short video we show why you should turn off discovery globally or per‑port to close the leak and harden your switches. What steps are you taking to protect your topology?\n\n——— Türkçe ———\n\nLLDP veya CDP'nin erişim portlarında açık bırakılması, ağ topolojinizi saldırganlara gösterebilir. Bu kısa videoda, keşif özelliğini global ya da port bazında kapatarak sızıntıyı nasıl önleyebileceğinizi ve switch’lerinizi nasıl güçlendirebileceğinizi anlatıyoruz. Ağ topolojinizi korumak için hangi adımları atıyorsunuz?\n\n#NetworkSecurity #LLDPdisable #SwitchHardening",
+   "status": "yt_failed",
+   "hook": "Stop exposing your network with open LLDP and CDP.",
+   "duration_seconds": 23.33,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18145306477613085"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18145306477613085",
+   "file_id": "BAACAgQAAxkDAAIHFmsH-CYjqsl0vQABfwABKVekR5iPGU8AAgEjAAKO9EBQ4w4_VbbeGnE9BA",
+   "message_id": 1814
   }
  }
 }
