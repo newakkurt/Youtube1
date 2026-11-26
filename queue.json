@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Static SNMP Communities Leak Data – Automate v3 User Rotation",
   "Storage VLAN Packet Loss: Enable 9000 MTU End to End",
   "Multicast Storm Control Breaks Factory Feeds: Set Action Trap First",
   "Emergency Cable Tracing Slows Recovery – Enforce Port Labels",
@@ -100,7 +99,8 @@
   "Sticky MAC Vanishes After Reload – Save Startup-Config Now",
   "Prevent Auto‑Config Pushes Outside Maintenance Windows",
   "DHCP Snooping starvation on user ports? Set 15 pps rate‑limit",
-  "Never hardcode passwords in Python – use env vars or Ansible Vault"
+  "Never hardcode passwords in Python – use env vars or Ansible Vault",
+  "Untrusted ports get DHCP starvation – set per‑port rate limit"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10459,6 +10459,37 @@
    "ig_id": "17917955733472447",
    "file_id": "BAACAgQAAxkDAAIHCmsHokl6pxJTa1HH4rxvqxhXwdYTAAJQHwACjvQ4UNf-RTMBKXNrPQQ",
    "message_id": 1802
+  },
+  "c9929468": {
+   "title": "Untrusted ports get DHCP starvation – set per‑port rate limit",
+   "description": "Leaving untrusted user ports unprotected lets a rogue device drain your DHCP pool. Enable DHCP snooping globally, configure the VLANs, and apply a 15 pps rate limit on each untrusted interface to stop starvation attacks.\n\n#Shorts #DHCPRateLimit #NetworkSecurity #Cisco #DHCP #NetworkEngineering",
+   "tags": [
+    "DHCPRateLimit",
+    "NetworkSecurity",
+    "Cisco",
+    "DHCP",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Untrusted ports draining your DHCP pool? Don’t let rogue devices drain your lease supply. Enable DHCP snooping globally and on each VLAN, then on every untrusted interface set a 15 pps rate limit (ip dhcp snooping limit rate 15). Pair that with trusted port markings and port‑security for full protection.\n\nWhich of these measures have you already applied in production? Let me know below, and save this for your next audit checklist!",
+   "linkedin_caption": "Untrusted ports can become a gateway for DHCP starvation. By enabling DHCP snooping globally, configuring the VLANs, and applying a 15 pps per‑port rate limit on every untrusted interface, you stop rogue devices from draining the pool. How do you protect your network?\n\n——— Türkçe ———\n\nGüvenilmeyen portlar DHCP açlığına neden olabilir. DHCP snooping'i küresel olarak etkinleştirerek, VLAN'ları yapılandırarak ve her güvenilmeyen arayüzde 15 pps per‑port rate limit uygulayarak kötü niyetli cihazların havuzu boşaltmasını engellersiniz. Ağınızı nasıl koruyorsunuz?\n\n#DHCPRateLimit #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Never leave untrusted ports without DHCP snooping rate limits.",
+   "duration_seconds": 21.55,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18122203889087075"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18122203889087075",
+   "file_id": "BAACAgQAAxkDAAIHEGsH2ke2u4ZpXaUC_oFhsPmX_hDUAAJtHwACjvQ4UCSh61l3bDw3PQQ",
+   "message_id": 1808
   }
  }
 }
