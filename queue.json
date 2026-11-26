@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Emergency Cable Tracing Slows Recovery – Enforce Port Labels",
   "Manual CLI Edits Break Switches: Diff Golden Configs",
   "Hardcoded Passwords in Python: Use Env Vars or Ansible Vault",
   "Ports Stuck in Err-Disable? Configure Auto Recovery Timer",
@@ -100,7 +99,8 @@
   "Never hardcode passwords in Python – use env vars or Ansible Vault",
   "Untrusted ports get DHCP starvation – set per‑port rate limit",
   "Stop LLDP/CDP Leaks: Disable Discovery on All Ports",
-  "Block Auto Config Pushes Outside Maintenance – Enable MAINTENANCE_MODE"
+  "Block Auto Config Pushes Outside Maintenance – Enable MAINTENANCE_MODE",
+  "Clean Fiber Patch Cables: Stop High dBm Loss & Link Drops"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10552,6 +10552,37 @@
    "ig_id": "18139507837732552",
    "file_id": "BAACAgQAAxkDAAIHGmsIIJ9lNyZatl8ojr_rc_-tuczHAAJYIwACjvRAUDTX1ryUeYV1PQQ",
    "message_id": 1818
+  },
+  "542b0c3d": {
+   "title": "Clean Fiber Patch Cables: Stop High dBm Loss & Link Drops",
+   "description": "Dirty patch cord ends can add several dB of loss, causing intermittent outages. Follow the quick cleaning routine to keep your fiber links stable.\n\n#Shorts #FiberCleaning #NetworkEngineering #FiberOptics #LinkStability #TechTips",
+   "tags": [
+    "FiberCleaning",
+    "NetworkEngineering",
+    "FiberOptics",
+    "LinkStability",
+    "TechTips",
+    "Shorts"
+   ],
+   "instagram_caption": "Think your link is solid? Dirty patch cords can silently steal up to 5 dB and make the link flop. Industry caps splice loss at 0.5 dB—anything higher means contamination. Use a lint‑free cleaning cassette: wipe the connector tip outward, repeat, then inspect. A quick swipe saves hours of troubleshooting. What’s the biggest loss you’ve seen? Drop a comment! #FiberCleaning #NetworkEngineering #FiberOptics #LinkStability #TechTips",
+   "linkedin_caption": "Discover how dirty patch cord ends add loss and cause link drops. In this short video we show a quick cleaning routine to keep your fiber links stable and avoid high dBm loss. How do you ensure clean fiber connections in your network?\n\n——— Türkçe ———\n\nKirli patch cord uçlarının kayıp eklediğini ve bağlantı kesintilerine yol açtığını keşfedin. Bu kısa videoda fiber linklerinizi stabil tutmak ve yüksek dBm kaybını önlemek için hızlı bir temizlik rutini gösteriyoruz. Ağınızda temiz fiber bağlantılarını nasıl sağlıyorsunuz?\n\n#FiberCleaning #NetworkEngineering #TechTips",
+   "status": "yt_failed",
+   "hook": "Dirty fiber patch cords add up to 5 dB loss—your link will flop.",
+   "duration_seconds": 23.67,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18133809694838363"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "ig_id": "18133809694838363",
+   "file_id": "BAACAgQAAxkDAAIHIGsIZkxLUVVDgRKW-FPlju9KI1baAALOIwACjvRAUJvhQk_KvhfaPQQ",
+   "message_id": 1824
   }
  }
 }
