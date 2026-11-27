@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Fix STP Loops on Trunks: Pair Loop Guard and UDLD",
   "Neighbor Discovery Leaks? Disable LLDP & CDP on All Ports",
   "Stop CPU spikes from fake routes – enable TTL Security (GTSM)",
   "Stop Time Spoofing: Enable NTP Authentication with SHA‑256",
@@ -100,7 +99,8 @@
   "Stop Config Drift Chaos: Use Golden Templates & Alerts",
   "Stop Static‑IP Devices Dropping: Add DHCP Snooping Static Bindings",
   "Prevent Fiber Link Collapse: Enable UDLD Globally and Per Interface",
-  "No rollback plan? Config changes crash network – enforce Management"
+  "No rollback plan? Config changes crash network – enforce Management",
+  "MTU mismatch stalls SAN traffic – set Jumbo 9000 on every port"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10800,6 +10800,37 @@
    "ig_id": "18097951247659824",
    "file_id": "BAACAgQAAxkDAAIHSmsJcd_pB4Od-sHdxJ_xoJyHehR3AAIfPAACIAhIULh5ugTqFV5XPQQ",
    "message_id": 1866
+  },
+  "3442cb43": {
+   "title": "MTU mismatch stalls SAN traffic – set Jumbo 9000 on every port",
+   "description": "Jumbo frames improve SAN/NAS performance, but an MTU mismatch will drop traffic. This short shows how to enable MTU 9000 on every switch port and verify end‑to‑end consistency.\n\n#Shorts #JumboFrames #NetworkEngineering #DataCenter #Storage #CyberSecurity",
+   "tags": [
+    "JumboFrames",
+    "NetworkEngineering",
+    "DataCenter",
+    "Storage",
+    "CyberSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop dropping storage traffic because of MTU mismatch. Enable Jumbo Frame support (MTU 9000) on every switch port in the VLAN and verify end‑to‑end on servers, SAN controllers, and the core. Always keep MTU uniform across the whole path for storage VLANs. Which of these have you hit in production? Tell me in the comments. #JumboFrames #NetworkEngineering #DataCenter #Storage #CyberSecurity",
+   "linkedin_caption": "In this quick video we expose how an MTU mismatch can stall SAN traffic and why setting Jumbo 9000 on every switch port is essential. Follow the steps to enable MTU 9000 across the fabric and verify end‑to‑end consistency. Have you validated your MTU settings?\n\n——— Türkçe ———\n\nBu kısa videoda MTU uyumsuzluğunun SAN trafiğini nasıl durdurduğunu ve her switch portunda Jumbo 9000 ayarının neden kritik olduğunu gösteriyoruz. MTU 9000'ü tüm portlarda etkinleştirip uç‑uç tutarlılığı nasıl doğrulayacağınızı izleyin. MTU ayarlarınızı kontrol ettiniz mi?\n\n#JumboFrames #NetworkEngineering #DataCenter",
+   "status": "yt_failed",
+   "hook": "Stop dropping storage traffic because of MTU mismatch.",
+   "duration_seconds": 21.84,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18009681929789302"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 10 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larin"
+   },
+   "ig_id": "18009681929789302",
+   "file_id": "BAACAgQAAxkDAAIHUGsJtPWxkLL5ngiQkDKol8g-Q_IgAAKrIQACIAhQUMsBAejGqk9tPQQ",
+   "message_id": 1872
   }
  }
 }
