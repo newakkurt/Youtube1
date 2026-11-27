@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Neighbor Discovery Leaks? Disable LLDP & CDP on All Ports",
   "Stop CPU spikes from fake routes – enable TTL Security (GTSM)",
   "Stop Time Spoofing: Enable NTP Authentication with SHA‑256",
   "Eliminate iBGP Full‑Mesh Overhead with Proper RR Cluster ID",
@@ -100,7 +99,8 @@
   "Stop Static‑IP Devices Dropping: Add DHCP Snooping Static Bindings",
   "Prevent Fiber Link Collapse: Enable UDLD Globally and Per Interface",
   "No rollback plan? Config changes crash network – enforce Management",
-  "MTU mismatch stalls SAN traffic – set Jumbo 9000 on every port"
+  "MTU mismatch stalls SAN traffic – set Jumbo 9000 on every port",
+  "Guest Wi‑Fi users can sniff traffic – enable Client Isolation"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10831,6 +10831,37 @@
    "ig_id": "18009681929789302",
    "file_id": "BAACAgQAAxkDAAIHUGsJtPWxkLL5ngiQkDKol8g-Q_IgAAKrIQACIAhQUMsBAejGqk9tPQQ",
    "message_id": 1872
+  },
+  "45539420": {
+   "title": "Guest Wi‑Fi users can sniff traffic – enable Client Isolation",
+   "description": "Guest Wi‑Fi can become a listening post for attackers. Enable client isolation to block peer‑to‑peer traffic and keep your wireless guests safe.\n\n#Shorts #GuestWiFiIsolation #NetworkSecurity #WiFi #Cybersecurity #ITOps",
+   "tags": [
+    "GuestWiFiIsolation",
+    "NetworkSecurity",
+    "WiFi",
+    "Cybersecurity",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever seen guests sniff each other's packets? If your guest Wi‑Fi lets peer traffic flow, you’re giving attackers a listening post. Switch on Client Isolation—also known as Peer‑to‑Peer Blocking—in your controller and apply it to every guest SSID. Did you enable isolation on all guest networks already? Drop a comment below. #GuestWiFiIsolation #NetworkSecurity #ITOps #Cybersecurity",
+   "linkedin_caption": "Guest Wi‑Fi users can sniff traffic – enable Client Isolation. When a guest network is left open, it can become a listening post for attackers. By turning on client isolation you block peer‑to‑peer traffic, protecting your wireless guests from being monitored. How do you ensure guest Wi‑Fi security in your environment?\n\n——— Türkçe ———\n\nGuest Wi‑Fi kullanıcıları trafiği dinleyebilir – Client Isolation’ı etkinleştirin. Açık bırakılan bir misafir ağı, saldırganlar için bir dinleme noktası haline gelebilir. Client Isolation’ı açarak peer‑to‑peer trafiği engeller ve kablosuz misafirlerinizin izlenmesini önlersiniz. Ağınızda misafir Wi‑Fi güvenliğini nasıl sağlıyorsunuz?\n\n#NetworkSecurity #GuestWiFiIsolation #Cybersecurity",
+   "status": "yt_failed",
+   "hook": "Stop letting guest Wi‑Fi users sniff each other's traffic.",
+   "duration_seconds": 20.9,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18120025795818061"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 10 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larin"
+   },
+   "ig_id": "18120025795818061",
+   "file_id": "BAACAgQAAxkDAAIHVmsJujxyEQE9N8XwOP7jlz_EaFmfAAK0IQACIAhQULkoYFDa_T4lPQQ",
+   "message_id": 1878
   }
  }
 }
