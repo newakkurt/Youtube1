@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "NTP Time Spoofing Breaks Logs: Configure NTP Authentication",
   "Fix STP Loops on Trunks: Pair Loop Guard and UDLD",
   "Neighbor Discovery Leaks? Disable LLDP & CDP on All Ports",
   "Stop CPU spikes from fake routes – enable TTL Security (GTSM)",
@@ -100,7 +99,8 @@
   "Limit MACs per Port to Prevent Port‑Security Err‑Disable",
   "Stop Config Drift Chaos: Use Golden Templates & Alerts",
   "Stop Static‑IP Devices Dropping: Add DHCP Snooping Static Bindings",
-  "Prevent Fiber Link Collapse: Enable UDLD Globally and Per Interface"
+  "Prevent Fiber Link Collapse: Enable UDLD Globally and Per Interface",
+  "No rollback plan? Config changes crash network – enforce Management"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10769,6 +10769,37 @@
    "ig_id": "18132549419476806",
    "file_id": "BAACAgQAAxkDAAIHRGsJSLA3eQGgpbIz-P4i8h07_pVjAAJkOwACIAhIUJ9aIa-OsOTCPQQ",
    "message_id": 1860
+  },
+  "164e429d": {
+   "title": "No rollback plan? Config changes crash network – enforce Management",
+   "description": "Learn why a rollback plan is mandatory for every critical network change. Follow our quick steps to set up change management and avoid outages.\n\n#Shorts #ChangeManagement #NetworkOps #Cisco #ITSecurity #Automation",
+   "tags": [
+    "ChangeManagement",
+    "NetworkOps",
+    "Cisco",
+    "ITSecurity",
+    "Automation",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever hit a network outage because you forgot a rollback? Never push a critical change without a rollback plan. Create a Change Management ticket, document exact CLI commands, write a rollback script and get peer approval. If the change fails, hit the rollback and restore baseline. Which of these steps have you hit in production? Drop a comment. #ChangeManagement #NetworkOps #Cisco #ITSecurity #Automation",
+   "linkedin_caption": "Why is a rollback plan mandatory for every critical network change? This video shows quick steps to set up change management and avoid outages. Watch now to keep your network running smoothly. Engineers, how do you manage rollback plans?\n\n——— Türkçe ———\n\nHer kritik ağ değişikliği için geri alma planının zorunlu olması neden? Bu video, değişim yönetimini kurmak ve kesintileri önlemek için hızlı adımları gösteriyor. Ağınızın sorunsuz çalışmasını sağlamak için izleyin. Mühendisler, geri alma planınızı nasıl yönetiyorsunuz?\n\n#Shorts #ChangeManagement #NetworkOps",
+   "status": "yt_failed",
+   "hook": "Never push a critical change without a rollback plan.",
+   "duration_seconds": 18.68,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18097951247659824"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 10 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larin"
+   },
+   "ig_id": "18097951247659824",
+   "file_id": "BAACAgQAAxkDAAIHSmsJcd_pB4Od-sHdxJ_xoJyHehR3AAIfPAACIAhIULh5ugTqFV5XPQQ",
+   "message_id": 1866
   }
  }
 }
