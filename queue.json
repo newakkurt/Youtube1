@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "EtherChannel Overloading One Link? Fix Load-Balancing",
   "Switch CPU Spiking from DHCP Storms? Cap Untrusted Ports at 15 pps",
   "NTP Time Spoofing Breaks Logs: Configure NTP Authentication",
   "Fix STP Loops on Trunks: Pair Loop Guard and UDLD",
@@ -100,7 +99,8 @@
   "Automation Failure Halts Config Push: Enable any_errors_fatal",
   "Schedule off‑hours failover drills to avoid WAN outages",
   "Limit MACs per Port to Prevent Port‑Security Err‑Disable",
-  "Stop Config Drift Chaos: Use Golden Templates & Alerts"
+  "Stop Config Drift Chaos: Use Golden Templates & Alerts",
+  "Stop Static‑IP Devices Dropping: Add DHCP Snooping Static Bindings"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10707,6 +10707,37 @@
    "ig_id": "17905018269611657",
    "file_id": "BAACAgQAAxkDAAIHPGsI86ns0NK90AbImbZhqebkDIJNAAIZOwACIAhIUL-Lh9x9aTyrPQQ",
    "message_id": 1852
+  },
+  "f43121da": {
+   "title": "Stop Static‑IP Devices Dropping: Add DHCP Snooping Static Bindings",
+   "description": "When the DHCP snooping table clears, IP Source Guard and DAI can instantly eject printers, PLCs, and cameras that use static IPs. Learn the CLI command to create static bindings and keep those devices online.\n\n#Shorts #DAIstaticFix #NetworkSecurity #Cisco #DHCPsnooping #IPSourceGuard",
+   "tags": [
+    "DAIstaticFix",
+    "NetworkSecurity",
+    "Cisco",
+    "DHCPsnooping",
+    "IPSourceGuard",
+    "Shorts"
+   ],
+   "instagram_caption": "Printer gone? Don’t blame DHCP snooping again. When the snooping table clears, IP Source Guard and DAI can eject any device tied to a static IP. The fix is simple: add a static binding with the CLI command: ip dhcp snooping binding 00:11:22:33:44:55 10.0.0.5 vlan 10. Make sure every fixed‑IP device has one. Which devices in your network have you fixed this way? Comment below! #Shorts #DAIstaticFix #NetworkSecurity #Cisco #DHCPsnooping",
+   "linkedin_caption": "Static‑IP devices like printers, PLCs, and cameras can be dropped when the DHCP snooping table clears, causing IP Source Guard and DAI to eject them. In this video we show the CLI command to add DHCP snooping static bindings so those devices stay online. How are you protecting your static‑IP assets?\n\n——— Türkçe ———\n\nStatik IP cihazları, örneğin yazıcılar, PLC'ler ve kameralar, DHCP snooping tablosu temizlendiğinde düşebilir ve IP Source Guard ile DAI tarafından dışlanabilir. Bu videoda DHCP snooping static bindings eklemek için CLI komutunu gösteriyoruz, böylece cihazlar çevrim içi kalır. Statik IP varlıklarınızı nasıl koruyorsunuz?\n\n#NetworkSecurity #Cisco #DHCPsnooping",
+   "status": "yt_failed",
+   "hook": "Stop losing printers when the DHCP snooping table empties!",
+   "duration_seconds": 28.16,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18122261186055544"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 10 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larin"
+   },
+   "ig_id": "18122261186055544",
+   "file_id": "BAACAgQAAxkDAAIHQGsJK_u846vMG_rfCFMdaedvWw7YAAJHOwACIAhIUFJqT8dSBp02PQQ",
+   "message_id": 1856
   }
  }
 }
