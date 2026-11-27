@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Broadcast Storm Freezes VLAN: Set Storm-Control Action",
   "EtherChannel Overloading One Link? Fix Load-Balancing",
   "Switch CPU Spiking from DHCP Storms? Cap Untrusted Ports at 15 pps",
   "NTP Time Spoofing Breaks Logs: Configure NTP Authentication",
@@ -100,7 +99,8 @@
   "Clean Fiber Patch Cables: Stop High dBm Loss & Link Drops",
   "Automation Failure Halts Config Push: Enable any_errors_fatal",
   "Schedule off‑hours failover drills to avoid WAN outages",
-  "Limit MACs per Port to Prevent Port‑Security Err‑Disable"
+  "Limit MACs per Port to Prevent Port‑Security Err‑Disable",
+  "Stop Config Drift Chaos: Use Golden Templates & Alerts"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10676,6 +10676,37 @@
    "ig_id": "18505449025103438",
    "file_id": "BAACAgQAAxkDAAIHNmsI4_h-WiqM_q6YuIRDB8Hu3aDQAAIUOwACIAhIUNq8OcS1RDqlPQQ",
    "message_id": 1846
+  },
+  "f63aefec": {
+   "title": "Stop Config Drift Chaos: Use Golden Templates & Alerts",
+   "description": "Learn how to catch config drift before it causes outages by using a golden configuration template with rConfig or Ansible. We'll show you how to schedule comparisons and generate alerts, keeping your switches consistent.\n\n#Shorts #ConfigDrift #NetworkAutomation #NetworkSecurity #Ansible #Cisco",
+   "tags": [
+    "ConfigDrift",
+    "NetworkAutomation",
+    "NetworkSecurity",
+    "Ansible",
+    "Cisco",
+    "Shorts"
+   ],
+   "instagram_caption": "Tired of manual changes slipping through the cracks? Track every switch tweak and keep your network in sync. Set up a golden config in rConfig or Ansible, schedule a diff job, and let alerts warn you when drift occurs—no auto‑fixes, just a heads‑up. Compare live configs to the gold and act on alerts. Which tool does your team rely on to spot drift? Drop your answer below! #ConfigDrift #NetworkAutomation #Ansible #Cisco #NetworkSecurity",
+   "linkedin_caption": "Stop Config Drift Chaos: Use Golden Templates & Alerts. Learn how to catch drift before outages with a golden configuration template in rConfig or Ansible. Schedule comparisons, generate alerts, keep switches consistent. Engineers, are you ready? #ConfigDrift #NetworkAutomation #Ansible\n\n——— Türkçe ———\n\nKarmaşayı Durdurun: Golden Templates & Alerts ile Konfig Çekirdeği Değişikliği. rConfig veya Ansible ile golden configuration template kullanarak çöküntü öncesi konfig çekirdeği değişikliğini yakalayın. Karşılaştırmaları zamanlayın, uyarılar üretin, anahtarlarınızı tutarlı tutun. Mühendisler, hazır mısınız? #ConfigDrift #NetworkAutomation #Ansible\n\n#ConfigDrift #NetworkAutomation #Ansible",
+   "status": "yt_failed",
+   "hook": "Never let a manual change hide—track every switch tweak.",
+   "duration_seconds": 19.91,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17905018269611657"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 10 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larin"
+   },
+   "ig_id": "17905018269611657",
+   "file_id": "BAACAgQAAxkDAAIHPGsI86ns0NK90AbImbZhqebkDIJNAAIZOwACIAhIUL-Lh9x9aTyrPQQ",
+   "message_id": 1852
   }
  }
 }
