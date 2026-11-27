@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Switch CPU Spiking from DHCP Storms? Cap Untrusted Ports at 15 pps",
   "NTP Time Spoofing Breaks Logs: Configure NTP Authentication",
   "Fix STP Loops on Trunks: Pair Loop Guard and UDLD",
   "Neighbor Discovery Leaks? Disable LLDP & CDP on All Ports",
@@ -100,7 +99,8 @@
   "Schedule off‑hours failover drills to avoid WAN outages",
   "Limit MACs per Port to Prevent Port‑Security Err‑Disable",
   "Stop Config Drift Chaos: Use Golden Templates & Alerts",
-  "Stop Static‑IP Devices Dropping: Add DHCP Snooping Static Bindings"
+  "Stop Static‑IP Devices Dropping: Add DHCP Snooping Static Bindings",
+  "Prevent Fiber Link Collapse: Enable UDLD Globally and Per Interface"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10738,6 +10738,37 @@
    "ig_id": "18122261186055544",
    "file_id": "BAACAgQAAxkDAAIHQGsJK_u846vMG_rfCFMdaedvWw7YAAJHOwACIAhIUFJqT8dSBp02PQQ",
    "message_id": 1856
+  },
+  "ef6befbb": {
+   "title": "Prevent Fiber Link Collapse: Enable UDLD Globally and Per Interface",
+   "description": "UDLD catches one‑directional fiber failures before they bring down your network. Follow the simple global and interface commands to keep your spine safe.\n\n#Shorts #UDLD #NetworkSecurity #Cisco #FiberOptics #NetworkEngineering",
+   "tags": [
+    "UDLD",
+    "NetworkSecurity",
+    "Cisco",
+    "FiberOptics",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Fiber link collapse? Not on your watch. UDLD is the silent guardian that stops one‑way fiber failures before they take down your spine. Enable it globally with ‘udld run’, then set ‘udld enable’ on every fiber port. For copper, leave it off and add ‘udld aggressive’ if you need tighter protection. Have you seen a silent link fail in production? Share your experience or save this for future reference.\n\n#UDLD #FiberOptics #NetworkSecurity #Cisco #NetworkEngineering",
+   "linkedin_caption": "Discover how to protect your fiber links from one‑directional failures with UDLD. This short guide walks you through enabling UDLD globally and on each interface, ensuring your spine stays resilient. Ready to strengthen your network?\n\n——— Türkçe ———\n\nFiber bağlantılarınızın tek yönlü arızalarına karşı UDLD ile koruma sağlayın. Bu kısa video, UDLD'yi global olarak ve her interface'te etkinleştirmenin adımlarını gösteriyor, spine ağınızın dayanıklılığını artırıyor. Ağınızı güçlendirmeye hazır mısınız?\n\n#UDLD #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Never leave UDLD disabled on fiber; one‑way links collapse networks.",
+   "duration_seconds": 27.01,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18132549419476806"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 10 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larin"
+   },
+   "ig_id": "18132549419476806",
+   "file_id": "BAACAgQAAxkDAAIHRGsJSLA3eQGgpbIz-P4i8h07_pVjAAJkOwACIAhIUJ9aIa-OsOTCPQQ",
+   "message_id": 1860
   }
  }
 }
