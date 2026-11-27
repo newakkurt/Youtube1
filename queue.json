@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Ports Stuck in Err-Disable? Configure Auto Recovery Timer",
   "Broadcast Storm Freezes VLAN: Set Storm-Control Action",
   "EtherChannel Overloading One Link? Fix Load-Balancing",
   "Switch CPU Spiking from DHCP Storms? Cap Untrusted Ports at 15 pps",
@@ -100,7 +99,8 @@
   "Block Auto Config Pushes Outside Maintenance – Enable MAINTENANCE_MODE",
   "Clean Fiber Patch Cables: Stop High dBm Loss & Link Drops",
   "Automation Failure Halts Config Push: Enable any_errors_fatal",
-  "Schedule off‑hours failover drills to avoid WAN outages"
+  "Schedule off‑hours failover drills to avoid WAN outages",
+  "Limit MACs per Port to Prevent Port‑Security Err‑Disable"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10645,6 +10645,37 @@
    "ig_id": "18132750127849396",
    "file_id": "BAACAgQAAxkDAAIHMGsIu6AFspExBfBdeaHF1aZ8N2_XAAJjJAACjvRAUNtJXAi4vKjjPQQ",
    "message_id": 1840
+  },
+  "23e04e73": {
+   "title": "Limit MACs per Port to Prevent Port‑Security Err‑Disable",
+   "description": "Limiting MAC addresses per access port prevents port‑security err‑disable events. Use max‑mac 1 and protect mode to keep rogue devices out.\n\n#Shorts #PortSecurity #NetworkEngineering #CyberSecurity #SwitchConfig #ITOps",
+   "tags": [
+    "PortSecurity",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "SwitchConfig",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Don’t let rogue MACs bring your edge ports to a halt. \n\nEdge ports are vulnerable to flooding attacks that trigger err‑disable events. By configuring each port to accept only one MAC and using protect mode, unauthorized frames are dropped and the network stays stable.\n\nHave you run into port‑security err‑disable in your environment? Drop a comment or save for later.\n\n#PortSecurity #NetworkEngineering #CyberSecurity #SwitchConfig #ITOps",
+   "linkedin_caption": "Limit MACs per port to stop port‑security err‑disable: by limiting MAC addresses on an access port, you block rogue devices. Use max‑mac 1 and protect mode to keep the network safe for your team. Got a similar challenge?\n\n——— Türkçe ———\n\nLimit MACs per port to prevent port‑security err‑disable: port üzerindeki MAC adreslerini sınırlamak, kötü niyetli cihazları engeller. max‑mac 1 ve protect mode kullanarak ağı güvenli tutun. Benzer bir sorununuz var mı?\n\n#PortSecurity #NetworkEngineering #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Stop flooding edge ports with rogue MACs – they’ll shut down.",
+   "duration_seconds": 20.65,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18505449025103438"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 10 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larin"
+   },
+   "ig_id": "18505449025103438",
+   "file_id": "BAACAgQAAxkDAAIHNmsI4_h-WiqM_q6YuIRDB8Hu3aDQAAIUOwACIAhIUNq8OcS1RDqlPQQ",
+   "message_id": 1846
   }
  }
 }
