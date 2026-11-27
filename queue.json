@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop CPU spikes from fake routes – enable TTL Security (GTSM)",
   "Stop Time Spoofing: Enable NTP Authentication with SHA‑256",
   "Eliminate iBGP Full‑Mesh Overhead with Proper RR Cluster ID",
   "Stop Aggressive MAB Timers – Set Safe Reauth and Fail‑Open VLAN",
@@ -100,7 +99,8 @@
   "Prevent Fiber Link Collapse: Enable UDLD Globally and Per Interface",
   "No rollback plan? Config changes crash network – enforce Management",
   "MTU mismatch stalls SAN traffic – set Jumbo 9000 on every port",
-  "Guest Wi‑Fi users can sniff traffic – enable Client Isolation"
+  "Guest Wi‑Fi users can sniff traffic – enable Client Isolation",
+  "BGP Route Leaking Breaks Transit: Filter with AS-Path ACLs"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10862,6 +10862,37 @@
    "ig_id": "18120025795818061",
    "file_id": "BAACAgQAAxkDAAIHVmsJujxyEQE9N8XwOP7jlz_EaFmfAAK0IQACIAhQULkoYFDa_T4lPQQ",
    "message_id": 1878
+  },
+  "a716508c": {
+   "title": "BGP Route Leaking Breaks Transit: Filter with AS-Path ACLs",
+   "description": "Accidental BGP route leaks can easily misdirect transit traffic and cause massive network outages. Learn how to configure inbound AS-Path ACLs and route-maps to filter rogue route advertisements.\n\n#Shorts #BGP #NetworkEngineering #BGProuting #NetworkSecurity #Cisco",
+   "tags": [
+    "BGP",
+    "NetworkEngineering",
+    "BGProuting",
+    "NetworkSecurity",
+    "Cisco",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever seen your transit traffic vanish because of a BGP leak? Keep your routing tables clean by never accepting upstream updates without strict AS‑Path filtering. Define an AS‑Path ACL that permits only the patterns you trust, bind it inbound via a route‑map, and drop any rogue autonomous systems before they hit your RIB.\n\nHave you hit a route leak in production? Drop a comment below or save/Share to keep the community informed.\n\n#BGP #NetworkEngineering #Security #Routing #ASPath",
+   "linkedin_caption": "Accidental BGP route leaks can easily misdirect transit traffic and cause massive network outages. Learn how to configure inbound AS-Path ACLs and route-maps to filter rogue route advertisements and protect transit traffic. How do you filter rogue route advertisements in your network?\n\n——— Türkçe ———\n\nKazara meydana gelen BGP route leak olayları transit traffic akışını saptırabilir ve büyük network kesintilerine yol açabilir. Rogue route advertisement duyurularını filtrelemek için inbound AS-Path ACL ve route-map yapılandırmasını öğrenin. Networkünüzde rogue route advertisement duyurularını nasıl filtreliyorsunuz?\n\n#BGP #NetworkEngineering #NetworkSecurity",
+   "status": "yt_failed",
+   "hook": "Never accept upstream BGP updates without strict AS-Path filtering on peering edges.",
+   "duration_seconds": 25.71,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18139452001567474"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 10 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larin"
+   },
+   "ig_id": "18139452001567474",
+   "file_id": "BAACAgQAAxkDAAIHWmsJ3twEQbV9rJ-Cg3tyB_ovD-mdAAIQIgACIAhQUM20XHd-GHecPQQ",
+   "message_id": 1882
   }
  }
 }
