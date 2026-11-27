@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop Time Spoofing: Enable NTP Authentication with SHA‑256",
   "Eliminate iBGP Full‑Mesh Overhead with Proper RR Cluster ID",
   "Stop Aggressive MAB Timers – Set Safe Reauth and Fail‑Open VLAN",
   "Failover Drill Missed? Schedule Off‑Hours Tests for SD‑WAN",
@@ -100,7 +99,8 @@
   "No rollback plan? Config changes crash network – enforce Management",
   "MTU mismatch stalls SAN traffic – set Jumbo 9000 on every port",
   "Guest Wi‑Fi users can sniff traffic – enable Client Isolation",
-  "BGP Route Leaking Breaks Transit: Filter with AS-Path ACLs"
+  "BGP Route Leaking Breaks Transit: Filter with AS-Path ACLs",
+  "Rogue Packets Crash DHCP: Set Snooping Rate-Limit"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10893,6 +10893,37 @@
    "ig_id": "18139452001567474",
    "file_id": "BAACAgQAAxkDAAIHWmsJ3twEQbV9rJ-Cg3tyB_ovD-mdAAIQIgACIAhQUM20XHd-GHecPQQ",
    "message_id": 1882
+  },
+  "e379badf": {
+   "title": "Rogue Packets Crash DHCP: Set Snooping Rate-Limit",
+   "description": "Prevent starvation attacks and faulty devices from exhausting your IP address pool and crashing the DHCP server. Enforce rate limiting on all untrusted edge ports using DHCP snooping.\n\n#Shorts #DHCPSnooping #NetworkSecurity #Cisco #SysAdmin #NetworkEngineering",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkSecurity",
+    "Cisco",
+    "SysAdmin",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever seen a rogue packet flood bring your DHCP server to its knees?  \n\nUntrusted ports without a snooping rate limit let a bad host or script send thousands of discover requests, draining your scope fast. Setting a limit—like 15 per second on your edge interfaces—clamps those bogus floods before they hit your core.  \n\nDrop the rate limit on every untrusted edge port and keep your IP pool alive. It’s a simple config, a big guard.  \n\nWhat’s the toughest DHCP flood you’ve mitigated? Comment below!  \n\n#NetworkSecurity #DHCPSnooping #Cisco #SysAdmin #NetworkEngineering",
+   "linkedin_caption": "Rogue packets can bring down your DHCP service. By enabling DHCP snooping with a rate‑limit on every untrusted edge port, you stop starvation attacks and misbehaving devices from draining your IP pool. How do you protect your DHCP?\n\n——— Türkçe ———\n\nRogue paketler DHCP hizmetinizi çökertiyor. DHCP snooping’i tüm güvensiz kenar portlarında rate‑limit ile etkinleştirerek, starvasyon saldırılarını ve hatalı cihazların IP havuzunu tüketmesini engellersiniz. DHCP’nizi nasıl koruyorsunuz?\n\n#DHCPSnooping #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Never leave untrusted access ports without a DHCP Snooping rate limit.",
+   "duration_seconds": 26.21,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18050124095684732"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 10 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larin"
+   },
+   "ig_id": "18050124095684732",
+   "file_id": "BAACAgQAAxkDAAIHXmsKCGQCTryL2navqfWbXQv4_-l8AAKOIgACIAhQUBVGhRMgcl_EPQQ",
+   "message_id": 1886
   }
  }
 }
