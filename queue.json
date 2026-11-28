@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Quarantine 802.1X Failures with an Auth‑Fail VLAN",
   "Unused Switch Ports? Move to Blackhole VLAN and Shutdown",
   "VLAN 1 Native on Trunks Causes Hopping – Switch to Isolated VLAN",
   "DHCP Snooping rate-limit stops IP-pool starvation on untrusted ports",
@@ -100,7 +99,8 @@
   "Replace PAgP with LACP Active Mode to Stabilize EtherChannel",
   "DAI Drops Legitimate Packets: Set Proper Trust Ports",
   "DHCP Snooping bindings disappear after reload – save to flash or TFTP",
-  "Neighbor discovery leaks? Turn off LLDP and CDP on every port"
+  "Neighbor discovery leaks? Turn off LLDP and CDP on every port",
+  "Prevent DHCP Starvation: Rate‑Limit Untrusted Ports"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11141,6 +11141,37 @@
    "ig_id": "18161757646459095",
    "file_id": "BAACAgQAAxkDAAIHhmsLDCjCBfGlnRlTrMyB-Pe4qF3sAAIbIQACye5YUILV1-WyRcAzPQQ",
    "message_id": 1926
+  },
+  "1deeb445": {
+   "title": "Prevent DHCP Starvation: Rate‑Limit Untrusted Ports",
+   "description": "Untrusted switch ports can flood your DHCP server with requests, causing a starvation attack. Applying a global DHCP snooping enable and a per‑port rate limit protects your server and CPU without affecting trusted uplinks.\n\n#Shorts #DHCPRateLimit #NetworkSecurity #Cisco #DHCP #SwitchHardening",
+   "tags": [
+    "DHCPRateLimit",
+    "NetworkSecurity",
+    "Cisco",
+    "DHCP",
+    "SwitchHardening",
+    "Shorts"
+   ],
+   "instagram_caption": "Untrusted switch ports can flood your DHCP server—did you hit a starvation attack? First, enable DHCP snooping globally with `ip dhcp snooping`. Then, on every untrusted interface set `ip dhcp snooping limit rate 15`. Trust uplinks stay free; you protect the server and CPU without breaking legit traffic. Have you seen this in production? Save for later or drop a comment!\n#DHCPRateLimit #NetworkSecurity #Cisco #SwitchHardening #DHCP",
+   "linkedin_caption": "Untrusted switch ports can flood your DHCP server with requests, causing starvation attacks. Enable global DHCP snooping and per‑port rate limits to protect the server and CPU without disrupting trusted uplinks. Do you know how to implement this safely?\n\n——— Türkçe ———\n\nUntrusted switch portları DHCP sunucunuza isteklerle dolabilir ve starvation saldırısına neden olabilir. Global DHCP snooping ve per‑port rate limit etkinleştirerek sunucu ve CPU'nuzu koruyun, güvenilir uplinkleri etkilemeden. Bu önlemi güvenli bir şekilde nasıl uygularsınız?\n\n#DHCPRateLimit #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Never leave untrusted ports without a DHCP rate limit.",
+   "duration_seconds": 21.32,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18123242219597146"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 9 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18123242219597146",
+   "file_id": "BAACAgQAAxkDAAIHjGsLHxTAErLse5uyGPfb-qCrw3pvAAJCIQACye5YUJT_m2hlwzs_PQQ",
+   "message_id": 1932
   }
  }
 }
