@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Enable Guest Wi‑Fi Client Isolation to Stop Traffic Snooping",
   "Block Time Spoofing by Enabling NTP Authentication",
   "Quarantine 802.1X Failures with an Auth‑Fail VLAN",
   "Unused Switch Ports? Move to Blackhole VLAN and Shutdown",
@@ -100,7 +99,8 @@
   "Exposed Firewall UI? Lock Down Management Ports with ACLs",
   "Zero Handoff Drops: Enable 802.11r Fast BSS Transition",
   "Replace PAgP with LACP Active Mode to Stabilize EtherChannel",
-  "DAI Drops Legitimate Packets: Set Proper Trust Ports"
+  "DAI Drops Legitimate Packets: Set Proper Trust Ports",
+  "DHCP Snooping bindings disappear after reload – save to flash or TFTP"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11079,6 +11079,37 @@
    "ig_id": "18139005217578682",
    "file_id": "BAACAgQAAxkDAAIHemsKyQKR37R1oTFtx_fa-EPu7yGYAAJsIAACIAhYUCufz8h3v0LuPQQ",
    "message_id": 1914
+  },
+  "b95fe99e": {
+   "title": "DHCP Snooping bindings disappear after reload – save to flash or TFTP",
+   "description": "If you reload a switch without saving the DHCP Snooping binding table, it’s wiped out. Save the table to flash or back it up to a TFTP/FTP server to keep your network secure.\n\n#Shorts #DHCPSnooping #NetworkEngineering #Cisco #SwitchConfig #CyberSecurity",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkEngineering",
+    "Cisco",
+    "SwitchConfig",
+    "CyberSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Reloading a switch without saving DHCP Snooping? Watch out! \n\nNever reboot your switch without persisting the snooping bindings first. Write the config to flash or copy the binding table to a TFTP/FTP server before you hit reload. After the reboot, always double‑check that the bindings are still there. \n\nWhich backup method do you use in production? Tell me in the comments! \n\n#DHCPSnooping #NetworkEngineering #Cisco #CyberSecurity #SwitchConfig",
+   "linkedin_caption": "If you reload a switch without saving the DHCP Snooping binding table, it’s wiped out. Save the table to flash or back it up to a TFTP/FTP server to keep your network secure. Got any tips?\n\n——— Türkçe ———\n\nSwitch yeniden başlatıldığında, DHCP Snooping bağlama tablosu kaydedilmezse silinir. Tabloyu flash'a kaydedin veya TFTP/FTP sunucusuna yedekleyin ve ağınızın güvenliğini sağlayın. İpuçlarınız var mı?\n\n#DHCPSnooping #NetworkEngineering #Cisco",
+   "status": "yt_failed",
+   "hook": "Never reload a switch without persisting DHCP Snooping bindings first.",
+   "duration_seconds": 23.57,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18182996974453560"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 9 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18182996974453560",
+   "file_id": "BAACAgQAAxkDAAIHgGsK9gABd4vH4pg6fg6maPOnHN5M-AAC5iAAAsnuWFDul9aHJ7z1mD0E",
+   "message_id": 1920
   }
  }
 }
