@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Trusted Uplink DHCP Rate‑Limit Blocks Servers – Disable It",
   "Broadcast Storm Crashing VLAN? Set Storm-Control Trap/Shutdown",
   "Enable Guest Wi‑Fi Client Isolation to Stop Traffic Snooping",
   "Block Time Spoofing by Enabling NTP Authentication",
@@ -100,7 +99,8 @@
   "Rogue Packets Crash DHCP: Set Snooping Rate-Limit",
   "IP source routing attacks? Disable globally on all devices",
   "Exposed Firewall UI? Lock Down Management Ports with ACLs",
-  "Zero Handoff Drops: Enable 802.11r Fast BSS Transition"
+  "Zero Handoff Drops: Enable 802.11r Fast BSS Transition",
+  "Replace PAgP with LACP Active Mode to Stabilize EtherChannel"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11017,6 +11017,37 @@
    "ig_id": "18149847778571425",
    "file_id": "BAACAgQAAxkDAAIHbmsKfS3k9c9o7lAeZ28d1pxpjJjHAALQIgACIAhQUMLUsCUiG2FKPQQ",
    "message_id": 1902
+  },
+  "1544804f": {
+   "title": "Replace PAgP with LACP Active Mode to Stabilize EtherChannel",
+   "description": "PAgP is outdated; LACP (802.3ad) offers better interoperability and reliability. Switch your EtherChannel to LACP active mode to prevent link failures.\n\n#Shorts #LACPActive #NetworkEngineering #EtherChannel #SwitchConfig #ITSecurity",
+   "tags": [
+    "LACPActive",
+    "NetworkEngineering",
+    "EtherChannel",
+    "SwitchConfig",
+    "ITSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Tired of EtherChannel dropping links? PAgP is old‑fashioned—switch to LACP (802.3ad) and set the port‑channel to active mode for automatic negotiation and reliable stability. Set LACP active; it’s the industry standard. Any other tricks you use in production? Tell me in the comments.\n#LACPActive #EtherChannel #NetworkEngineering #SwitchConfig #ITSecurity",
+   "linkedin_caption": "Replace PAgP with LACP Active Mode to Stabilize EtherChannel. PAgP is outdated; LACP (802.3ad) offers better interoperability and reliability. Switch your EtherChannel to LACP active mode to prevent link failures. What challenges have you faced when switching to LACP active?\n\n——— Türkçe ———\n\nReplace PAgP with LACP Active Mode to Stabilize EtherChannel. PAgP outdated; LACP (802.3ad) better interoperability and reliability. EtherChannel’ı LACP active mode’a geçirerek bağlantı hatalarını önleyin. LACP aktif moda geçerken karşılaştığınız zorluklar nelerdir?\n\n#LACPActive #EtherChannel #NetworkEngineering",
+   "status": "yt_failed",
+   "hook": "Never leave EtherChannel running PAgP when LACP is available.",
+   "duration_seconds": 18.51,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18041659247897565"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 9 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18041659247897565",
+   "file_id": "BAACAgQAAxkDAAIHdGsKmVz_hNkmHa7ro7QQUsgMDfjxAAI0IAACIAhYUPuETHeUdRcjPQQ",
+   "message_id": 1908
   }
  }
 }
