@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Block Time Spoofing by Enabling NTP Authentication",
   "Quarantine 802.1X Failures with an Auth‑Fail VLAN",
   "Unused Switch Ports? Move to Blackhole VLAN and Shutdown",
   "VLAN 1 Native on Trunks Causes Hopping – Switch to Isolated VLAN",
@@ -100,7 +99,8 @@
   "Zero Handoff Drops: Enable 802.11r Fast BSS Transition",
   "Replace PAgP with LACP Active Mode to Stabilize EtherChannel",
   "DAI Drops Legitimate Packets: Set Proper Trust Ports",
-  "DHCP Snooping bindings disappear after reload – save to flash or TFTP"
+  "DHCP Snooping bindings disappear after reload – save to flash or TFTP",
+  "Neighbor discovery leaks? Turn off LLDP and CDP on every port"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11110,6 +11110,37 @@
    "ig_id": "18182996974453560",
    "file_id": "BAACAgQAAxkDAAIHgGsK9gABd4vH4pg6fg6maPOnHN5M-AAC5iAAAsnuWFDul9aHJ7z1mD0E",
    "message_id": 1920
+  },
+  "b12314a1": {
+   "title": "Neighbor discovery leaks? Turn off LLDP and CDP on every port",
+   "description": "LLDP and CDP can expose neighbor device info if left active on user ports. Disable these protocols globally or per interface to stop discovery leaks.\n\n#Shorts #LLDPdisable #NetworkSecurity #Cisco #Switching #CyberDefense",
+   "tags": [
+    "LLDPdisable",
+    "NetworkSecurity",
+    "Cisco",
+    "Switching",
+    "CyberDefense",
+    "Shorts"
+   ],
+   "instagram_caption": "Your switch could be leaking your network layout—are you sure LLDP and CDP are disabled?\n\nLeaving LLDP or CDP running on user-facing ports exposes neighbor device data to anyone who can sniff that traffic. If you don’t need discovery on a port, simply turn it off or disable it globally, and run an audit of all discovery protocols. Keep them off unless you’re actively using them.\n\nHave you disabled LLDP/CDP on every port in your environment? Share your experience or save this for later.\n\n#LLDPdisable #CDPdisable #NetworkSecurity #Cisco #Switching",
+   "linkedin_caption": "Neighbor discovery leaks? Turn off LLDP and CDP on every port. If left active on user ports, LLDP and CDP expose neighbor device info. Disable these protocols globally or per interface to stop discovery leaks. Are you turning them off on all ports?\n\n——— Türkçe ———\n\nNeighbor discovery leaks? Turn off LLDP and CDP on every port. Eğer kullanıcı portlarında açık bırakılırsa LLDP ve CDP komşu cihaz bilgilerini açığa çıkarır. Bu protokolleri global veya arayüz bazında devre dışı bırakarak keşif sızıntılarını durdurun. Tüm portlarda LLDP ve CDP kapatıyor musunuz?\n\n#Shorts #LLDPdisable #NetworkSecurity",
+   "status": "yt_failed",
+   "hook": "Never let LLDP or CDP broadcast on user ports.",
+   "duration_seconds": 23.45,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18161757646459095"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 9 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18161757646459095",
+   "file_id": "BAACAgQAAxkDAAIHhmsLDCjCBfGlnRlTrMyB-Pe4qF3sAAIbIQACye5YUILV1-WyRcAzPQQ",
+   "message_id": 1926
   }
  }
 }
