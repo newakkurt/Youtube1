@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Unused Switch Ports? Move to Blackhole VLAN and Shutdown",
   "VLAN 1 Native on Trunks Causes Hopping – Switch to Isolated VLAN",
   "DHCP Snooping rate-limit stops IP-pool starvation on untrusted ports",
   "802.1X Failures on Access Ports? Send Them to Auth‑Fail VLAN",
@@ -100,7 +99,8 @@
   "DAI Drops Legitimate Packets: Set Proper Trust Ports",
   "DHCP Snooping bindings disappear after reload – save to flash or TFTP",
   "Neighbor discovery leaks? Turn off LLDP and CDP on every port",
-  "Prevent DHCP Starvation: Rate‑Limit Untrusted Ports"
+  "Prevent DHCP Starvation: Rate‑Limit Untrusted Ports",
+  "Rogue DHCP Hijacks Subnets: Enable DHCP Snooping Trust"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11172,6 +11172,37 @@
    "ig_id": "18123242219597146",
    "file_id": "BAACAgQAAxkDAAIHjGsLHxTAErLse5uyGPfb-qCrw3pvAAJCIQACye5YUJT_m2hlwzs_PQQ",
    "message_id": 1932
+  },
+  "b217c884": {
+   "title": "Rogue DHCP Hijacks Subnets: Enable DHCP Snooping Trust",
+   "description": "Rogue DHCP servers can hijack subnets and redirect user traffic if edge ports remain uninspected. Secure your network by enabling DHCP Snooping and trusting only authorized uplink switch ports.\n\n#Shorts #DHCPSnooping #NetworkEngineering #CyberSecurity #Cisco #NetworkSecurity",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "Cisco",
+    "NetworkSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever seen a rogue DHCP hijack a subnet without you noticing? If edge ports stay unchecked, rogue servers can redirect client gateways and steal traffic. The fix? Enable DHCP snooping globally to drop unwanted server replies on every edge access port, and trust only the verified uplink switches that deliver legitimate Offer packets. By blocking unauthorized DHCP offers right away, you stop rogue devices from intercepting enterprise traffic.\n\nHave you encountered this in your production network? Drop a comment below.\n\n#DHCPSnooping #NetworkSecurity #Cisco #CyberSecurity #NetworkEngineering",
+   "linkedin_caption": "Rogue DHCP servers can hijack subnets and redirect user traffic if edge ports remain uninspected. Secure your network by enabling DHCP Snooping and trusting only authorized uplink switch ports. Do you trust your uplink ports? #NetworkSecurity #Cisco #DHCP\n\n——— Türkçe ———\n\nRogue DHCP sunucuları, edge ports incelemeden alt ağları ele geçirebilir ve kullanıcı trafiğini yönlendirebilir. Ağınızı korumak için DHCP Snooping'i etkinleştirip yalnızca yetkili uplink switch ports'a güvenin. Uplink portlarınıza güvendiğinizi düşünüyor musunuz? #NetworkSecurity #Cisco #DHCP\n\n#NetworkSecurity #Cisco #DHCP",
+   "status": "yt_failed",
+   "hook": "Rogue DHCP servers hijack client gateways without DHCP Snooping Trust configured properly.",
+   "duration_seconds": 29.12,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18027785477714052"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 9 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18027785477714052",
+   "file_id": "BAACAgQAAxkDAAIHkGsLTMRKuOlHCD9OmSj_M1-gph8vAAKWIQACye5YUPqoWI1OcujCPQQ",
+   "message_id": 1936
   }
  }
 }
