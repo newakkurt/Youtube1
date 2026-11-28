@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Eliminate iBGP Full‑Mesh Overhead with Proper RR Cluster ID",
   "Stop Aggressive MAB Timers – Set Safe Reauth and Fail‑Open VLAN",
   "Failover Drill Missed? Schedule Off‑Hours Tests for SD‑WAN",
   "Trusted Uplink DHCP Rate‑Limit Blocks Servers – Disable It",
@@ -100,7 +99,8 @@
   "MTU mismatch stalls SAN traffic – set Jumbo 9000 on every port",
   "Guest Wi‑Fi users can sniff traffic – enable Client Isolation",
   "BGP Route Leaking Breaks Transit: Filter with AS-Path ACLs",
-  "Rogue Packets Crash DHCP: Set Snooping Rate-Limit"
+  "Rogue Packets Crash DHCP: Set Snooping Rate-Limit",
+  "IP source routing attacks? Disable globally on all devices"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10924,6 +10924,37 @@
    "ig_id": "18050124095684732",
    "file_id": "BAACAgQAAxkDAAIHXmsKCGQCTryL2navqfWbXQv4_-l8AAKOIgACIAhQUBVGhRMgcl_EPQQ",
    "message_id": 1886
+  },
+  "4a41b226": {
+   "title": "IP source routing attacks? Disable globally on all devices",
+   "description": "Source routing lets attackers hijack paths. Disable it globally on switches and routers to lock down your network.\n\n#Shorts #DisableIPSourceRouting #NetworkSecurity #Cybersecurity #NetworkEngineering #ITOps",
+   "tags": [
+    "DisableIPSourceRouting",
+    "NetworkSecurity",
+    "Cybersecurity",
+    "NetworkEngineering",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop attackers from hijacking paths—disable IP source routing on every switch and router. Source routing lets bad actors reroute traffic, so turn it off globally and verify before adding new devices. Have you disabled it yet on your network? Share in the comments. #Shorts #DisableIPSourceRouting #NetworkSecurity #Cybersecurity #NetworkEngineering",
+   "linkedin_caption": "IP source routing attacks? Disable globally on all devices. Source routing lets attackers hijack paths. Disable it globally on switches and routers to lock down your network. Are you ready to secure your network?\n\n——— Türkçe ———\n\nIP source routing attacks? Disable globally on all devices. Source routing lets attackers hijack paths. Disable it globally on switches and routers to lock down your network. Ağınızı güvence altına almaya hazırsınız mı?\n\n#DisableIPSourceRouting #NetworkSecurity #Cybersecurity",
+   "status": "yt_failed",
+   "hook": "Stop letting attackers reroute traffic with source routing.",
+   "duration_seconds": 19.99,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17979623145150883"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 9 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "17979623145150883",
+   "file_id": "BAACAgQAAxkDAAIHZGsKMa6poudQJB5aCUJ5YuSfkZviAAKhIgACIAhQUJlzU3lqYYJVPQQ",
+   "message_id": 1892
   }
  }
 }
