@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Broadcast Storm Crashing VLAN? Set Storm-Control Trap/Shutdown",
   "Enable Guest Wi‑Fi Client Isolation to Stop Traffic Snooping",
   "Block Time Spoofing by Enabling NTP Authentication",
   "Quarantine 802.1X Failures with an Auth‑Fail VLAN",
@@ -100,7 +99,8 @@
   "IP source routing attacks? Disable globally on all devices",
   "Exposed Firewall UI? Lock Down Management Ports with ACLs",
   "Zero Handoff Drops: Enable 802.11r Fast BSS Transition",
-  "Replace PAgP with LACP Active Mode to Stabilize EtherChannel"
+  "Replace PAgP with LACP Active Mode to Stabilize EtherChannel",
+  "DAI Drops Legitimate Packets: Set Proper Trust Ports"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11048,6 +11048,37 @@
    "ig_id": "18041659247897565",
    "file_id": "BAACAgQAAxkDAAIHdGsKmVz_hNkmHa7ro7QQUsgMDfjxAAI0IAACIAhYUPuETHeUdRcjPQQ",
    "message_id": 1908
+  },
+  "12ff1a05": {
+   "title": "DAI Drops Legitimate Packets: Set Proper Trust Ports",
+   "description": "Misconfiguring trusted ports under Dynamic ARP Inspection can expose your VLANs or drop critical traffic. Restrict DAI trust exclusively to DHCP snooping uplinks and validated static server links.\n\n#Shorts #DynamicARPInspection #NetworkSecurity #CiscoSwitching #CyberSecurity #NetworkEngineering",
+   "tags": [
+    "DynamicARPInspection",
+    "NetworkSecurity",
+    "CiscoSwitching",
+    "CyberSecurity",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever seen legit traffic drop because of a misconfigured DAI port? Stop setting random switch ports as Dynamic ARP Inspection trusted interfaces. On DAI‑enabled VLANs, mark only DHCP snooping uplinks as trusted, and strictly trust static server ports mapped with ARP entries. Keep standard access ports untrusted to prevent ARP poisoning across your network. Misconfiguring trusted ports can expose VLANs or drop critical traffic—tighten DAI trust exclusively to the proper links. Which misconfig have you hit in production? Drop a comment or save/share for the next engineer in need. #DynamicARPInspection #NetworkSecurity #CiscoSwitching #CyberSecurity #NetworkEngineering",
+   "linkedin_caption": "DAI drops legitimate packets if trust ports aren’t set properly. Misconfiguring trusted ports under Dynamic ARP Inspection can expose VLANs or drop critical traffic. Restrict DAI trust exclusively to DHCP snooping uplinks and validated static server links. #NetworkSecurity #DynamicARPInspection #CiscoSwitching Engineers, how do you secure DAI ports?\n\n——— Türkçe ———\n\nDAI, güvenli portlar doğru ayarlanmamışsa meşru paketleri düşürüyor. Dynamic ARP Inspection altında güvenli portların yanlış yapılandırılması VLAN'larınızı açığa çıkarabilir veya kritik trafiği düşürebilir. DAI güvenini yalnızca DHCP snooping uplinks ve doğrulanmış statik sunucu bağlantılarına sınırlayın. #NetworkSecurity #DynamicARPInspection #CiscoSwitching Mühendisler, DAI portlarını nasıl güvence altına alıyorsunuz?\n\n#NetworkSecurity #DynamicARPInspection #CiscoSwitching",
+   "status": "yt_failed",
+   "hook": "Stop setting random switch ports as Dynamic ARP Inspection trusted interfaces.",
+   "duration_seconds": 23.59,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18139005217578682"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 9 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18139005217578682",
+   "file_id": "BAACAgQAAxkDAAIHemsKyQKR37R1oTFtx_fa-EPu7yGYAAJsIAACIAhYUCufz8h3v0LuPQQ",
+   "message_id": 1914
   }
  }
 }
