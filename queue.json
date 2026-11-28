@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Failover Drill Missed? Schedule Off‑Hours Tests for SD‑WAN",
   "Trusted Uplink DHCP Rate‑Limit Blocks Servers – Disable It",
   "Broadcast Storm Crashing VLAN? Set Storm-Control Trap/Shutdown",
   "Enable Guest Wi‑Fi Client Isolation to Stop Traffic Snooping",
@@ -100,7 +99,8 @@
   "BGP Route Leaking Breaks Transit: Filter with AS-Path ACLs",
   "Rogue Packets Crash DHCP: Set Snooping Rate-Limit",
   "IP source routing attacks? Disable globally on all devices",
-  "Exposed Firewall UI? Lock Down Management Ports with ACLs"
+  "Exposed Firewall UI? Lock Down Management Ports with ACLs",
+  "Zero Handoff Drops: Enable 802.11r Fast BSS Transition"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10986,6 +10986,37 @@
    "ig_id": "18091242818302482",
    "file_id": "BAACAgQAAxkDAAIHaGsKRodwBmBPbta99jFDHCT_vaLSAAKnIgACIAhQUG9EXJrYiEPRPQQ",
    "message_id": 1896
+  },
+  "31781930": {
+   "title": "Zero Handoff Drops: Enable 802.11r Fast BSS Transition",
+   "description": "Handoff latency can drop VoIP calls and mobile sessions. Enabling 802.11r eliminates that pause and keeps users connected.\n\n#Shorts #FastBSS #WiFi #NetworkEngineering #Cybersecurity #EnterpriseIT",
+   "tags": [
+    "FastBSS",
+    "WiFi",
+    "NetworkEngineering",
+    "Cybersecurity",
+    "EnterpriseIT",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop Wi‑Fi handoff hiccups from killing VoIP. Enable 802.11r Fast BSS Transition on your APs by setting ft‑enable on the WLAN profile and applying it globally. After every firmware upgrade, test handoffs to ensure a smooth experience. What’s the biggest handoff issue you’ve faced? #FastBSS #WiFi #NetworkEngineering #Cybersecurity #EnterpriseIT",
+   "linkedin_caption": "Zero Handoff Drops: Enable 802.11r Fast BSS Transition. Handoff latency can drop VoIP calls and mobile sessions—enabling 802.11r eliminates that pause and keeps users connected. What challenges have you faced with handoffs in your networks? #FastBSS #WiFi #NetworkEngineering\n\n——— Türkçe ———\n\nZero Handoff Drops: Enable 802.11r Fast BSS Transition. Handoff gecikmesi VoIP çağrılarını ve mobil oturumları düşürebilir—802.11r'yi etkinleştirmek bu duraklamayı ortadan kaldırır ve kullanıcıların bağlanmaya devam etmesini sağlar. Ağınızda handofflarla ilgili karşılaştığınız zorluklar nelerdir? #FastBSS #WiFi #NetworkEngineering\n\n#FastBSS #WiFi #NetworkEngineering",
+   "status": "yt_failed",
+   "hook": "Never let Wi‑Fi handoffs break calls.",
+   "duration_seconds": 18.56,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18149847778571425"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 9 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18149847778571425",
+   "file_id": "BAACAgQAAxkDAAIHbmsKfS3k9c9o7lAeZ28d1pxpjJjHAALQIgACIAhQUMLUsCUiG2FKPQQ",
+   "message_id": 1902
   }
  }
 }
