@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop Aggressive MAB Timers – Set Safe Reauth and Fail‑Open VLAN",
   "Failover Drill Missed? Schedule Off‑Hours Tests for SD‑WAN",
   "Trusted Uplink DHCP Rate‑Limit Blocks Servers – Disable It",
   "Broadcast Storm Crashing VLAN? Set Storm-Control Trap/Shutdown",
@@ -100,7 +99,8 @@
   "Guest Wi‑Fi users can sniff traffic – enable Client Isolation",
   "BGP Route Leaking Breaks Transit: Filter with AS-Path ACLs",
   "Rogue Packets Crash DHCP: Set Snooping Rate-Limit",
-  "IP source routing attacks? Disable globally on all devices"
+  "IP source routing attacks? Disable globally on all devices",
+  "Exposed Firewall UI? Lock Down Management Ports with ACLs"
  ],
  "items": {
   "dcdc2b1c": {
@@ -10955,6 +10955,37 @@
    "ig_id": "17979623145150883",
    "file_id": "BAACAgQAAxkDAAIHZGsKMa6poudQJB5aCUJ5YuSfkZviAAKhIgACIAhQUJlzU3lqYYJVPQQ",
    "message_id": 1892
+  },
+  "db8b7dc5": {
+   "title": "Exposed Firewall UI? Lock Down Management Ports with ACLs",
+   "description": "Exposing administrative interfaces to untrusted subnets leaves firewalls open to attack. Learn how to restrict management traffic using strict IP blocks and secure protocols.\n\n#Shorts #FirewallSecurity #NetworkSecurity #CyberSecurity #SysAdmin #Infosec",
+   "tags": [
+    "FirewallSecurity",
+    "NetworkSecurity",
+    "CyberSecurity",
+    "SysAdmin",
+    "Infosec",
+    "Shorts"
+   ],
+   "instagram_caption": "Don’t let your firewall be an open invitation. Exposing the management UI to any IP gives attackers a ready target. Lock it down with a strict ACL that permits only your trusted subnet (10.10.0.0/24) over HTTPS 443 and SSH 22, then deny everything else. Never use wildcards on the control plane.\n\nHave you enforced this in production? Comment below or save to share. #FirewallSecurity #NetworkSecurity #CyberSecurity #SysAdmin #Infosec",
+   "linkedin_caption": "Exposing the firewall’s administrative UI to untrusted subnets can leave your network vulnerable. In this short video we show how to lock down management ports with ACLs, using strict IP blocks and secure protocols. How do you protect your firewall’s admin interface? #FirewallSecurity #NetworkSecurity #CyberSecurity\n\n——— Türkçe ———\n\nGüvenilmeyen alt ağlara firewall yönetim UI'sinin açığa çıkması ağınızı savunmasız bırakabilir. Bu kısa videoda ACL'lerle yönetim portlarını nasıl kilitleyeceğinizi, katı IP blokları ve güvenli protokollerle sınırlamayı gösteriyoruz. Firewall yönetim arabirimini nasıl koruyorsunuz? #FirewallSecurity #NetworkSecurity #CyberSecurity\n\n#FirewallSecurity #NetworkSecurity #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Exposing firewall management interfaces to any IP invites immediate brute-force compromise.",
+   "duration_seconds": 33.58,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18091242818302482"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 9 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18091242818302482",
+   "file_id": "BAACAgQAAxkDAAIHaGsKRodwBmBPbta99jFDHCT_vaLSAAKnIgACIAhQUG9EXJrYiEPRPQQ",
+   "message_id": 1896
   }
  }
 }
