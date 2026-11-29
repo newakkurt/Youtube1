@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Inter‑VLAN Any‑Any Rule? Switch to Port‑Specific Allow Policy",
   "Time Spoofing via NTP? Enforce Per‑Peer SHA‑256 Authentication",
   "LLDP/CDP Leaks on User Ports – Disable Discovery Now",
   "Secure Unused Ports by Shifting to a Blackhole VLAN and Shutdown",
@@ -100,7 +99,8 @@
   "Prevent critical log loss: boost logging buffer and syslog queue",
   "MAB devices stuck in wrong VLAN? Tune timers & set fail‑open",
   "Broadcast Storms Freeze VLANs: Set Storm-Control Shutdown",
-  "MAB devices drop after boot – set proper reauth & idle timers"
+  "MAB devices drop after boot – set proper reauth & idle timers",
+  "Broadcast Storm Crash? Set Per‑Port Storm‑Control Trap/Shutdown"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11389,6 +11389,37 @@
    "ig_id": "18618670747066677",
    "file_id": "BAACAgQAAxkDAAIHrGsMSBSn3wQ8Gc9JAaYw8GK5I3O-AAIQIAACye5gUAYESWvyUaqhPQQ",
    "message_id": 1964
+  },
+  "0be7740c": {
+   "title": "Broadcast Storm Crash? Set Per‑Port Storm‑Control Trap/Shutdown",
+   "description": "A broadcast storm caused by a loop or faulty NIC can take down an entire VLAN. Configure per‑port storm‑control with trap or shutdown to keep your network resilient.\n\n#Shorts #stormcontrol #networking #cybersecurity #netops #ITsecurity",
+   "tags": [
+    "stormcontrol",
+    "networking",
+    "cybersecurity",
+    "netops",
+    "ITsecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever see a broadcast storm collapse your VLAN in seconds?\n\nA loop or faulty NIC can flood the network. The fix? Enable per‑port storm‑control, set a threshold, and choose trap or shutdown to stop the storm. Keep your user ports protected.\n\nWhich threshold did you hit in production? Drop a comment.\n\n#stormcontrol #networking #cybersecurity #netops #ITsecurity",
+   "linkedin_caption": "Broadcast storm crash? Set per‑port storm‑control trap/shutdown to keep your VLAN resilient. A loop or faulty NIC can bring down the whole VLAN—configure per‑port storm‑control to avoid it. Use trap or shutdown to isolate the issue and maintain network resilience. Got any storm‑control tricks?\n\n——— Türkçe ———\n\nBroadcast storm crash? Set per‑port storm‑control trap/shutdown ile VLAN'ınızı dayanıklı tutun. Loop veya faulty NIC, tüm VLAN'ı çözer—per‑port storm‑control yapılandırarak durumu önleyin. Trap veya shutdown ile sorunu izole edin ve ağ dayanıklılığını koruyun. Storm‑control ile ilgili en iyi uygulama nedir?\n\n#stormcontrol #networking #cybersecurity",
+   "status": "yt_failed",
+   "hook": "Never let a loop or bad NIC flood your VLAN.",
+   "duration_seconds": 17.94,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18121135628328546"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 8 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18121135628328546",
+   "file_id": "BAACAgQAAxkDAAIHsmsMW1N5J8_gxr3VPx-bdc6GN6A6AAIkIAACye5gUGmV5f57W2nePQQ",
+   "message_id": 1970
   }
  }
 }
