@@ -110,7 +110,14 @@ jobs:
         run: python -m py_compile main.py youtube.py video_maker.py
 
       - name: Çalıştır
-        run: python main.py ${{ steps.mode.outputs.mode }}
+        shell: bash
+        run: |
+          set -o pipefail
+          python main.py ${{ steps.mode.outputs.mode }} 2>&1 | tee "$RUNNER_TEMP/bot.log"
+          if grep -q "YOUTUBE_UPLOAD_FAILED" "$RUNNER_TEMP/bot.log"; then
+            echo "::error::YouTube OAuth upload failed. Refresh token is expired or revoked; workflow is marked failed instead of green."
+            exit 1
+          fi
 
       - name: State kaydet
         if: always()
