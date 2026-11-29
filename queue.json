@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Hardcoded Python Passwords? Switch to Env Vars and Ansible Vault",
   "Prevent aggressive NAC timers from quarantining printers",
   "Device errors abort Ansible playbooks with any_errors_fatal",
   "Inter‑VLAN Any‑Any Rule? Switch to Port‑Specific Allow Policy",
@@ -100,7 +99,8 @@
   "Rogue DHCP Hijacks Subnets: Enable DHCP Snooping Trust",
   "Secure DHCP Snooping Bindings: Save to Flash or TFTP Before Reload",
   "DHCP Snooping Starvation Attack: Limit Untrusted Ports to 15pps",
-  "Prevent critical log loss: boost logging buffer and syslog queue"
+  "Prevent critical log loss: boost logging buffer and syslog queue",
+  "MAB devices stuck in wrong VLAN? Tune timers & set fail‑open"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11296,6 +11296,37 @@
    "ig_id": "18030389015923737",
    "file_id": "BAACAgQAAxkDAAIHnmsLzuveRruyN7iK7wGUq4S3xbeXAAKlHwACye5gUAJc4Rt1aD-0PQQ",
    "message_id": 1950
+  },
+  "d4b06231": {
+   "title": "MAB devices stuck in wrong VLAN? Tune timers & set fail‑open",
+   "description": "MAB devices can unintentionally land in a quarantine VLAN if timer settings are too aggressive. Learn how to tune FortiNAC reauth/inactivity timers and set a safe fail‑open fallback to keep production running.\n\n#Shorts #MABtimers #NetworkEngineering #Cybersecurity #NAC #FortiNAC",
+   "tags": [
+    "MABtimers",
+    "NetworkEngineering",
+    "Cybersecurity",
+    "NAC",
+    "FortiNAC",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever seen a slow‑boot device get stuck in the wrong VLAN? Set your FortiNAC reauth and inactivity timers just a few minutes longer than the longest boot time, and define a fail‑open policy to default to a safe VLAN when RADIUS is unreachable. Which of these have you hit in production? Drop a comment. #MABtimers #NetworkEngineering #Cybersecurity #NAC #FortiNAC",
+   "linkedin_caption": "Are your MAB devices stuck in the wrong VLAN? Aggressive timer settings can unintentionally push MAB devices into a quarantine VLAN. Tune FortiNAC reauth and inactivity timers and set a safe fail-open fallback to keep production running. Have you experienced this issue in your network?\n\n——— Türkçe ———\n\nMAB cihazlarınız yanlış VLAN içinde mi kaldı? Agresif timer ayarları, MAB cihazlarının istenmeden karantina VLAN'ına düşmesine yol açabilir. Üretimin sürmesi için FortiNAC reauth ve inactivity timer ayarlarını düzenleyin ve güvenli bir fail-open fallback belirleyin. Ağınızda bu sorunu yaşadınız mı?\n\n#FortiNAC #NetworkEngineering #NAC",
+   "status": "yt_failed",
+   "hook": "Never let slow‑boot devices drop into an unauthorized VLAN.",
+   "duration_seconds": 24.03,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17923882449527376"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 8 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "17923882449527376",
+   "file_id": "BAACAgQAAxkDAAIHpGsL7bsGBqqpfUdKkt2Yfj7UAAEX_AACuB8AAsnuYFCJl5uuRq8FPD0E",
+   "message_id": 1956
   }
  }
 }
