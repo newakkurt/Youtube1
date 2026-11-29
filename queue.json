@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DHCP Snooping rate-limit stops IP-pool starvation on untrusted ports",
   "802.1X Failures on Access Ports? Send Them to Auth‑Fail VLAN",
   "Hardcoded Python Passwords? Switch to Env Vars and Ansible Vault",
   "Prevent aggressive NAC timers from quarantining printers",
@@ -100,7 +99,8 @@
   "Neighbor discovery leaks? Turn off LLDP and CDP on every port",
   "Prevent DHCP Starvation: Rate‑Limit Untrusted Ports",
   "Rogue DHCP Hijacks Subnets: Enable DHCP Snooping Trust",
-  "Secure DHCP Snooping Bindings: Save to Flash or TFTP Before Reload"
+  "Secure DHCP Snooping Bindings: Save to Flash or TFTP Before Reload",
+  "DHCP Snooping Starvation Attack: Limit Untrusted Ports to 15pps"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11234,6 +11234,37 @@
    "ig_id": "18120346454107777",
    "file_id": "BAACAgQAAxkDAAIHlGsLbCPY5Hwp5xBDyBbGUjgN3kzgAAKFHwACye5gUDwvE9f3wCRIPQQ",
    "message_id": 1940
+  },
+  "344109a6": {
+   "title": "DHCP Snooping Starvation Attack: Limit Untrusted Ports to 15pps",
+   "description": "A DHCP storm on an untrusted port can overload your DHCP server and CPU. Setting a 15 pps per‑port rate limit protects the network while keeping trusted uplinks free.\n\n#Shorts #DHCPRateLimit #NetworkSecurity #CiscoSwitches #DHCP #NetworkEngineering",
+   "tags": [
+    "DHCPRateLimit",
+    "NetworkSecurity",
+    "CiscoSwitches",
+    "DHCP",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Got a DHCP storm on your edge port? Enable DHCP Snooping and set a 15 pps limit on every untrusted port with the vendor command – ip dhcp snooping limit rate 15 – while keeping trusted uplinks unrestricted. This keeps the server and CPU happy and the network safe. Which of these have you hit in production? Tell me in the comments. #DHCPRateLimit #NetworkSecurity #CiscoSwitches #DHCP #NetworkEngineering",
+   "linkedin_caption": "In this video we explore how a DHCP storm on an untrusted port can overwhelm your DHCP server and CPU, and why applying a 15 pps per‑port rate limit with DHCP snooping is an effective safeguard. How do you handle DHCP storms in your network?\n\n——— Türkçe ———\n\nBu videoda, güvenilmeyen bir portta meydana gelen DHCP fırtınasının DHCP sunucunuzu ve CPU'yu nasıl aşırı yükleyebileceğini ve DHCP snooping ile 15 pps per‑port hız sınırlaması uygulamanın etkili bir koruma sağladığını inceliyoruz. Ağınızda DHCP fırtınalarını nasıl yönetiyorsunuz?\n\n#DHCPRateLimit #NetworkSecurity #CiscoSwitches",
+   "status": "yt_failed",
+   "hook": "Never apply a DHCP rate‑limit on trusted uplink ports.",
+   "duration_seconds": 24.78,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18110105381366744"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 8 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18110105381366744",
+   "file_id": "BAACAgQAAxkDAAIHmmsLlsiunt88lgjz527RlZoO0aHhAAKTHwACye5gUO9JRC4cZCyEPQQ",
+   "message_id": 1946
   }
  }
 }
