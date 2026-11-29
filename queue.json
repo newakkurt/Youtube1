@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "802.1X Failures on Access Ports? Send Them to Auth‑Fail VLAN",
   "Hardcoded Python Passwords? Switch to Env Vars and Ansible Vault",
   "Prevent aggressive NAC timers from quarantining printers",
   "Device errors abort Ansible playbooks with any_errors_fatal",
@@ -100,7 +99,8 @@
   "Prevent DHCP Starvation: Rate‑Limit Untrusted Ports",
   "Rogue DHCP Hijacks Subnets: Enable DHCP Snooping Trust",
   "Secure DHCP Snooping Bindings: Save to Flash or TFTP Before Reload",
-  "DHCP Snooping Starvation Attack: Limit Untrusted Ports to 15pps"
+  "DHCP Snooping Starvation Attack: Limit Untrusted Ports to 15pps",
+  "Prevent critical log loss: boost logging buffer and syslog queue"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11265,6 +11265,37 @@
    "ig_id": "18110105381366744",
    "file_id": "BAACAgQAAxkDAAIHmmsLlsiunt88lgjz527RlZoO0aHhAAKTHwACye5gUO9JRC4cZCyEPQQ",
    "message_id": 1946
+  },
+  "c0e483e8": {
+   "title": "Prevent critical log loss: boost logging buffer and syslog queue",
+   "description": "In this short we show how to prevent critical log loss by expanding the logging buffer and syslog queue size. Follow the exact CLI commands and verification steps to keep your logs safe during a crisis.\n\n#Shorts #LogBufferBoost #NetworkEngineering #CyberSecurity #Syslog #CiscoIOS",
+   "tags": [
+    "LogBufferBoost",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "Syslog",
+    "CiscoIOS",
+    "Shorts"
+   ],
+   "instagram_caption": "Logs disappearing in a crisis? Don’t let it happen. On Cisco IOS, boost your safety by enlarging the logging buffer: `logging buffered 1000000`. Then increase the syslog host queue: `logging host 10.0.0.10 queue-size 5000`. Run `show logging` to verify and stay protected. Which limits have you hit in production? Drop a comment or share this with your team. #LogBufferBoost #NetworkEngineering #CyberSecurity #Syslog #CiscoIOS",
+   "linkedin_caption": "Prevent critical log loss: boost logging buffer and syslog queue. Follow the exact CLI commands and verification steps to keep your logs safe during a crisis. How do you ensure log integrity during critical events? #LogBufferBoost #NetworkEngineering #CyberSecurity\n\n——— Türkçe ———\n\nKritik log kaybını önleyin: logging buffer ve syslog queue büyütün. Doğru CLI komutlarını ve doğrulama adımlarını izleyin, kriz sırasında loglarınızı güvence altına alın. Kritik olaylarda log bütünlüğünü nasıl sağlarsınız? #LogBufferBoost #NetworkEngineering #CyberSecurity\n\n#LogBufferBoost #NetworkEngineering #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Never let logs vanish during a network crisis.",
+   "duration_seconds": 25.16,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18030389015923737"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 8 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18030389015923737",
+   "file_id": "BAACAgQAAxkDAAIHnmsLzuveRruyN7iK7wGUq4S3xbeXAAKlHwACye5gUAJc4Rt1aD-0PQQ",
+   "message_id": 1950
   }
  }
 }
