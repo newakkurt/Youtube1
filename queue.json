@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent aggressive NAC timers from quarantining printers",
   "Device errors abort Ansible playbooks with any_errors_fatal",
   "Inter‑VLAN Any‑Any Rule? Switch to Port‑Specific Allow Policy",
   "Time Spoofing via NTP? Enforce Per‑Peer SHA‑256 Authentication",
@@ -100,7 +99,8 @@
   "Secure DHCP Snooping Bindings: Save to Flash or TFTP Before Reload",
   "DHCP Snooping Starvation Attack: Limit Untrusted Ports to 15pps",
   "Prevent critical log loss: boost logging buffer and syslog queue",
-  "MAB devices stuck in wrong VLAN? Tune timers & set fail‑open"
+  "MAB devices stuck in wrong VLAN? Tune timers & set fail‑open",
+  "Broadcast Storms Freeze VLANs: Set Storm-Control Shutdown"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11327,6 +11327,37 @@
    "ig_id": "17923882449527376",
    "file_id": "BAACAgQAAxkDAAIHpGsL7bsGBqqpfUdKkt2Yfj7UAAEX_AACuB8AAsnuYFCJl5uuRq8FPD0E",
    "message_id": 1956
+  },
+  "c061513a": {
+   "title": "Broadcast Storms Freeze VLANs: Set Storm-Control Shutdown",
+   "description": "A single faulty NIC or physical loop can generate a massive broadcast storm that halts an entire VLAN. Configure storm-control thresholds with action shutdown alongside spanning-tree to isolate switch port loops instantly.\n\n#Shorts #stormcontrol #networkengineering #cisco #switching #cybersecurity",
+   "tags": [
+    "stormcontrol",
+    "networkengineering",
+    "cisco",
+    "switching",
+    "cybersecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Got a broadcast storm? Don’t let a single faulty NIC freeze your VLAN. Set storm‑control thresholds by link speed and enable shutdown on the edge to cut loops instantly. Pair it with STP and port‑security for instant protection. Have you ever had to shut a port to stop a storm? Drop a comment or save for your next config session. #stormcontrol #networkengineering #cisco #switching #cybersecurity",
+   "linkedin_caption": "Broadcast storms can freeze an entire VLAN. A single faulty NIC or physical loop triggers a massive storm that halts network traffic. Setting storm‑control shutdown with spanning‑tree instantly isolates the loop. Engineers, what's your experience? #Shorts #stormcontrol #networkengineering\n\n——— Türkçe ———\n\nBroadcast storm'lar tek bir hatalı NIC veya fiziksel döngüyle bir VLAN'ı dondurabilir. Storm-control shutdown ve spanning‑tree ile anında döngü izole edilir. Mühendisler, görüşünüz? #Shorts #stormcontrol #networkengineering\n\n#Shorts #stormcontrol #networkengineering",
+   "status": "yt_failed",
+   "hook": "Stop letting a faulty NIC flood your VLAN with broadcast storms.",
+   "duration_seconds": 35.16,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18211792933371883"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 8 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18211792933371883",
+   "file_id": "BAACAgQAAxkDAAIHqGsMF58Yu1xEzjsKT3CFofjkJzfMAALeHwACye5gUKLQX3X-IBzyPQQ",
+   "message_id": 1960
   }
  }
 }
