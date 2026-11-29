@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "VLAN 1 Native on Trunks Causes Hopping – Switch to Isolated VLAN",
   "DHCP Snooping rate-limit stops IP-pool starvation on untrusted ports",
   "802.1X Failures on Access Ports? Send Them to Auth‑Fail VLAN",
   "Hardcoded Python Passwords? Switch to Env Vars and Ansible Vault",
@@ -100,7 +99,8 @@
   "DHCP Snooping bindings disappear after reload – save to flash or TFTP",
   "Neighbor discovery leaks? Turn off LLDP and CDP on every port",
   "Prevent DHCP Starvation: Rate‑Limit Untrusted Ports",
-  "Rogue DHCP Hijacks Subnets: Enable DHCP Snooping Trust"
+  "Rogue DHCP Hijacks Subnets: Enable DHCP Snooping Trust",
+  "Secure DHCP Snooping Bindings: Save to Flash or TFTP Before Reload"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11203,6 +11203,37 @@
    "ig_id": "18027785477714052",
    "file_id": "BAACAgQAAxkDAAIHkGsLTMRKuOlHCD9OmSj_M1-gph8vAAKWIQACye5YUPqoWI1OcujCPQQ",
    "message_id": 1936
+  },
+  "70780fe2": {
+   "title": "Secure DHCP Snooping Bindings: Save to Flash or TFTP Before Reload",
+   "description": "Losing DHCP snooping bindings on a reload can drop static IP devices and break IP Source Guard and DAI. This short shows the exact copy commands and why you must add manual bindings for critical equipment.\n\n#Shorts #DHCPbinding #NetworkSecurity #CiscoSwitch #DAI #IPSourceGuard",
+   "tags": [
+    "DHCPbinding",
+    "NetworkSecurity",
+    "CiscoSwitch",
+    "DAI",
+    "IPSourceGuard",
+    "Shorts"
+   ],
+   "instagram_caption": "Never lose DHCP snooping bindings—save them before every reload. Run 'copy ip dhcp snooping binding database flash:bind.db' or 'copy ip dhcp snooping binding database tftp://192.0.2.10/bind.db', and add manual bindings for printers, PLCs, cameras to keep IP Source Guard and DAI working. Which of these have you hit in production? Tell me in the comments. #DHCPbinding #NetworkSecurity #CiscoSwitch #DAI #IPSourceGuard",
+   "linkedin_caption": "Secure DHCP Snooping Bindings: Save to Flash or TFTP Before Reload – lose bindings on reboot can drop static IP devices and break IP Source Guard & DAI. This short shows exact copy commands and why manual bindings are essential for critical gear. Have you implemented this safeguard?\n\n——— Türkçe ———\n\nSecure DHCP Snooping Bindings: Save to Flash or TFTP Before Reload başlıklı videomuzda, yeniden başlatma sırasında kaybolan bindler statik IP cihazlarını düşürebilir ve IP Source Guard & DAI’yi bozabilir. Bu kısa video, exact copy commands ve kritik ekipmanlar için manuel bindlerin neden gerekli olduğunu gösteriyor. Bu önlemi uyguladınız mı?\n\n#DHCPbinding #NetworkSecurity #CiscoSwitch",
+   "status": "yt_failed",
+   "hook": "Never lose DHCP snooping bindings—save them before every reload.",
+   "duration_seconds": 36.36,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18120346454107777"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 8 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18120346454107777",
+   "file_id": "BAACAgQAAxkDAAIHlGsLbCPY5Hwp5xBDyBbGUjgN3kzgAAKFHwACye5gUDwvE9f3wCRIPQQ",
+   "message_id": 1940
   }
  }
 }
