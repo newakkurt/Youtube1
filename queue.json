@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Device errors abort Ansible playbooks with any_errors_fatal",
   "Inter‑VLAN Any‑Any Rule? Switch to Port‑Specific Allow Policy",
   "Time Spoofing via NTP? Enforce Per‑Peer SHA‑256 Authentication",
   "LLDP/CDP Leaks on User Ports – Disable Discovery Now",
@@ -100,7 +99,8 @@
   "DHCP Snooping Starvation Attack: Limit Untrusted Ports to 15pps",
   "Prevent critical log loss: boost logging buffer and syslog queue",
   "MAB devices stuck in wrong VLAN? Tune timers & set fail‑open",
-  "Broadcast Storms Freeze VLANs: Set Storm-Control Shutdown"
+  "Broadcast Storms Freeze VLANs: Set Storm-Control Shutdown",
+  "MAB devices drop after boot – set proper reauth & idle timers"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11358,6 +11358,37 @@
    "ig_id": "18211792933371883",
    "file_id": "BAACAgQAAxkDAAIHqGsMF58Yu1xEzjsKT3CFofjkJzfMAALeHwACye5gUKLQX3X-IBzyPQQ",
    "message_id": 1960
+  },
+  "19410a5c": {
+   "title": "MAB devices drop after boot – set proper reauth & idle timers",
+   "description": "When using FortiNAC or RADIUS with MAC Authentication Bypass, slow‑boot devices often lose connectivity because default timers are too short. Adjust the reauthentication interval and idle timeout to match your devices' startup time and keep them online.\n\n#Shorts #MABTimers #NetworkSecurity #RADIUS #FortiNAC #Cisco",
+   "tags": [
+    "MABTimers",
+    "NetworkSecurity",
+    "RADIUS",
+    "FortiNAC",
+    "Cisco",
+    "Shorts"
+   ],
+   "instagram_caption": "Slow‑boot devices dropping after boot? The culprit is often the default MAB timers. Set `dot1x reauthentication-interval 300` and an idle timeout of 300 seconds globally or per‑port to match your device start‑up time. Aligning these timers keeps your network online and your devices connected. Have you had to tweak these settings in production? Share your experience below or save this for quick reference.\n\n#MABTimers #NetworkSecurity #FortiNAC #RADIUS #Cisco",
+   "linkedin_caption": "Boot‑time MAB devices often drop because the default reauth and idle timers are shorter than their start‑up sequence. By extending those intervals to fit your hardware’s boot time, you can maintain connectivity when using FortiNAC or RADIUS with MAC Authentication Bypass. How do you tune timers in your environment?\n\n——— Türkçe ———\n\nBoot‑time MAB cihazları, varsayılan reauth ve idle zamanlayıcıları başlatma süresinden daha kısa olduğunda sık sık bağlantısını kaybeder. Bu aralıkları donanımınızın boot süresine göre uzatarak FortiNAC veya RADIUS ile MAC Authentication Bypass kullandığınızda çevrimiçi kalmalarını sağlayabilirsiniz. Ortamınızda zamanlayıcıları nasıl ayarlıyorsunuz?\n\n#MABTimers #NetworkSecurity #FortiNAC",
+   "status": "yt_failed",
+   "hook": "Never ignore MAB timer defaults on slow‑boot devices.",
+   "duration_seconds": 28.32,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18618670747066677"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 8 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18618670747066677",
+   "file_id": "BAACAgQAAxkDAAIHrGsMSBSn3wQ8Gc9JAaYw8GK5I3O-AAIQIAACye5gUAYESWvyUaqhPQQ",
+   "message_id": 1964
   }
  }
 }
