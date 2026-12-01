@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Secure Unused Ports by Shifting to a Blackhole VLAN and Shutdown",
   "Stop Any‑Any Inter‑VLAN Rules – Apply Least‑privilege Port Policies",
   "WAN MTU Too Low? Boost Performance with Path MTU Tuning",
   "Never bulk‑change switch passwords without a single‑device test",
@@ -100,7 +99,8 @@
   "MAB devices drop after boot – set proper reauth & idle timers",
   "Broadcast Storm Crash? Set Per‑Port Storm‑Control Trap/Shutdown",
   "Separate HA Heartbeat Links to Prevent Failover Failures",
-  "Aggressive MAB timers push printers to wrong VLAN – adjust reauth"
+  "Aggressive MAB timers push printers to wrong VLAN – adjust reauth",
+  "DHCP Snooping Rate‑Limit: Stop DHCP Storms on Untrusted Ports"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11482,6 +11482,37 @@
    "ig_id": "18478491307143133",
    "file_id": "BAACAgQAAxkDAAIHvmsOUfVIOLSAT2qx1ZiH3_M0oXqsAAIiKAAC62pxUH1_FSK6uvHZPQQ",
    "message_id": 1982
+  },
+  "2445012b": {
+   "title": "DHCP Snooping Rate‑Limit: Stop DHCP Storms on Untrusted Ports",
+   "description": "Learn how to protect your DHCP server and switch CPU from storm attacks by rate‑limiting untrusted ports. Keep trusted uplinks open to avoid throttling legitimate traffic.\n\n#Shorts #DHCPRateLimit #NetworkSecurity #Cybersecurity #Cisco #NetworkEngineering",
+   "tags": [
+    "DHCPRateLimit",
+    "NetworkSecurity",
+    "Cybersecurity",
+    "Cisco",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Untrusted ports flooding? Stop the storm with a simple rule.\n\nSet DHCP snooping rate‑limit to fifteen packets per second on each untrusted interface. Leave trusted uplinks unlimited so legitimate traffic isn’t throttled.\n\nHave you faced DHCP storms on your switch? Tell me in the comments! #DHCPRateLimit #NetworkSecurity #Cisco #Cybersecurity #NetworkEngineering",
+   "linkedin_caption": "Discover how DHCP Snooping Rate‑Limit can stop DHCP storms on untrusted ports while keeping trusted uplinks open. Protect your DHCP server and switch CPU from storm attacks without throttling legitimate traffic. How are you handling DHCP storm protection on your network?\n\n——— Türkçe ———\n\nDHCP Snooping Rate‑Limit ile güvenilmeyen portlardaki DHCP fırtınalarını durdururken güvenilir uplink'leri açık tutmayı öğrenin. DHCP sunucunuzu ve switch CPU'nuzu fırtına saldırılarından koruyun, meşru trafiği yavaşlatmayın. Ağınızda DHCP fırtınası korumasını nasıl yönetiyorsunuz?\n\n#DHCPRateLimit #NetworkSecurity #Cybersecurity",
+   "status": "yt_failed",
+   "hook": "Never let untrusted ports flood DHCP.",
+   "duration_seconds": 21.07,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18114016988241758"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 6 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18114016988241758",
+   "file_id": "BAACAgQAAxkDAAIHxGsOcrhQpjnXel0ZBPqhmNyH1ndSAAJPKAAC62pxULrQQU4asYvpPQQ",
+   "message_id": 1988
   }
  }
 }
