@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Redirect 802.1X Auth Failures to a Restricted VLAN",
   "Primary TACACS+ outage? Configure local fallback to stay online",
   "User Port Loops Cause Err‑Disable – Fix with PortFast & BPDU Guard",
   "Outdated Network Diagram? Auto‑Sync with NetBox & LibreNMS",
@@ -100,7 +99,8 @@
   "DHCP Snooping Rate‑Limit: Stop DHCP Storms on Untrusted Ports",
   "Root Bridge Chosen Randomly? Set Lowest Priority Manually",
   "Stop DHCP Starvation: Rate‑Limit Untrusted Ports to 15 pps",
-  "Printers fall into wrong VLAN – adjust MAB timers and define fail‑open"
+  "Printers fall into wrong VLAN – adjust MAB timers and define fail‑open",
+  "No rollback plan? Config changes crash - enforce Change Management"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11606,6 +11606,37 @@
    "ig_id": "18142107637698668",
    "file_id": "BAACAgQAAxkDAAIH1msOuPPRZqDvzZOKNU0N4mqJ3gfQAAL4KAAC62p5UOgXF_cNmJgkPQQ",
    "message_id": 2006
+  },
+  "dda71a8d": {
+   "title": "No rollback plan? Config changes crash - enforce Change Management",
+   "description": "A solid change management process saves networks from outages. Include a documented, tested rollback and formal approval before any critical configuration change.\n\n#Shorts #ChangeManagement #NetworkOps #CyberSecurity #ITIL #ConfigManagement",
+   "tags": [
+    "ChangeManagement",
+    "NetworkOps",
+    "CyberSecurity",
+    "ITIL",
+    "ConfigManagement",
+    "Shorts"
+   ],
+   "instagram_caption": "Push a critical config and watch your network collapse? Don’t. Log every change, capture the commit ID, and get formal approval. Back up first, script a revert, test in staging, and only then approve. A tested rollback plan is your safety net. Which of these steps are you missing in production? Comment below.\n#ChangeManagement #NetworkOps #CyberSecurity #ITIL #ConfigManagement",
+   "linkedin_caption": "A solid change management process saves networks from outages. Include a documented, tested rollback and formal approval before any critical configuration change. #ChangeManagement #NetworkOps #CyberSecurity How do you enforce change management?\n\n——— Türkçe ———\n\nBir solid change management process network'leri outage'lerden korur. Documented, tested rollback ve formal approval'ı kritik configuration değişikliklerinden önce dahil edin. #ChangeManagement #NetworkOps #CyberSecurity Değişiklik yönetimini nasıl uygularsınız?\n\n#ChangeManagement #NetworkOps #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Never push critical configs without a rollback plan.",
+   "duration_seconds": 20.77,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17927693874452066"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 6 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "17927693874452066",
+   "file_id": "BAACAgQAAxkDAAIH22sO_qT_jvz3KlAhexeSg7ZtdeGoAAIoHgACbh55UP7n_xKjD0McPQQ",
+   "message_id": 2011
   }
  }
 }
