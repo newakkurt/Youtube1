@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Time Spoofing via NTP? Enforce Per‑Peer SHA‑256 Authentication",
   "LLDP/CDP Leaks on User Ports – Disable Discovery Now",
   "Secure Unused Ports by Shifting to a Blackhole VLAN and Shutdown",
   "Stop Any‑Any Inter‑VLAN Rules – Apply Least‑privilege Port Policies",
@@ -100,7 +99,8 @@
   "MAB devices stuck in wrong VLAN? Tune timers & set fail‑open",
   "Broadcast Storms Freeze VLANs: Set Storm-Control Shutdown",
   "MAB devices drop after boot – set proper reauth & idle timers",
-  "Broadcast Storm Crash? Set Per‑Port Storm‑Control Trap/Shutdown"
+  "Broadcast Storm Crash? Set Per‑Port Storm‑Control Trap/Shutdown",
+  "Separate HA Heartbeat Links to Prevent Failover Failures"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11420,6 +11420,37 @@
    "ig_id": "18121135628328546",
    "file_id": "BAACAgQAAxkDAAIHsmsMW1N5J8_gxr3VPx-bdc6GN6A6AAIkIAACye5gUGmV5f57W2nePQQ",
    "message_id": 1970
+  },
+  "1c3f207e": {
+   "title": "Separate HA Heartbeat Links to Prevent Failover Failures",
+   "description": "In HA clusters, heartbeat traffic must travel on isolated links to avoid accidental shutdowns. Use dedicated ports or VLAN sub‑interfaces with a crossover cable (or auto‑MDI/MDIX) to keep the heartbeat separate from regular traffic.\n\n#Shorts #HAIsolation #NetworkEngineering #Firewall #HighAvailability #Cybersecurity",
+   "tags": [
+    "HAIsolation",
+    "NetworkEngineering",
+    "Firewall",
+    "HighAvailability",
+    "Cybersecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Heartbeat on a shared uplink? That’s a recipe for failover failures. In HA clusters, keep heartbeat traffic isolated—dedicated ports or a VLAN sub‑interface, linked with a crossover cable or auto‑MDI/MDIX. Never piggyback it on regular traffic. Have you run into this in production? Tell me in the comments! #HAIsolation #NetworkEngineering #Cybersecurity #Firewall #HighAvailability",
+   "linkedin_caption": "In HA clusters, keep heartbeat traffic on isolated links to avoid accidental shutdowns. Use dedicated ports or VLAN sub‑interfaces with a crossover cable (or auto‑MDI/MDIX) to separate heartbeat from regular traffic. How do you ensure isolation in your designs? #HAIsolation #NetworkEngineering #HighAvailability\n\n——— Türkçe ———\n\nHA kümelerinde, istenmeyen kapanmaları önlemek için heartbeat trafiğini izole linklerde tutun. Dedicated portlar ya da VLAN sub‑interface'leri ve crossover kablo (veya auto‑MDI/MDIX) kullanarak heartbeat'i normal trafiğinden ayırın. Tasarımlarınızda izolasyonu nasıl sağlıyorsunuz? #HAIsolation #NetworkEngineering #HighAvailability\n\n#HAIsolation #NetworkEngineering #HighAvailability",
+   "status": "yt_failed",
+   "hook": "Stop connecting HA heartbeat to shared uplink ports—keep it isolated.",
+   "duration_seconds": 23.62,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18013623839779242"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 6 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18013623839779242",
+   "file_id": "BAACAgQAAxkDAAIHuGsOOhXeCqU4KltdRq8SzzD9aUevAAIZKAAC62pxUPK9wlkQJpJePQQ",
+   "message_id": 1976
   }
  }
 }
