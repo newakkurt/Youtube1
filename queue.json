@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Never bulk‑change switch passwords without a single‑device test",
   "Redirect 802.1X Auth Failures to a Restricted VLAN",
   "Primary TACACS+ outage? Configure local fallback to stay online",
   "User Port Loops Cause Err‑Disable – Fix with PortFast & BPDU Guard",
@@ -100,7 +99,8 @@
   "Aggressive MAB timers push printers to wrong VLAN – adjust reauth",
   "DHCP Snooping Rate‑Limit: Stop DHCP Storms on Untrusted Ports",
   "Root Bridge Chosen Randomly? Set Lowest Priority Manually",
-  "Stop DHCP Starvation: Rate‑Limit Untrusted Ports to 15 pps"
+  "Stop DHCP Starvation: Rate‑Limit Untrusted Ports to 15 pps",
+  "Printers fall into wrong VLAN – adjust MAB timers and define fail‑open"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11575,6 +11575,37 @@
    "ig_id": "18087584732528937",
    "file_id": "BAACAgQAAxkDAAIH0GsOjeCvIxbyp06HCHRC_5RMU4pqAAJ2KAAC62pxUPfaX-91V2FIPQQ",
    "message_id": 2000
+  },
+  "ebad9305": {
+   "title": "Printers fall into wrong VLAN – adjust MAB timers and define fail‑open",
+   "description": "Slow‑boot devices like printers can be shunted into an unauthorized VLAN if MAB timers are too aggressive. Properly tune re‑auth and inactivity timers and decide on fail‑open behavior to keep production flowing.\n\n#Shorts #MABTimers #NetworkEngineering #CyberSecurity #NAC #Fortinet",
+   "tags": [
+    "MABTimers",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "NAC",
+    "Fortinet",
+    "Shorts"
+   ],
+   "instagram_caption": "Printer in wrong VLAN? Fix it by syncing MAB timers with device boot times. Set the re‑auth timer to match your printers’ startup, extend the inactivity timer so they don’t fall back to an unauthorized VLAN, and enable fail‑open to keep traffic flowing. Have you adjusted MAB timers for slow‑boot devices yet? #MABTimers #NetworkEngineering #CyberSecurity #Fortinet",
+   "linkedin_caption": "Printers and other slow-boot devices can fall into the wrong VLAN if MAB timers are too aggressive. Properly tune your re-auth and inactivity timers and define fail-open behavior to keep production flowing smoothly. How do you handle MAB timers in your network?\n\n——— Türkçe ———\n\nYazıcılar gibi yavaş açılan cihazlar, MAB timers çok agresif olduğunda yanlış bir VLAN içine düşebilir. Üretimin aksamaması için re-auth ve inactivity timers ayarlarını düzgün yapın ve fail-open davranışını belirleyin. Ağınızda MAB timers konusunu nasıl yönetiyorsunuz?\n\n#MABTimers #NetworkEngineering #NAC",
+   "status": "yt_failed",
+   "hook": "Never let slow‑boot devices stay in an unauthorized VLAN.",
+   "duration_seconds": 22.67,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18142107637698668"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 6 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18142107637698668",
+   "file_id": "BAACAgQAAxkDAAIH1msOuPPRZqDvzZOKNU0N4mqJ3gfQAAL4KAAC62p5UOgXF_cNmJgkPQQ",
+   "message_id": 2006
   }
  }
 }
