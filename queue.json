@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "LLDP/CDP Leaks on User Ports – Disable Discovery Now",
   "Secure Unused Ports by Shifting to a Blackhole VLAN and Shutdown",
   "Stop Any‑Any Inter‑VLAN Rules – Apply Least‑privilege Port Policies",
   "WAN MTU Too Low? Boost Performance with Path MTU Tuning",
@@ -100,7 +99,8 @@
   "Broadcast Storms Freeze VLANs: Set Storm-Control Shutdown",
   "MAB devices drop after boot – set proper reauth & idle timers",
   "Broadcast Storm Crash? Set Per‑Port Storm‑Control Trap/Shutdown",
-  "Separate HA Heartbeat Links to Prevent Failover Failures"
+  "Separate HA Heartbeat Links to Prevent Failover Failures",
+  "Aggressive MAB timers push printers to wrong VLAN – adjust reauth"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11451,6 +11451,37 @@
    "ig_id": "18013623839779242",
    "file_id": "BAACAgQAAxkDAAIHuGsOOhXeCqU4KltdRq8SzzD9aUevAAIZKAAC62pxUPK9wlkQJpJePQQ",
    "message_id": 1976
+  },
+  "6d13bbbd": {
+   "title": "Aggressive MAB timers push printers to wrong VLAN – adjust reauth",
+   "description": "Learn why aggressive MAB timers drop printers into the wrong VLAN and how proper reauth, idle, and fail‑open settings keep your network running. Apply these timer tweaks to avoid production downtime.\n\n#Shorts #MABtimers #NetworkSecurity #NAC #8021X #NetworkOps",
+   "tags": [
+    "MABtimers",
+    "NetworkSecurity",
+    "NAC",
+    "8021X",
+    "NetworkOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Aggressive MAB timers are silently sending printers to the wrong VLAN on boot—why should your production line suffer? \n\nStop using those timers on slow‑boot devices. Set a reauth timer to a few minutes and an idle timer to several hours for printers and similar endpoints. \n\nMake sure you’ve defined a fail‑open: if your RADIUS/NAC server goes down, keep devices in their authorized VLAN instead of dropping them into the wrong one. Don’t let aggressive timers or an undefined fail‑open halt your line. \n\nWhich of these issues have you run into in production? Tell me in the comments. \n\n#MABtimers #NetworkSecurity #NAC #8021X #NetworkOps",
+   "linkedin_caption": "Discover why aggressive MAB timers can push printers onto the wrong VLAN and how adjusting re‑authentication, idle, and fail‑open settings prevents disruptions. Apply these timer tweaks to keep your network stable. How do you handle it?\n\n——— Türkçe ———\n\nNeden agresif MAB timer'ların yazıcıları yanlış VLAN'a itebileceğini ve yeniden kimlik doğrulama, idle ve fail‑open ayarlarını düzenlemenin kesintileri önlediğini öğrenin. Bu zamanlayıcı ayarlarını uygulayarak ağınızın istikrarını sağlayın. Bunu nasıl yönetiyorsunuz?\n\n#MABtimers #NetworkSecurity #NAC",
+   "status": "yt_failed",
+   "hook": "Stop using aggressive MAB timers on slow‑boot devices like printers.",
+   "duration_seconds": 23.56,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18478491307143133"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 6 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18478491307143133",
+   "file_id": "BAACAgQAAxkDAAIHvmsOUfVIOLSAT2qx1ZiH3_M0oXqsAAIiKAAC62pxUH1_FSK6uvHZPQQ",
+   "message_id": 1982
   }
  }
 }
