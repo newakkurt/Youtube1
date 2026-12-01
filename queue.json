@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop Any‑Any Inter‑VLAN Rules – Apply Least‑privilege Port Policies",
   "WAN MTU Too Low? Boost Performance with Path MTU Tuning",
   "Never bulk‑change switch passwords without a single‑device test",
   "Redirect 802.1X Auth Failures to a Restricted VLAN",
@@ -100,7 +99,8 @@
   "Broadcast Storm Crash? Set Per‑Port Storm‑Control Trap/Shutdown",
   "Separate HA Heartbeat Links to Prevent Failover Failures",
   "Aggressive MAB timers push printers to wrong VLAN – adjust reauth",
-  "DHCP Snooping Rate‑Limit: Stop DHCP Storms on Untrusted Ports"
+  "DHCP Snooping Rate‑Limit: Stop DHCP Storms on Untrusted Ports",
+  "Root Bridge Chosen Randomly? Set Lowest Priority Manually"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11513,6 +11513,37 @@
    "ig_id": "18114016988241758",
    "file_id": "BAACAgQAAxkDAAIHxGsOcrhQpjnXel0ZBPqhmNyH1ndSAAJPKAAC62pxULrQQU4asYvpPQQ",
    "message_id": 1988
+  },
+  "4e3e0821": {
+   "title": "Root Bridge Chosen Randomly? Set Lowest Priority Manually",
+   "description": "Leaving the root bridge to default can destabilize your Layer‑2 topology. Manually set the lowest priority on core switches to guarantee the correct root and avoid loops.\n\n#Shorts #RootBridgeFix #NetworkEngineering #STP #Cisco #NetworkDesign",
+   "tags": [
+    "RootBridgeFix",
+    "NetworkEngineering",
+    "STP",
+    "Cisco",
+    "NetworkDesign",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever let STP randomly pick your root bridge? Don’t. Set the lowest priority manually on every core spine switch before adding others. On Cisco, use `spanning-tree vlan 1 priority 0` to lock the root and keep the Layer‑2 topology stable. Which of these have you hit in production? Tell me in the comments! #RootBridgeFix #STP #NetworkEngineering #Cisco #NetworkDesign",
+   "linkedin_caption": "Leaving the root bridge on its default setting can let STP pick a random device, risking instability in your Layer‑2 topology. By manually assigning the lowest priority to your core switches you guarantee the intended root and keep loops at bay. How do you ensure the right root bridge in your design?\n\n——— Türkçe ———\n\nRoot bridge'i varsayılan bırakmak, STP'nin rastgele bir cihaz seçmesine neden olur ve Layer‑2 topolojinizde istikrarsızlık yaratabilir. Core switch'lerde en düşük priority'i manuel olarak ayarlayarak istenen root'u garantileyebilir ve döngüleri önleyebilirsiniz. Tasarımınızda doğru root bridge'i nasıl sağlıyorsunuz?\n\n#RootBridgeFix #NetworkEngineering #STP",
+   "status": "yt_failed",
+   "hook": "Never let STP pick a random root bridge.",
+   "duration_seconds": 19.95,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18138258134506371"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 6 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18138258134506371",
+   "file_id": "BAACAgQAAxkDAAIHymsOiUFAScHiJpekQC7lxxXjpq94AAJqKAAC62pxUHapCPz6w5T4PQQ",
+   "message_id": 1994
   }
  }
 }
