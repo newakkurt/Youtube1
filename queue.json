@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Primary TACACS+ outage? Configure local fallback to stay online",
   "User Port Loops Cause Err‑Disable – Fix with PortFast & BPDU Guard",
   "Outdated Network Diagram? Auto‑Sync with NetBox & LibreNMS",
   "Stop Broadcast Storms: Apply Storm‑Control with Shutdown Action",
@@ -100,7 +99,8 @@
   "Root Bridge Chosen Randomly? Set Lowest Priority Manually",
   "Stop DHCP Starvation: Rate‑Limit Untrusted Ports to 15 pps",
   "Printers fall into wrong VLAN – adjust MAB timers and define fail‑open",
-  "No rollback plan? Config changes crash - enforce Change Management"
+  "No rollback plan? Config changes crash - enforce Change Management",
+  "Stop DHCP Storms: Rate‑Limit Untrusted Ports to 15pps"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11637,6 +11637,37 @@
    "ig_id": "17927693874452066",
    "file_id": "BAACAgQAAxkDAAIH22sO_qT_jvz3KlAhexeSg7ZtdeGoAAIoHgACbh55UP7n_xKjD0McPQQ",
    "message_id": 2011
+  },
+  "5cba0524": {
+   "title": "Stop DHCP Storms: Rate‑Limit Untrusted Ports to 15pps",
+   "description": "Learn how to stop DHCP starvation and storm attacks by rate‑limiting untrusted ports. Apply the correct snooping settings and keep your DHCP servers and CPU safe.\n\n#Shorts #DHCPRateLimit #NetworkSecurity #Cisco #ITOps #CyberDefense",
+   "tags": [
+    "DHCPRateLimit",
+    "NetworkSecurity",
+    "Cisco",
+    "ITOps",
+    "CyberDefense",
+    "Shorts"
+   ],
+   "instagram_caption": "Stuck with DHCP starvation? The fix is simple: rate‑limit every untrusted port to 15 pps using DHCP snooping. This stops rogue device storms and protects your server and CPU.\nRemember: never apply the limit on trusted uplinks or you’ll drop legit traffic. Have you faced this in production? Drop a comment or save for later.\n#DHCPRateLimit #NetworkSecurity #Cisco #ITOps #CyberDefense",
+   "linkedin_caption": "Discover how to halt DHCP starvation and storm attacks by rate‑limiting untrusted ports. Follow the right snooping settings to protect your DHCP servers and CPU. In this short video we show the steps to implement the limit and keep operations smooth. Ready to secure your network?\n\n——— Türkçe ———\n\nDHCP açlık ve fırtına saldırılarını engellemek için güvensiz portları rate‑limitleyerek nasıl durdurulacağını keşfedin. Doğru snooping ayarlarıyla DHCP sunucularınızı ve CPU’yu koruyun. Bu kısa videoda limiti uygulama adımlarını ve sorunsuz operasyonu gösteriyoruz. Ağınızı güvence altına almaya hazır mısınız?\n\n#DHCPRateLimit #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Never let an untrusted switch port flood DHCP traffic.",
+   "duration_seconds": 23.86,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18148203391517634"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 5 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18148203391517634",
+   "file_id": "BAACAgQAAxkDAAIH4WsPhxz7XnsSFNkvSRJzzwWZFmC1AAIjHwACbh55UF9ESjHIefqbPQQ",
+   "message_id": 2017
   }
  }
 }
