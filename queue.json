@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop Broadcast Storms: Apply Storm‑Control with Shutdown Action",
   "Rogue DHCP Handing Bad IPs? Enable DHCP Snooping Trust",
   "Clock Skew from Rogue NTP? Enforce NTP Authentication",
   "Blind Switch Config Drift: Track Changes with Git",
@@ -100,7 +99,8 @@
   "No rollback plan? Config changes crash - enforce Change Management",
   "Stop DHCP Storms: Rate‑Limit Untrusted Ports to 15pps",
   "Remove SNMPv2c community strings – enforce SNMPv3 authPriv with ACL",
-  "Switch CPU overload from command bursts – throttle with semaphore"
+  "Switch CPU overload from command bursts – throttle with semaphore",
+  "IPsec Phase 1/2 still using DES? Upgrade to AES-256 & SHA-256"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11730,6 +11730,37 @@
    "ig_id": "18120126497596205",
    "file_id": "BAACAgQAAxkDAAIH7WsPxvN8YcV5AmJB1M5xMbVCpksxAAJZHwACbh55UIyniTyZxhU_PQQ",
    "message_id": 2029
+  },
+  "30aa2db8": {
+   "title": "IPsec Phase 1/2 still using DES? Upgrade to AES-256 & SHA-256",
+   "description": "Learn how to replace weak DES, 3DES, and MD5 in IPsec VPN tunnels with strong AES-256 and SHA-256/384 algorithms. Follow the exact CLI steps to secure Phase 1 and Phase 2 negotiations.\n\n#Shorts #SecureIPsec #NetworkSecurity #Cybersecurity #VPN #Cisco",
+   "tags": [
+    "SecureIPsec",
+    "NetworkSecurity",
+    "Cybersecurity",
+    "VPN",
+    "Cisco",
+    "Shorts"
+   ],
+   "instagram_caption": "Still using DES or MD5 in your IPsec tunnels? It's time to upgrade. Switch to AES‑256 for encryption and SHA‑256/384 for hashing, and enable ESP aes-256-gcm for authentication to keep Phase 1 and Phase 2 negotiations strong. Which weak algorithms have you encountered in production? Let me know below! #SecureIPsec #NetworkSecurity #Cybersecurity #VPN #Cisco",
+   "linkedin_caption": "Discover how to replace the weak DES, 3DES, and MD5 algorithms in your IPsec VPN tunnels with robust AES‑256 and SHA‑256/384. Follow the step‑by‑step CLI guide to secure both Phase 1 and Phase 2 negotiations and boost your network’s resilience. Are you ready to upgrade your IPsec tunnels?\n\n——— Türkçe ———\n\nIPsec VPN tünellerinizdeki zayıf DES, 3DES ve MD5 algoritmalarını güçlü AES‑256 ve SHA‑256/384 ile nasıl değiştireceğinizi keşfedin. Adım adım CLI rehberiyle Phase 1 ve Phase 2 müzakerelerini güvence altına alın ve ağınızın dayanıklılığını artırın. IPsec tünellerinizi yükseltmeye hazır mısınız?\n\n#SecureIPsec #NetworkSecurity #Cybersecurity",
+   "status": "yt_failed",
+   "hook": "Stop using DES or MD5 in your IPsec VPN tunnels.",
+   "duration_seconds": 29.79,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18225662425355075"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 5 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18225662425355075",
+   "file_id": "BAACAgQAAxkDAAIH8WsP1RT-kpE4ENXPapCOPq5lED-EAAJ4HwACbh55UOB51SLdZ4DqPQQ",
+   "message_id": 2033
   }
  }
 }
