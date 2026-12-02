@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Cable Tracing Delays Outage Recovery: Standardize Port Labels",
   "Prevent Fiber Link Crashes: Enable Spanning-Tree UDLD on Every Port",
   "Config Drift Auto‑Fix Leads to Permission Chaos – Use Alert‑First Guard",
   "Stop using TFTP for backups – Switch to SFTP/SCP",
@@ -100,7 +99,8 @@
   "Prevent Switch CPU DoS with CoPP Policing",
   "Slow‑boot MAB devices get dropped? Fix reauth & inactivity timers",
   "Stop rogue switch loops: enable PortFast, BPDU Guard, recovery",
-  "Aggressive storm-control kills IP camera streams – tune thresholds"
+  "Aggressive storm-control kills IP camera streams – tune thresholds",
+  "Stop Config Pushes Outside Maintenance – Use Scheduled Windows"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11884,6 +11884,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIIBWsQN48Ih7vWAc09Wbn7LXBEojTuAAJvIwACbh6BUEnlR0WvilmzPQQ",
    "message_id": 2053
+  },
+  "74925c0e": {
+   "title": "Stop Config Pushes Outside Maintenance – Use Scheduled Windows",
+   "description": "Running configuration push scripts via cron or GitHub Actions outside of maintenance windows can bypass essential approval steps, opening the network to accidental errors or exploitation. Schedule all automated pushes within defined maintenance windows and enforce manual sign‑off to keep your network secure.\n\n#Shorts #ConfigSafety #NetworkEngineering #Automation #ChangeManagement #Cybersecurity",
+   "tags": [
+    "ConfigSafety",
+    "NetworkEngineering",
+    "Automation",
+    "ChangeManagement",
+    "Cybersecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Never push configs automatically outside maintenance windows—your approval chain will thank you. Running push scripts via cron or GitHub Actions skips essential sign‑off and can open your network to errors or exploits. The fix? Schedule all automated pushes inside defined maintenance windows and enforce a manual sign‑off before any change hits the network. Have you hit any of these blind spots in production? Tell me in the comments. #ConfigSafety #NetworkEngineering #Automation #ChangeManagement #Cybersecurity",
+   "linkedin_caption": "Running config pushes outside scheduled windows can bypass approvals and expose the network to errors or exploits. Keep all automated pushes within defined maintenance windows and enforce manual sign‑off to protect your infrastructure. How do you handle this?\n\n——— Türkçe ———\n\nCron veya GitHub Actions ile bakım dışı konfigürasyon itişleri onay adımlarını atabilir ve ağı hatalara veya kötüye kullanıma açık bırakır. Tüm otomatik itişleri belirlenmiş bakım pencereleri içinde tutun ve manuel onay zorunlu kılın. Bunu nasıl yönetiyorsunuz?\n\n#ConfigSafety #NetworkEngineering #Cybersecurity",
+   "status": "yt_failed",
+   "hook": "Never push configurations automatically outside critical maintenance windows.",
+   "duration_seconds": 28.44,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 5 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIICWsQUVGUCkbqCx8xOXg7mJ2PzR0OAAKVIwACbh6BUKDtjcI-oY6wPQQ",
+   "message_id": 2057
   }
  }
 }
