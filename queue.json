@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Clock Skew from Rogue NTP? Enforce NTP Authentication",
   "Blind Switch Config Drift: Track Changes with Git",
   "Secure DHCP Offers: Trust Only Uplink Ports",
   "Cable Tracing Delays Outage Recovery: Standardize Port Labels",
@@ -100,7 +99,8 @@
   "Remove SNMPv2c community strings – enforce SNMPv3 authPriv with ACL",
   "Switch CPU overload from command bursts – throttle with semaphore",
   "IPsec Phase 1/2 still using DES? Upgrade to AES-256 & SHA-256",
-  "Prevent Switch CPU DoS with CoPP Policing"
+  "Prevent Switch CPU DoS with CoPP Policing",
+  "Slow‑boot MAB devices get dropped? Fix reauth & inactivity timers"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11792,6 +11792,37 @@
    "ig_id": "18078739808769681",
    "file_id": "BAACAgQAAxkDAAIH9WsP4YVBCDQLy674aVyXb1loPQo9AAKKHwACbh55UAABfjxShGLOED0E",
    "message_id": 2037
+  },
+  "104455e3": {
+   "title": "Slow‑boot MAB devices get dropped? Fix reauth & inactivity timers",
+   "description": "MAB devices that boot slowly can be placed in the wrong VLAN if reauth and inactivity timers are mis‑configured. This short shows the exact settings for FortiNAC and RADIUS to keep your network stable.\n\n#Shorts #MABTimers #NetworkSecurity #NetworkEngineering #CyberSecurity #Auth",
+   "tags": [
+    "MABTimers",
+    "NetworkSecurity",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "Auth",
+    "Shorts"
+   ],
+   "instagram_caption": "Slow‑boot MAB devices dropping VLANs? Keep them in the right place by setting FortiNAC’s reauth timer to 60 seconds and the RADIUS inactivity timer to 5 minutes. Align those values with the device’s boot time so the VLAN assignment stays stable. Which of these have you hit in production? Tell me in the comments. #MABTimers #NetworkSecurity #NetworkEngineering #CyberSecurity #Auth",
+   "linkedin_caption": "Discover why slow‑boot MAB devices may get dropped into the wrong VLAN when reauth and inactivity timers are mis‑configured. Watch this quick video to see the exact FortiNAC and RADIUS settings that keep your network stable. How do you ensure reliable MAB device onboarding? #MABTimers #NetworkSecurity #CyberSecurity\n\n——— Türkçe ———\n\nNeden yavaş açılışlı MAB cihazları, reauth ve inactivity timer'ları yanlış yapılandırıldığında yanlış VLAN'a düşüyor? Bu kısa videoda, FortiNAC ve RADIUS için doğru ayarları gösteriyoruz, böylece ağınız stabil kalır. MAB cihazlarının güvenli ve sorunsuz bağlanmasını nasıl sağlarsınız? #MABTimers #NetworkSecurity #CyberSecurity\n\n#MABTimers #NetworkSecurity #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Never ignore reauth timers on slow‑boot MAB devices.",
+   "duration_seconds": 20.66,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18050264801684188"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 5 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18050264801684188",
+   "file_id": "BAACAgQAAxkDAAIH-2sQCYSsCUQgKJnA6yZwRqjRLhthAAILIwACbh6BUGJQZ9qrPEhuPQQ",
+   "message_id": 2043
   }
  }
 }
