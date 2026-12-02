@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Blind Switch Config Drift: Track Changes with Git",
   "Secure DHCP Offers: Trust Only Uplink Ports",
   "Cable Tracing Delays Outage Recovery: Standardize Port Labels",
   "Prevent Fiber Link Crashes: Enable Spanning-Tree UDLD on Every Port",
@@ -100,7 +99,8 @@
   "Switch CPU overload from command bursts – throttle with semaphore",
   "IPsec Phase 1/2 still using DES? Upgrade to AES-256 & SHA-256",
   "Prevent Switch CPU DoS with CoPP Policing",
-  "Slow‑boot MAB devices get dropped? Fix reauth & inactivity timers"
+  "Slow‑boot MAB devices get dropped? Fix reauth & inactivity timers",
+  "Stop rogue switch loops: enable PortFast, BPDU Guard, recovery"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11823,6 +11823,37 @@
    "ig_id": "18050264801684188",
    "file_id": "BAACAgQAAxkDAAIH-2sQCYSsCUQgKJnA6yZwRqjRLhthAAILIwACbh6BUGJQZ9qrPEhuPQQ",
    "message_id": 2043
+  },
+  "5c63b525": {
+   "title": "Stop rogue switch loops: enable PortFast, BPDU Guard, recovery",
+   "description": "User ports are a common entry point for rogue switches that can create loops and hijack the root bridge. Enabling PortFast with BPDU Guard and configuring a recovery timer automatically shuts down and restores the port, eliminating manual intervention.\n\n#Shorts #PortFastBPDU #NetworkSecurity #CiscoSwitches #STP #ErrDisable",
+   "tags": [
+    "PortFastBPDU",
+    "NetworkSecurity",
+    "CiscoSwitches",
+    "STP",
+    "ErrDisable",
+    "Shorts"
+   ],
+   "instagram_caption": "Tired of rogue switches hijacking your network? The first line of defense? PortFast + BPDU Guard + err‑disable recovery. Apply PortFast to all user ports, enable BPDU Guard to block unauthorized switches, and set a recovery timer (e.g., 300 s) so the port comes back automatically—hands‑off protection for every access port.\n\nWhich of these has saved you in production? Tell me below.\n\n#PortFastBPDU #NetworkSecurity #CiscoSwitches #STP #ErrDisable",
+   "linkedin_caption": "Stop rogue switch loops by enabling PortFast, BPDU Guard, and a recovery timer on user ports. This setup automatically shuts down and restores the port, preventing manual work. What steps do you take to keep the root bridge safe? #Shorts #PortFastBPDU #NetworkSecurity\n\n——— Türkçe ———\n\nKullanıcı portlarında PortFast, BPDU Guard ve bir recovery timer etkinleştirerek rogue switch döngülerini durdurun. Bu yapı, portu otomatik olarak kapatır ve geri getirir, manuel müdahaleyi ortadan kaldırır. Root bridge'i korumak için hangi adımları atıyorsunuz? #Shorts #PortFastBPDU #NetworkSecurity\n\n#Shorts #PortFastBPDU #NetworkSecurity",
+   "status": "yt_failed",
+   "hook": "Never leave a user port without PortFast and BPDU Guard – it’s the first line of defense.",
+   "duration_seconds": 28.23,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17992845843087047"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 5 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "17992845843087047",
+   "file_id": "BAACAgQAAxkDAAIH_2sQDxev_s8g-APXIgylggiNYOQEAAIPIwACbh6BUNpknxPMIj0BPQQ",
+   "message_id": 2047
   }
  }
 }
