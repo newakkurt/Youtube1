@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "User Port Loops Cause Err‑Disable – Fix with PortFast & BPDU Guard",
   "Outdated Network Diagram? Auto‑Sync with NetBox & LibreNMS",
   "Stop Broadcast Storms: Apply Storm‑Control with Shutdown Action",
   "Rogue DHCP Handing Bad IPs? Enable DHCP Snooping Trust",
@@ -100,7 +99,8 @@
   "Stop DHCP Starvation: Rate‑Limit Untrusted Ports to 15 pps",
   "Printers fall into wrong VLAN – adjust MAB timers and define fail‑open",
   "No rollback plan? Config changes crash - enforce Change Management",
-  "Stop DHCP Storms: Rate‑Limit Untrusted Ports to 15pps"
+  "Stop DHCP Storms: Rate‑Limit Untrusted Ports to 15pps",
+  "Remove SNMPv2c community strings – enforce SNMPv3 authPriv with ACL"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11668,6 +11668,37 @@
    "ig_id": "18148203391517634",
    "file_id": "BAACAgQAAxkDAAIH4WsPhxz7XnsSFNkvSRJzzwWZFmC1AAIjHwACbh55UF9ESjHIefqbPQQ",
    "message_id": 2017
+  },
+  "9b781072": {
+   "title": "Remove SNMPv2c community strings – enforce SNMPv3 authPriv with ACL",
+   "description": "Leaving SNMPv2c community strings on a 3,000‑device network creates a single point of exposure. Switch to SNMPv3 authPriv and lock access with ACLs that only allow NMS IPs.\n\n#Shorts #SNMPv3Secure #NetworkSecurity #NetworkEngineering #Cybersecurity #ITOps",
+   "tags": [
+    "SNMPv3Secure",
+    "NetworkSecurity",
+    "NetworkEngineering",
+    "Cybersecurity",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Your SNMPv2c strings are a network’s open door—time to lock it. \n\nIn a 3,000‑device environment, those community strings become a single point of exposure. Switch to SNMPv3 authPriv and restrict access with ACLs that only allow NMS IPs. \n\nWhat’s your experience switching? Drop a comment or save this for later.\n\n#SNMPv3 #NetworkSecurity #Cybersecurity #ITOps #NetworkEngineering",
+   "linkedin_caption": "Remove SNMPv2c community strings – enforce SNMPv3 authPriv with ACL. Leaving SNMPv2c community strings on a 3,000‑device network creates a single point of exposure. Switch to SNMPv3 authPriv and lock access with ACLs that only allow NMS IPs. Are you ready to secure your network?\n\n——— Türkçe ———\n\nSNMPv2c community strings kaldırın – SNMPv3 authPriv ile ACL zorunlu kılın. SNMPv2c community strings, 3,000‑device ağda tek bir maruz kalma noktası oluşturur. SNMPv3 authPriv'e geçin ve sadece NMS IP'lerini izin veren ACL'ler ile erişimi kilitleyin. Ağınızı güvence altına almaya hazırsınız mı?\n\n#SNMPv3Secure #NetworkSecurity #Cybersecurity",
+   "status": "yt_failed",
+   "hook": "Stop using SNMPv2c community strings on any device.",
+   "duration_seconds": 22.69,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17914574217310075"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 5 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "17914574217310075",
+   "file_id": "BAACAgQAAxkDAAIH52sPivBHgy64EofMbwYAAYcu6s05ZQACJR8AAm4eeVA7iSyXkkGxwz0E",
+   "message_id": 2023
   }
  }
 }
