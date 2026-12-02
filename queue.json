@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Secure DHCP Offers: Trust Only Uplink Ports",
   "Cable Tracing Delays Outage Recovery: Standardize Port Labels",
   "Prevent Fiber Link Crashes: Enable Spanning-Tree UDLD on Every Port",
   "Config Drift Auto‑Fix Leads to Permission Chaos – Use Alert‑First Guard",
@@ -100,7 +99,8 @@
   "IPsec Phase 1/2 still using DES? Upgrade to AES-256 & SHA-256",
   "Prevent Switch CPU DoS with CoPP Policing",
   "Slow‑boot MAB devices get dropped? Fix reauth & inactivity timers",
-  "Stop rogue switch loops: enable PortFast, BPDU Guard, recovery"
+  "Stop rogue switch loops: enable PortFast, BPDU Guard, recovery",
+  "Aggressive storm-control kills IP camera streams – tune thresholds"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11854,6 +11854,36 @@
    "ig_id": "17992845843087047",
    "file_id": "BAACAgQAAxkDAAIH_2sQDxev_s8g-APXIgylggiNYOQEAAIPIwACbh6BUNpknxPMIj0BPQQ",
    "message_id": 2047
+  },
+  "67e55279": {
+   "title": "Aggressive storm-control kills IP camera streams – tune thresholds",
+   "description": "Setting storm-control too low will abruptly cut industrial protocol traffic and IP camera video streams. Always monitor baseline traffic first, then fine-tune the thresholds to keep critical OT flows alive.\n\n#Shorts #stormcontrol #networkengineer #cybersecurity #OTsecurity #switchconfig",
+   "tags": [
+    "stormcontrol",
+    "networkengineer",
+    "cybersecurity",
+    "OTsecurity",
+    "switchconfig",
+    "Shorts"
+   ],
+   "instagram_caption": "Storm‑control set too tight? Your IP camera stream just vanished.\n\nAggressive storm‑control will drop IP camera video streams. Baseline traffic first, then fine‑tune per port. Use port‑monitoring to spot protocol bursts before tightening limits.\n\nHave you hit a storm‑control threshold that broke your OT traffic? Share your experience below.\n\n#stormcontrol #networkengineering #OTsecurity #cybersecurity #switchconfig",
+   "linkedin_caption": "Aggressive storm‑control can abruptly cut industrial protocol traffic and IP camera streams. Before tightening thresholds, monitor the baseline traffic to understand normal flow. Then fine‑tune the settings so critical OT streams stay alive. How do you balance storm‑control thresholds?\n\n——— Türkçe ———\n\nAggressive storm‑control, endüstriyel protokol trafiğini ve IP kamera akışlarını aniden kesebilir. Eşikleri daraltmadan önce, normal akışı anlamak için temel trafiği izleyin. Ardından kritik OT akışları canlı tutacak şekilde ayarları ince ayarlayın. Storm‑control eşiklerini nasıl dengeliyorsunuz?\n\n#stormcontrol #networkengineer #OTsecurity",
+   "status": "yt_failed",
+   "hook": "Aggressive storm-control will drop your IP camera video streams.",
+   "duration_seconds": 20.45,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası 503 Server Error: Service Temporarily Unavailable for url: h | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 5 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIIBWsQN48Ih7vWAc09Wbn7LXBEojTuAAJvIwACbh6BUEnlR0WvilmzPQQ",
+   "message_id": 2053
   }
  }
 }
