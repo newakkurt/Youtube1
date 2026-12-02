@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Rogue DHCP Handing Bad IPs? Enable DHCP Snooping Trust",
   "Clock Skew from Rogue NTP? Enforce NTP Authentication",
   "Blind Switch Config Drift: Track Changes with Git",
   "Secure DHCP Offers: Trust Only Uplink Ports",
@@ -100,7 +99,8 @@
   "Stop DHCP Storms: Rate‑Limit Untrusted Ports to 15pps",
   "Remove SNMPv2c community strings – enforce SNMPv3 authPriv with ACL",
   "Switch CPU overload from command bursts – throttle with semaphore",
-  "IPsec Phase 1/2 still using DES? Upgrade to AES-256 & SHA-256"
+  "IPsec Phase 1/2 still using DES? Upgrade to AES-256 & SHA-256",
+  "Prevent Switch CPU DoS with CoPP Policing"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11761,6 +11761,37 @@
    "ig_id": "18225662425355075",
    "file_id": "BAACAgQAAxkDAAIH8WsP1RT-kpE4ENXPapCOPq5lED-EAAJ4HwACbh55UOB51SLdZ4DqPQQ",
    "message_id": 2033
+  },
+  "a483fac7": {
+   "title": "Prevent Switch CPU DoS with CoPP Policing",
+   "description": "Control Plane Policing (CoPP) lets you limit ICMP, SNMP, and other management traffic that hits the switch CPU. By defining class‑maps, policing rates, and attaching a policy‑map to the control plane, you stop DoS attacks from locking out switch management.\n\n#Shorts #CoPP #NetworkSecurity #Cisco #DoSProtection #NetworkEngineering",
+   "tags": [
+    "CoPP",
+    "NetworkSecurity",
+    "Cisco",
+    "DoSProtection",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Still seeing your switch CPU get swamped by ICMP and SNMP floods? Control Plane Policing (CoPP) is your quick fix. Define a class‑map for ICMP, police it at 1 000 000 pps, then add a class‑map for SNMP and police at 500 000 pps. Finally attach the policy‑map to the control plane to stop DoS attacks. Have you implemented CoPP in your environment? Let me know in the comments! #CoPP #NetworkSecurity #Cisco #DoSProtection #NetworkEngineering",
+   "linkedin_caption": "Learn how to use CoPP Policing to shield the switch CPU from DoS attacks. By setting class‑maps, policing rates, and attaching a policy‑map to the control plane, you block malicious ICMP, SNMP, and other management traffic that can lock out switch management. Have you implemented CoPP on your switches?\n\n——— Türkçe ———\n\nCoPP Policing ile switch CPU'sunu DoS saldırılarından korumanın yolunu keşfedin. Class‑maps, policing rates ayarlayarak ve policy‑map'ı control plane'e ekleyerek, kötü niyetli ICMP, SNMP ve diğer yönetim trafiğini engelleyip switch yönetimini kilitleyen saldırılara karşı koruma sağlarsınız. Kendi switch'lerinizde CoPP uyguladınız mı?\n\n#CoPP #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Stop letting unchecked ICMP and SNMP flood your switch CPU.",
+   "duration_seconds": 36.53,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18078739808769681"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 5 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18078739808769681",
+   "file_id": "BAACAgQAAxkDAAIH9WsP4YVBCDQLy674aVyXb1loPQo9AAKKHwACbh55UAABfjxShGLOED0E",
+   "message_id": 2037
   }
  }
 }
