@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Outdated Network Diagram? Auto‑Sync with NetBox & LibreNMS",
   "Stop Broadcast Storms: Apply Storm‑Control with Shutdown Action",
   "Rogue DHCP Handing Bad IPs? Enable DHCP Snooping Trust",
   "Clock Skew from Rogue NTP? Enforce NTP Authentication",
@@ -100,7 +99,8 @@
   "Printers fall into wrong VLAN – adjust MAB timers and define fail‑open",
   "No rollback plan? Config changes crash - enforce Change Management",
   "Stop DHCP Storms: Rate‑Limit Untrusted Ports to 15pps",
-  "Remove SNMPv2c community strings – enforce SNMPv3 authPriv with ACL"
+  "Remove SNMPv2c community strings – enforce SNMPv3 authPriv with ACL",
+  "Switch CPU overload from command bursts – throttle with semaphore"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11699,6 +11699,37 @@
    "ig_id": "17914574217310075",
    "file_id": "BAACAgQAAxkDAAIH52sPivBHgy64EofMbwYAAYcu6s05ZQACJR8AAm4eeVA7iSyXkkGxwz0E",
    "message_id": 2023
+  },
+  "b22a77b0": {
+   "title": "Switch CPU overload from command bursts – throttle with semaphore",
+   "description": "Sending rapid commands to thousands of switches can max out their CPUs. Use short sleeps or an asyncio.Semaphore (starting at 20) with error‑handling for devices over 70% CPU, then fine‑tune the limit for your environment.\n\n#Shorts #SwitchThrottle #NetworkAutomation #PythonScripting #SwitchManagement #CyberSecurity",
+   "tags": [
+    "SwitchThrottle",
+    "NetworkAutomation",
+    "PythonScripting",
+    "SwitchManagement",
+    "CyberSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever see your switch CPU jump when you blast commands?\n\nDon’t blast thousands of switches with back‑to‑back commands. Add a short time.sleep() or wrap your calls in an asyncio.Semaphore(20) to throttle the rate.\n\nIf a device reports CPU ≥70 %, skip or delay the next command and log it. Tune the semaphore count for each device and keep a CPU monitor to keep the network stable.\n\nWhich of these have you hit in production? Tell me in the comments.\n\n#SwitchThrottle #NetworkAutomation #PythonScripting #SwitchManagement #CyberSecurity",
+   "linkedin_caption": "Rapid command bursts can overwhelm switch CPUs. In this video I show how a short sleep or an asyncio.Semaphore (starting at 20) can throttle traffic, with error handling for devices over 70% CPU, and how to fine‑tune the limit for your environment. How do you keep switch CPU usage under control?\n\n——— Türkçe ———\n\nRapid command bursts switch CPU'larını zorlayabilir. Bu videoda kısa bir sleep veya asyncio.Semaphore (starting at 20) kullanarak trafiği nasıl sınırlayabileceğinizi, %70'in üzerindeki cihazlar için hata yönetimini ve ortamınıza uygun limiti nasıl ayarlayacağınızı gösteriyorum. Switch CPU kullanımını nasıl kontrol altında tutuyorsunuz?\n\n#SwitchThrottle #NetworkAutomation #PythonScripting",
+   "status": "yt_failed",
+   "hook": "Never blast thousands of switches with back‑to‑back commands.",
+   "duration_seconds": 24.05,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18120126497596205"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 5 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18120126497596205",
+   "file_id": "BAACAgQAAxkDAAIH7WsPxvN8YcV5AmJB1M5xMbVCpksxAAJZHwACbh55UIyniTyZxhU_PQQ",
+   "message_id": 2029
   }
  }
 }
