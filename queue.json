@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Switch SSH Exposed to User VLANs: Isolate with Mgmt VRF",
   "SNMPv2c community strings expose network – switch to SNMPv3 authPriv",
   "Unlabeled Racks Stall Recovery: Standardize TIA-606 Port IDs",
   "Eliminate Wi‑Fi handoff drops – enable 802.11r Fast BSS",
@@ -100,7 +99,8 @@
   "Auto‑Remediation Breaking Exceptions? Enable Config‑Diff Alarms First",
   "Broadcast Storm Cripples VLAN? Use Storm‑Control Thresholds and Err‑Disable",
   "Disable IPv6 globally to shrink attack surface",
-  "Rollback Plan Missing? Implement Change Management Process"
+  "Rollback Plan Missing? Implement Change Management Process",
+  "Storage VLAN Drops Traffic – Enable Jumbo Frames (MTU 9000) End‑to‑End"
  ],
  "items": {
   "dcdc2b1c": {
