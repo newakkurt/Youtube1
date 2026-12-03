@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Config Drift Auto‑Fix Leads to Permission Chaos – Use Alert‑First Guard",
   "Stop using TFTP for backups – Switch to SFTP/SCP",
   "DHCP Snooping DB slows network? Set custom flash path & tune timeout",
   "Stop Telnet & HTTP, Secure SSH with Bastion‑Only ACL",
@@ -100,7 +99,8 @@
   "Stop rogue switch loops: enable PortFast, BPDU Guard, recovery",
   "Aggressive storm-control kills IP camera streams – tune thresholds",
   "Stop Config Pushes Outside Maintenance – Use Scheduled Windows",
-  "Tune storm-control thresholds to stop VLAN lockouts"
+  "Tune storm-control thresholds to stop VLAN lockouts",
+  "Auto‑Remediation Breaking Exceptions? Enable Config‑Diff Alarms First"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11944,6 +11944,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIIDWsQ3by9B45izF1IC2BO1JGxMSW8AAIOIQACudeJUOQ7IT6vNRjmPQQ",
    "message_id": 2061
+  },
+  "67e52a3b": {
+   "title": "Auto‑Remediation Breaking Exceptions? Enable Config‑Diff Alarms First",
+   "description": "In this short we show why auto‑remediation can break planned exceptions and how to set up a Config‑Diff alarm in Cisco DNA Center. Follow the quick steps to enable the alarm and configure a safe 5‑minute rollback window.\n\n#Shorts #ConfigAlarm #NetworkSecurity #Cisco #Automation #BestPractices",
+   "tags": [
+    "ConfigAlarm",
+    "NetworkSecurity",
+    "Cisco",
+    "Automation",
+    "BestPractices",
+    "Shorts"
+   ],
+   "instagram_caption": "Auto‑remediation can silently break your exceptions – here's how to stop it.\n\nIn Cisco DNA Center, turn on the Config‑Diff alarm under Settings → Compliance. This flags any drift before a fix is applied.\n\nSet a five‑minute rollback window and keep auto‑remediate disabled until the alarm is reviewed. Then approve planned exceptions manually and keep your policies intact.\n\nHave you ever seen auto‑remediation wipe out a planned exception? Drop a comment or share to help others avoid the same pitfall.\n\n#ConfigAlarm #NetworkSecurity #Cisco #Automation #BestPractices",
+   "linkedin_caption": "Discover why auto‑remediation can unintentionally break planned exceptions and learn how to enable a Config‑Diff alarm in Cisco DNA Center. Follow the quick steps to activate the alarm and set a safe 5‑minute rollback window. How will you protect your exceptions?\n\n——— Türkçe ———\n\nAuto‑remediation'ın planlı istisnaları neden bozduğunu ve Cisco DNA Center'da Config‑Diff alarmını nasıl etkinleştireceğinizi keşfedin. Alarmı aktive edip güvenli bir 5‑dakikalık geri alma penceresini ayarlamak için hızlı adımları izleyin. İstisnalarınızı nasıl koruyacaksınız?\n\n#ConfigAlarm #NetworkSecurity #Automation",
+   "status": "yt_failed",
+   "hook": "Never auto‑fix config drift without an alert – it can break your policies.",
+   "duration_seconds": 23.19,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 4 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIIE2sRFiXCnJZWYpKF1OEQ7B3rpAUdAAIvIQACudeJUMHQSC1R9Ua7PQQ",
+   "message_id": 2067
   }
  }
 }
