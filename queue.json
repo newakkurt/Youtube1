@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DHCP Snooping DB slows network? Set custom flash path & tune timeout",
   "Stop Telnet & HTTP, Secure SSH with Bastion‑Only ACL",
   "Switch SSH Exposed to User VLANs: Isolate with Mgmt VRF",
   "SNMPv2c community strings expose network – switch to SNMPv3 authPriv",
@@ -100,7 +99,8 @@
   "Stop Config Pushes Outside Maintenance – Use Scheduled Windows",
   "Tune storm-control thresholds to stop VLAN lockouts",
   "Auto‑Remediation Breaking Exceptions? Enable Config‑Diff Alarms First",
-  "Broadcast Storm Cripples VLAN? Use Storm‑Control Thresholds and Err‑Disable"
+  "Broadcast Storm Cripples VLAN? Use Storm‑Control Thresholds and Err‑Disable",
+  "Disable IPv6 globally to shrink attack surface"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12004,6 +12004,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIIF2sRHSe1-PQbsXTIN8xFGyRzWxkKAAI0IQACudeJUJGeeEhgJ_POPQQ",
    "message_id": 2071
+  },
+  "b6714a69": {
+   "title": "Disable IPv6 globally to shrink attack surface",
+   "description": "Leaving IPv6 on unused devices widens your attack surface. Disable global IPv6 routing and remove interface commands to lock down the network.\n\n#Shorts #DisableIPv6 #NetworkSecurity #Cisco #NetworkEngineering #Cybersecurity",
+   "tags": [
+    "DisableIPv6",
+    "NetworkSecurity",
+    "Cisco",
+    "NetworkEngineering",
+    "Cybersecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Tired of IPv6 creeping into unused devices? Stop leaving it enabled and shrink your attack surface. On Cisco IOS, issue no ipv6 unicast-routing to turn off global IPv6 routing and strip out ipv6 address/enable on interfaces. If IPv6 isn’t needed, keep it disabled everywhere. Have you already disabled it in production? Save & share to lock down your network. #DisableIPv6 #NetworkSecurity #Cisco #NetworkEngineering #Cybersecurity",
+   "linkedin_caption": "Leaving IPv6 enabled on devices that don’t use it expands the attack surface. In this short video we explain why you should disable global IPv6 routing and remove interface commands to tighten your network security. How will you protect your infrastructure?\n\n——— Türkçe ———\n\nIPv6’nın kullanılmadığı cihazlarda açık bırakılması saldırı yüzeyinizi genişletir. Bu kısa videoda, global IPv6 routing'i devre dışı bırakıp interface komutlarını kaldırarak ağ güvenliğinizi nasıl sıkılaştırabileceğinizi gösteriyoruz. Altyapınızı nasıl koruyacaksınız?\n\n#NetworkSecurity #Cisco #Cybersecurity",
+   "status": "yt_failed",
+   "hook": "Stop leaving IPv6 enabled when you never use it.",
+   "duration_seconds": 25.44,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 4 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIIG2sRMga0_J4xFBRPV_pGnOXVq7EwAAJKIQACudeJUM0Kz3WT0LHGPQQ",
+   "message_id": 2075
   }
  }
 }
