@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Eliminate Wi‑Fi handoff drops – enable 802.11r Fast BSS",
   "MAB Devices Stall? Set Reauth & Inactivity Timers Correctly",
   "VLAN Hopping on Trunks: Set Reserved Native VLAN & Blackhole",
   "Remove SNMPv2c Communities and Lock Access with ACL – Secure 3K Devices",
@@ -100,7 +99,8 @@
   "Rollback Plan Missing? Implement Change Management Process",
   "Storage VLAN Drops Traffic – Enable Jumbo Frames (MTU 9000) End‑to‑End",
   "Detect Config Drift, Alarm First, Then Remediate Safely",
-  "Disable IP Directed Broadcast to Prevent Smurf DDoS"
+  "Disable IP Directed Broadcast to Prevent Smurf DDoS",
+  "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12124,6 +12124,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIILmsRoq4QOpTRiaSLnGAIq0qsj5tnAAL9HgACudeRUELj32IspuHtPQQ",
    "message_id": 2094
+  },
+  "957bf6dd": {
+   "title": "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links",
+   "description": "Enabling Root Guard on the wrong ports can cause unexpected err-disable events and disrupt traffic. Learn the precise placement—only on edge and distribution trunk links—to keep your spanning-tree topology stable.\n\n#Shorts #RootGuard #NetworkSecurity #SpanningTree #Cisco #NetworkEngineering",
+   "tags": [
+    "RootGuard",
+    "NetworkSecurity",
+    "SpanningTree",
+    "Cisco",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Got an err‑disable on your access port? The culprit might be Root Guard. \n\nNever enable Root Guard on access ports. Put it only on edge or distribution trunk links with spanning‑tree guard root. Keep access ports free from Root Guard to avoid unnecessary err‑disable.\n\nThe rule is simple: Root Guard only on non‑root candidate trunk ports. Have you hit this in production?\n\nWhich ports have caused you trouble? Drop a comment.\n\n#RootGuard #SpanningTree #Cisco #NetworkEngineering #NetworkSecurity",
+   "linkedin_caption": "Don’t enable Root Guard on access ports; only enable it on trunk links. This stops err‑disable events and keeps your spanning‑tree stable. What’s your take, engineers?\n\n——— Türkçe ———\n\nRoot Guard'u erişim portlarında devre dışı bırakın; yalnızca trunk bağlantılarında etkinleştirin. Bu, beklenmeyen err‑disable olaylarını önler ve spanning‑tree'yi stabilleştirir. Neyi düşünüyorsunuz, mühendisler?\n\n#RootGuard #NetworkSecurity #SpanningTree",
+   "status": "yt_failed",
+   "hook": "Never enable Root Guard on access ports.",
+   "duration_seconds": 19.47,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 4 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIINGsRy2c2g1o9MkMGBxp7GZN49eyYAAKTHwACudeRUNppEOXexItDPQQ",
+   "message_id": 2100
   }
  }
 }
