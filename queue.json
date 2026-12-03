@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "SNMPv2c community strings expose network – switch to SNMPv3 authPriv",
   "Unlabeled Racks Stall Recovery: Standardize TIA-606 Port IDs",
   "Eliminate Wi‑Fi handoff drops – enable 802.11r Fast BSS",
   "MAB Devices Stall? Set Reauth & Inactivity Timers Correctly",
@@ -100,7 +99,8 @@
   "Broadcast Storm Cripples VLAN? Use Storm‑Control Thresholds and Err‑Disable",
   "Disable IPv6 globally to shrink attack surface",
   "Rollback Plan Missing? Implement Change Management Process",
-  "Storage VLAN Drops Traffic – Enable Jumbo Frames (MTU 9000) End‑to‑End"
+  "Storage VLAN Drops Traffic – Enable Jumbo Frames (MTU 9000) End‑to‑End",
+  "Detect Config Drift, Alarm First, Then Remediate Safely"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12064,6 +12064,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIIIWsRW8rqJdL87vmBXl3JYJZ4jgwEAAJtHgACudeRUJrNa7GlTTOgPQQ",
    "message_id": 2081
+  },
+  "c792afdb": {
+   "title": "Detect Config Drift, Alarm First, Then Remediate Safely",
+   "description": "Learn why immediate alerts are critical when a live configuration drifts from its template. Follow the step‑by‑step process to alarm, backup, and safely remediate without breaking planned exceptions.\n\n#Shorts #ConfigAlert #NetworkSecurity #Cisco #ChangeManagement #Automation",
+   "tags": [
+    "ConfigAlert",
+    "NetworkSecurity",
+    "Cisco",
+    "ChangeManagement",
+    "Automation",
+    "Shorts"
+   ],
+   "instagram_caption": "Got a config drift that silently slips through? Don’t let it happen again.\n\nSet up Cisco’s Config‑Diff, push an SNMP trap for mismatches, and let the alarm fire before any auto‑fix. Once the alert pops, back up the running config, compare to the approved template, then manually roll back with a copy of the startup‑config.\n\nHave you hit a drift in production? Comment below. Save this tip for your next change cycle.\n\n#ConfigAlert #NetworkSecurity #Cisco #ChangeManagement #Automation",
+   "linkedin_caption": "Discover why an instant alarm is essential when a live configuration diverges from its template. Watch the step‑by‑step guide to detect drift, trigger alerts, create a backup, and remediate safely while respecting planned exceptions. How do you handle config drift in your network? #ConfigAlert #NetworkSecurity #Automation\n\n——— Türkçe ———\n\nCanlı bir konfigürasyon şablonundan sapma gösterdiğinde anlık alarmın neden kritik olduğunu keşfedin. Drift’i tespit etmek, alarm vermek, yedek almak ve planlı istisnaları bozmadan güvenli bir şekilde remediate etmek için adım adım kılavuzu izleyin. Ağınızda konfigürasyon sapmasını nasıl yönetiyorsunuz? #ConfigAlert #NetworkSecurity #Automation\n\n#ConfigAlert #NetworkSecurity #Automation",
+   "status": "yt_failed",
+   "hook": "Never auto‑fix a config drift without an alert first, it can break exceptions.",
+   "duration_seconds": 27.79,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 4 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIIKmsRm0w8ckLbjzgT38LqRu28IwUDAALrHgACudeRUNiEVowyKFhVPQQ",
+   "message_id": 2090
   }
  }
 }
