@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent Fiber Link Crashes: Enable Spanning-Tree UDLD on Every Port",
   "Config Drift Auto‑Fix Leads to Permission Chaos – Use Alert‑First Guard",
   "Stop using TFTP for backups – Switch to SFTP/SCP",
   "DHCP Snooping DB slows network? Set custom flash path & tune timeout",
@@ -100,7 +99,8 @@
   "Slow‑boot MAB devices get dropped? Fix reauth & inactivity timers",
   "Stop rogue switch loops: enable PortFast, BPDU Guard, recovery",
   "Aggressive storm-control kills IP camera streams – tune thresholds",
-  "Stop Config Pushes Outside Maintenance – Use Scheduled Windows"
+  "Stop Config Pushes Outside Maintenance – Use Scheduled Windows",
+  "Tune storm-control thresholds to stop VLAN lockouts"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11914,6 +11914,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIICWsQUVGUCkbqCx8xOXg7mJ2PzR0OAAKVIwACbh6BUKDtjcI-oY6wPQQ",
    "message_id": 2057
+  },
+  "2ca888fe": {
+   "title": "Tune storm-control thresholds to stop VLAN lockouts",
+   "description": "A mis-configured storm-control can freeze an entire VLAN. Learn how to set proper thresholds, use trap alerts first, and avoid cutting critical multicast traffic.\n\n#Shorts #stormcontrol #networking #cybersecurity #networkengineer #datacenter",
+   "tags": [
+    "stormcontrol",
+    "networking",
+    "cybersecurity",
+    "networkengineer",
+    "datacenter",
+    "Shorts"
+   ],
+   "instagram_caption": "Storm control set too low? That’s the quickest way to lock out a VLAN. Define broadcast, multicast, and unicast limits per port, decide if you trap or shut down the excess traffic, and start with alerts before you cut. A single loop or faulty NIC can flood the whole VLAN, so monitor storm patterns first and raise thresholds gradually—protect the network without starving critical multicast services. Which threshold adjustments have you had to make in production? #stormcontrol #networking #cybersecurity #networkengineer #datacenter",
+   "linkedin_caption": "A mis‑configured storm‑control can freeze an entire VLAN. In this short, I show how to tune storm‑control thresholds, enable trap alerts first, and keep critical multicast traffic flowing. How do you verify storm‑control settings in your VLANs?\n\n——— Türkçe ———\n\nYanlış yapılandırılmış storm‑control, bir VLAN’ı dondurabilir. Bu kısa videoda storm‑control eşiklerini nasıl ayarlayacağınızı, önce trap uyarılarını nasıl etkinleştireceğinizi ve kritik multicast trafiğini kesmeden nasıl koruyacağınızı gösteriyorum. VLAN’lerde storm‑control ayarlarını nasıl doğruluyorsunuz?\n\n#stormcontrol #networking #datacenter",
+   "status": "yt_failed",
+   "hook": "Never set storm-control thresholds too low on user ports, it can cripple your VLAN.",
+   "duration_seconds": 29.73,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 4 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIIDWsQ3by9B45izF1IC2BO1JGxMSW8AAIOIQACudeJUOQ7IT6vNRjmPQQ",
+   "message_id": 2061
   }
  }
 }
