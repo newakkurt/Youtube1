@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Unlabeled Racks Stall Recovery: Standardize TIA-606 Port IDs",
   "Eliminate Wi‑Fi handoff drops – enable 802.11r Fast BSS",
   "MAB Devices Stall? Set Reauth & Inactivity Timers Correctly",
   "VLAN Hopping on Trunks: Set Reserved Native VLAN & Blackhole",
@@ -100,7 +99,8 @@
   "Disable IPv6 globally to shrink attack surface",
   "Rollback Plan Missing? Implement Change Management Process",
   "Storage VLAN Drops Traffic – Enable Jumbo Frames (MTU 9000) End‑to‑End",
-  "Detect Config Drift, Alarm First, Then Remediate Safely"
+  "Detect Config Drift, Alarm First, Then Remediate Safely",
+  "Disable IP Directed Broadcast to Prevent Smurf DDoS"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12094,6 +12094,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIIKmsRm0w8ckLbjzgT38LqRu28IwUDAALrHgACudeRUNiEVowyKFhVPQQ",
    "message_id": 2090
+  },
+  "bac538f5": {
+   "title": "Disable IP Directed Broadcast to Prevent Smurf DDoS",
+   "description": "Leaving IP Directed Broadcast enabled lets attackers launch Smurf DDoS attacks through your network. Disable it globally on all switches to close that vector.\n\n#Shorts #disablebroadcast #networksecurity #cybersecurity #switches #ddos",
+   "tags": [
+    "disablebroadcast",
+    "networksecurity",
+    "cybersecurity",
+    "switches",
+    "ddos",
+    "Shorts"
+   ],
+   "instagram_caption": "Is your switch still broadcasting IPs? That could be your gateway to a Smurf DDoS.\n\nLeaving IP directed broadcast enabled on switches is a silent invitation for attackers to flood your network. The fix is simple: run no ip directed-broadcast on every switch.\n\nTurn it off now and close that vector before it’s too late.\n\nDid you disable it in your environment? Drop a comment.\n\n#networksecurity #switches #ddos #cybersecurity #disablebroadcast",
+   "linkedin_caption": "Leaving IP Directed Broadcast enabled lets attackers launch Smurf DDoS through your network. Disable it on all switches globally to close that vector in all network devices. How do you ensure this on your network?\n\n——— Türkçe ———\n\nIP Directed Broadcast etkin bırakmak, saldırganların Smurf DDoS saldırısı başlatmasına ve ağınızdan geçmesine izin verir. Tüm anahtarlar üzerinde küresel olarak devre dışı bırakın ve bu vektörü kapatın. Ağınızda bu konuda nasıl bir güvenlik önlemi alıyorsunuz?\n\n#networksecurity #cybersecurity #ddos",
+   "status": "yt_failed",
+   "hook": "Never leave IP Directed Broadcast enabled on your switches.",
+   "duration_seconds": 26.71,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 4 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIILmsRoq4QOpTRiaSLnGAIq0qsj5tnAAL9HgACudeRUELj32IspuHtPQQ",
+   "message_id": 2094
   }
  }
 }
