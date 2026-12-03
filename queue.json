@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop Telnet & HTTP, Secure SSH with Bastion‑Only ACL",
   "Switch SSH Exposed to User VLANs: Isolate with Mgmt VRF",
   "SNMPv2c community strings expose network – switch to SNMPv3 authPriv",
   "Unlabeled Racks Stall Recovery: Standardize TIA-606 Port IDs",
@@ -100,7 +99,8 @@
   "Tune storm-control thresholds to stop VLAN lockouts",
   "Auto‑Remediation Breaking Exceptions? Enable Config‑Diff Alarms First",
   "Broadcast Storm Cripples VLAN? Use Storm‑Control Thresholds and Err‑Disable",
-  "Disable IPv6 globally to shrink attack surface"
+  "Disable IPv6 globally to shrink attack surface",
+  "Rollback Plan Missing? Implement Change Management Process"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12034,6 +12034,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIIG2sRMga0_J4xFBRPV_pGnOXVq7EwAAJKIQACudeJUM0Kz3WT0LHGPQQ",
    "message_id": 2075
+  },
+  "a5f4a08e": {
+   "title": "Rollback Plan Missing? Implement Change Management Process",
+   "description": "Establish a solid change management process and never apply a critical configuration without a vetted rollback plan. Get approval first, document everything, and keep the network safe.\n\n#Shorts #ChangeManagement #NetworkEngineering #CyberSecurity #ITOps #ConfigManagement",
+   "tags": [
+    "ChangeManagement",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "ITOps",
+    "ConfigManagement",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever pushed a critical config and wondered where the rollback went? Create a Change Management ticket that includes a rollback script, get formal approval from the change board before applying the change, and always keep a tested rollback ready – it saves networks. Have you ever had to roll back a change in prod? Drop a comment! #ChangeManagement #CyberSecurity #NetworkEngineering #ITOps #ConfigManagement",
+   "linkedin_caption": "Rollback Plan Missing? Implement Change Management Process. Build a solid process, never apply critical configuration without vetted rollback plan. Get approval, document everything, keep the network safe. What do you think?\n\n——— Türkçe ———\n\nRollback Plan Missing? Implement Change Management Process. Güçlü bir süreç kurun, kritik configuration'ı yetkili bir rollback planı olmadan uygulamayın. Get approval, her şeyi document edin, ağınızı koruyun. Sizce ne düşünüyorsunuz?\n\n#ChangeManagement #NetworkEngineering #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Never push critical configs without an approved rollback plan.",
+   "duration_seconds": 18.66,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 4 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIIIWsRW8rqJdL87vmBXl3JYJZ4jgwEAAJtHgACudeRUJrNa7GlTTOgPQQ",
+   "message_id": 2081
   }
  }
 }
