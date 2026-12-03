@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop using TFTP for backups – Switch to SFTP/SCP",
   "DHCP Snooping DB slows network? Set custom flash path & tune timeout",
   "Stop Telnet & HTTP, Secure SSH with Bastion‑Only ACL",
   "Switch SSH Exposed to User VLANs: Isolate with Mgmt VRF",
@@ -100,7 +99,8 @@
   "Aggressive storm-control kills IP camera streams – tune thresholds",
   "Stop Config Pushes Outside Maintenance – Use Scheduled Windows",
   "Tune storm-control thresholds to stop VLAN lockouts",
-  "Auto‑Remediation Breaking Exceptions? Enable Config‑Diff Alarms First"
+  "Auto‑Remediation Breaking Exceptions? Enable Config‑Diff Alarms First",
+  "Broadcast Storm Cripples VLAN? Use Storm‑Control Thresholds and Err‑Disable"
  ],
  "items": {
   "dcdc2b1c": {
@@ -11974,6 +11974,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIIE2sRFiXCnJZWYpKF1OEQ7B3rpAUdAAIvIQACudeJUMHQSC1R9Ua7PQQ",
    "message_id": 2067
+  },
+  "df0510dd": {
+   "title": "Broadcast Storm Cripples VLAN? Use Storm‑Control Thresholds and Err‑Disable",
+   "description": "A broadcast storm from a loop or faulty NIC can take down an entire VLAN. Configure per‑port storm‑control with a 100 pps limit and set the action to trap or shutdown (which raises an err‑disable) to keep the network stable.\n\n#Shorts #StormControl #NetworkEngineering #Cisco #Security #Switches",
+   "tags": [
+    "StormControl",
+    "NetworkEngineering",
+    "Cisco",
+    "Security",
+    "Switches",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever had a VLAN go dark in a blink? A loop or faulty NIC can unleash a broadcast storm that takes the whole VLAN offline. The fix? Enable storm‑control on every user port with a 100 pps broadcast limit and set the action to trap or shutdown—shutdown triggers an err‑disable to protect the network. Have you configured this on your switches yet? Save and share if you find it useful! #StormControl #NetworkEngineering #Cisco #Security #Switches",
+   "linkedin_caption": "A broadcast storm can cripple your VLAN. Set per‑port storm‑control to 100 pps and use trap or shutdown to trigger err‑disable, keeping the network stable. Have you implemented storm‑control to guard your VLANs?\n\n——— Türkçe ———\n\nBir yayın fırtınası VLAN'ınızı çökertebilir. Port bazlı storm‑control'u 100 pps olarak ayarlayın ve trap veya shutdown ile err‑disable tetikleyin, ağınızı istikrarlı tutun. VLAN'larınızı korumak için storm‑control uyguladınız mı?\n\n#Shorts #StormControl #NetworkEngineering",
+   "status": "yt_failed",
+   "hook": "Never let a loop or bad NIC crash your VLAN.",
+   "duration_seconds": 27.91,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 4 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIIF2sRHSe1-PQbsXTIN8xFGyRzWxkKAAI0IQACudeJUJGeeEhgJ_POPQQ",
+   "message_id": 2071
   }
  }
 }
