@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "VLAN Hopping on Trunks: Set Reserved Native VLAN & Blackhole",
   "Remove SNMPv2c Communities and Lock Access with ACL – Secure 3K Devices",
   "Limit Unused VTY Lines to Block Brute‑Force Logins",
   "Control Plane Exposed on User VLANs? Split with Mgmt VRF",
@@ -100,7 +99,8 @@
   "Detect Config Drift, Alarm First, Then Remediate Safely",
   "Disable IP Directed Broadcast to Prevent Smurf DDoS",
   "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links",
-  "Defective NIC Choking Your VLAN: Configure Storm-Control Action"
+  "Defective NIC Choking Your VLAN: Configure Storm-Control Action",
+  "Switch Reload Drops Traffic? Persist DHCP Snooping Database"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12184,6 +12184,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIIOGsSMIvOiAty-OcUtEtqq39jDeQAA0QgAAK515FQyMpupSDSAV09BA",
    "message_id": 2104
+  },
+  "120ff9c6": {
+   "title": "Switch Reload Drops Traffic? Persist DHCP Snooping Database",
+   "description": "Rebooting a switch without saving the DHCP snooping database causes DAI and IP Source Guard to drop valid traffic. Learn how to configure database persistence and add static bindings for fixed endpoints.\n\n#Shorts #DHCPSnooping #NetworkEngineering #Cisco #CyberSecurity #Switching",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkEngineering",
+    "Cisco",
+    "CyberSecurity",
+    "Switching",
+    "Shorts"
+   ],
+   "instagram_caption": "Think your switch reboot is harmless? Think again.\nRebooting a switch without saving the DHCP snooping database wipes dynamic bindings, and DAI & IP Source Guard will start dropping legitimate traffic. Configure the snooping database agent to flash or TFTP and add static bindings for printers and PLCs before you reload. Did you hit this in production? Share your experience or save this for future reference.\n#DHCPSnooping #Switching #NetworkEngineering #Cisco #CyberSecurity",
+   "linkedin_caption": "Rebooting a switch can silently drop traffic if the DHCP snooping database isn’t persisted. Learn how to keep the database and set static bindings for fixed endpoints, protecting DAI and IP Source Guard. Any thoughts?\n\n——— Türkçe ———\n\nBir anahtar yeniden başlatıldığında, DHCP snooping veritabanı kaydedilmezse geçerli trafik DAI ve IP Source Guard tarafından düşürülür. Veritabanı kalıcılığı ve sabit uç noktalar için statik bağlamalar eklemekle nasıl koruyabileceğinizi öğrenin. Ne düşünüyorsunuz?\n\n#DHCPSnooping #NetworkEngineering #Cisco",
+   "status": "yt_failed",
+   "hook": "Never reboot switches without persisting your DHCP snooping binding database first.",
+   "duration_seconds": 36.67,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 3 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIIPGsSaHR_lw3tH6o53m91_n5PeP_PAAKNHwACudeZUPsYeYn2DiFePQQ",
+   "message_id": 2108
   }
  }
 }
