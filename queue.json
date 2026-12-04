@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Limit Unused VTY Lines to Block Brute‑Force Logins",
   "Control Plane Exposed on User VLANs? Split with Mgmt VRF",
   "VLAN Frozen by Broadcast Storms: Configure Storm-Control",
   "Prevent Multicast Drops: Baseline Access Port Storm-Control",
@@ -100,7 +99,8 @@
   "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links",
   "Defective NIC Choking Your VLAN: Configure Storm-Control Action",
   "Switch Reload Drops Traffic? Persist DHCP Snooping Database",
-  "Guest Wi‑Fi traffic sniffing? Enable client isolation now"
+  "Guest Wi‑Fi traffic sniffing? Enable client isolation now",
+  "Config Drift Detected? Trigger an Alarm Before Auto‑Fix"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12244,6 +12244,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIIQ2sSrUyzqaNojj83chWEIzrq8o_aAAIhIAACudeZUCRKr8A4yv6WPQQ",
    "message_id": 2115
+  },
+  "b608a907": {
+   "title": "Config Drift Detected? Trigger an Alarm Before Auto‑Fix",
+   "description": "Learn why you should raise an alarm before auto‑remediating live configuration drift. Follow a safe workflow: snapshot, compare to approved templates, and only auto‑fix with documented approval.\n\n#Shorts #ConfigAlert #NetworkSecurity #Automation #ChangeManagement #SysAdmin",
+   "tags": [
+    "ConfigAlert",
+    "NetworkSecurity",
+    "Automation",
+    "ChangeManagement",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop your switches from silently correcting themselves! Before you let automation fix live configs, set up config‑diff monitoring and fire a syslog alert on drift. Snap, compare, and only auto‑apply changes that have been approved and documented. Have you run into this in production? Drop a comment below! #NetworkSecurity #ConfigDrift #SysAdmin #ChangeManagement #Automation",
+   "linkedin_caption": "Configuration drift can slip by unnoticed. Before letting an auto‑fix run, raise an alarm, capture a snapshot, compare it to the approved template, and only proceed with documented approval. How would you handle this? #ConfigAlert #Automation #ChangeManagement\n\n——— Türkçe ———\n\nKonfigürasyon sapması fark edildiğinde hemen alarm verin. Önce bir snapshot alın, approved template ile karşılaştırın ve sadece documented approval ile auto‑fix yapın. Bunu nasıl ele alırsınız? #ConfigAlert #Automation #ChangeManagement\n\n#ConfigAlert #Automation #ChangeManagement",
+   "status": "yt_failed",
+   "hook": "Never auto‑fix live config changes without an alert.",
+   "duration_seconds": 22.73,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 3 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIISWsS1q-BOMMCxUe-yA7CkBcXdDFsAAJ0IAACudeZUCy3SMnAvRe2PQQ",
+   "message_id": 2121
   }
  }
 }
