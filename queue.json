@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Control Plane Exposed on User VLANs? Split with Mgmt VRF",
   "VLAN Frozen by Broadcast Storms: Configure Storm-Control",
   "Prevent Multicast Drops: Baseline Access Port Storm-Control",
   "Stop DHCP Rate‑Limit on Trusted Uplinks – Preserve IP Allocation",
@@ -100,7 +99,8 @@
   "Defective NIC Choking Your VLAN: Configure Storm-Control Action",
   "Switch Reload Drops Traffic? Persist DHCP Snooping Database",
   "Guest Wi‑Fi traffic sniffing? Enable client isolation now",
-  "Config Drift Detected? Trigger an Alarm Before Auto‑Fix"
+  "Config Drift Detected? Trigger an Alarm Before Auto‑Fix",
+  "Uplink Dropping DHCP Leases? Remove Trusted Rate Limits"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12274,6 +12274,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIISWsS1q-BOMMCxUe-yA7CkBcXdDFsAAJ0IAACudeZUCy3SMnAvRe2PQQ",
    "message_id": 2121
+  },
+  "d0525cd3": {
+   "title": "Uplink Dropping DHCP Leases? Remove Trusted Rate Limits",
+   "description": "Applying DHCP rate limits to trusted uplinks inadvertently drops valid lease offers and halts network addressing. Learn why rate limiting belongs exclusively on untrusted access ports.\n\n#Shorts #DHCPSnooping #NetworkEngineering #CiscoSwitch #NetworkSecurity #SysAdmin",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkEngineering",
+    "CiscoSwitch",
+    "NetworkSecurity",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Think your uplinks are safe from overload? Dropping DHCP leases when you rate limit trusted uplinks is a hidden pitfall. Keep uplinks unthrottled, apply limits only on untrusted access ports. Have you experienced DHCP drops because of rate limits on uplinks? Drop a comment below.\n\n#NetworkEngineering #DHCPSnooping #CiscoSwitch #NetworkSecurity #SysAdmin",
+   "linkedin_caption": "Applying DHCP rate limits to trusted uplinks inadvertently drops valid lease offers and halts network addressing. Learn why rate limiting belongs exclusively on untrusted access ports to avoid dropped DHCP leases. Have you encountered this issue?\n\n——— Türkçe ———\n\nTrusted uplink bağlantılarına DHCP rate limit uygulamak, geçerli lease offer paketlerini düşürerek network addressing sürecini durdurur. Rate limiting yaklaşımının neden yalnızca untrusted access portları üzerinde yer alması gerektiğini öğrenin. Bu sorunla daha önce karşılaştınız mı?\n\n#DHCPSnooping #NetworkEngineering #CiscoSwitch",
+   "status": "yt_failed",
+   "hook": "Never configure DHCP snooping rate limits on your trusted uplink ports.",
+   "duration_seconds": 28.8,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 3 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIIUWsTF1yD8C3Ia-5da0ZHpBVIsqguAAJHIgACcECYUH0e44PV5srBPQQ",
+   "message_id": 2129
   }
  }
 }
