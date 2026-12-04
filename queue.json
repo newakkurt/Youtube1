@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "MAB Devices Stall? Set Reauth & Inactivity Timers Correctly",
   "VLAN Hopping on Trunks: Set Reserved Native VLAN & Blackhole",
   "Remove SNMPv2c Communities and Lock Access with ACL – Secure 3K Devices",
   "Limit Unused VTY Lines to Block Brute‑Force Logins",
@@ -100,7 +99,8 @@
   "Storage VLAN Drops Traffic – Enable Jumbo Frames (MTU 9000) End‑to‑End",
   "Detect Config Drift, Alarm First, Then Remediate Safely",
   "Disable IP Directed Broadcast to Prevent Smurf DDoS",
-  "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links"
+  "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links",
+  "Defective NIC Choking Your VLAN: Configure Storm-Control Action"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12154,6 +12154,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIINGsRy2c2g1o9MkMGBxp7GZN49eyYAAKTHwACudeRUNppEOXexItDPQQ",
    "message_id": 2100
+  },
+  "63216982": {
+   "title": "Defective NIC Choking Your VLAN: Configure Storm-Control Action",
+   "description": "Unchecked broadcast storms from looping cables or malfunctioning NICs can paralyze an entire broadcast domain. Configure storm-control thresholds on edge ports with trap or shutdown actions to safeguard VLAN availability.\n\n#Shorts #stormcontrol #networking #cisco #networkengineer #cybersecurity",
+   "tags": [
+    "stormcontrol",
+    "networking",
+    "cisco",
+    "networkengineer",
+    "cybersecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Stuck in a broadcast storm? One defective NIC can flood a VLAN and freeze the whole network. \n\nDon’t leave your access ports unprotected—configure storm‑control broadcast thresholds on edge switches and set an action such as trap or shutdown. This stops a rogue loop or faulty NIC from paralyzing the fabric before it spreads.\n\nWhich storm‑control action have you deployed in production? Share below or save to refer next time!",
+   "linkedin_caption": "Unchecked broadcast storms from looping cables or a faulty NIC can cripple an entire broadcast domain. By setting storm‑control thresholds on edge ports and choosing trap or shutdown actions, you protect VLAN availability. How do you handle storm‑control in your VLANs?\n\n——— Türkçe ———\n\nLoop kabloları veya arızalı bir NIC nedeniyle kontrolsüz broadcast storm'lar tüm broadcast domain'ini felç edebilir. Edge portlarda storm‑control eşiklerini trap ya da shutdown eylemiyle ayarlayarak VLAN kullanılabilirliğini korursunuz. VLAN'larınızda storm‑control'ü nasıl yönetiyorsunuz?\n\n#stormcontrol #networking #cisco",
+   "status": "yt_failed",
+   "hook": "Never leave access interfaces unprotected against rogue loops and faulty network cards.",
+   "duration_seconds": 25.71,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 3 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIIOGsSMIvOiAty-OcUtEtqq39jDeQAA0QgAAK515FQyMpupSDSAV09BA",
+   "message_id": 2104
   }
  }
 }
