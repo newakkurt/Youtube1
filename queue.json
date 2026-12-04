@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "VLAN Frozen by Broadcast Storms: Configure Storm-Control",
   "Prevent Multicast Drops: Baseline Access Port Storm-Control",
   "Stop DHCP Rate‑Limit on Trusted Uplinks – Preserve IP Allocation",
   "Stop Unused Switch Ports Backdoor Risk – Blackhole VLAN & Shutdown",
@@ -100,7 +99,8 @@
   "Switch Reload Drops Traffic? Persist DHCP Snooping Database",
   "Guest Wi‑Fi traffic sniffing? Enable client isolation now",
   "Config Drift Detected? Trigger an Alarm Before Auto‑Fix",
-  "Uplink Dropping DHCP Leases? Remove Trusted Rate Limits"
+  "Uplink Dropping DHCP Leases? Remove Trusted Rate Limits",
+  "Isolating Guest vs Quarantine VLANs: Fix Overlaps & 802.1X"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12304,6 +12304,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIIUWsTF1yD8C3Ia-5da0ZHpBVIsqguAAJHIgACcECYUH0e44PV5srBPQQ",
    "message_id": 2129
+  },
+  "3aac5cbc": {
+   "title": "Isolating Guest vs Quarantine VLANs: Fix Overlaps & 802.1X",
+   "description": "Learn how to properly assign unique VLAN IDs, block inter‑VLAN traffic with ACLs, and configure 802.1X on both switch and authentication server. This ensures complete isolation of Guest and Quarantine VLANs.\n\n#Shorts #VLANIsolation #NetworkSecurity #CyberSecurity #SwitchConfiguration #8021X",
+   "tags": [
+    "VLANIsolation",
+    "NetworkSecurity",
+    "CyberSecurity",
+    "SwitchConfiguration",
+    "8021X",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever mixed Guest and Quarantine VLANs? That’s a security blind spot. Stop mixing them—your network’s safety depends on it. Assign each dynamic VLAN a unique ID, never reuse ranges, and block inter‑VLAN traffic with ACLs, e.g., deny ip GuestID any. Apply 802.1X on both switch and auth server, using separate policies. Have you hit this in production? #VLANIsolation #8021X #NetworkSecurity #SwitchConfiguration #CyberSecurity",
+   "linkedin_caption": "Isolating Guest vs Quarantine VLANs: Fix Overlaps & 802.1X. Learn how to assign unique VLAN IDs, block inter‑VLAN traffic with ACLs, and configure 802.1X on both switch and authentication server for complete isolation. Ready to secure your VLANs? #VLANIsolation #NetworkSecurity #CyberSecurity\n\n——— Türkçe ———\n\nGuest vs Quarantine VLAN'ları izole etmek: Overlap'ları düzeltin & 802.1X. Benzersiz VLAN ID'leri atayın, ACL'lerle inter‑VLAN trafiğini engelleyin ve hem switch hem de kimlik doğrulama sunucusunda 802.1X yapılandırın. Tam izole VLAN için. VLAN güvenliğinizi sağlamaya hazır mısınız? #VLANIsolation #NetworkSecurity #CyberSecurity\n\n#VLANIsolation #NetworkSecurity #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Stop mixing Guest and Quarantine VLANs—your network's safety depends on it.",
+   "duration_seconds": 23.87,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 3 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIIV2sTOWcAAZfcprOpXAfEONq2tEM__gACnyIAAnBAmFDshLm0FbUAAek9BA",
+   "message_id": 2135
   }
  }
 }
