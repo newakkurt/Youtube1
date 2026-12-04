@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Remove SNMPv2c Communities and Lock Access with ACL – Secure 3K Devices",
   "Limit Unused VTY Lines to Block Brute‑Force Logins",
   "Control Plane Exposed on User VLANs? Split with Mgmt VRF",
   "VLAN Frozen by Broadcast Storms: Configure Storm-Control",
@@ -100,7 +99,8 @@
   "Disable IP Directed Broadcast to Prevent Smurf DDoS",
   "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links",
   "Defective NIC Choking Your VLAN: Configure Storm-Control Action",
-  "Switch Reload Drops Traffic? Persist DHCP Snooping Database"
+  "Switch Reload Drops Traffic? Persist DHCP Snooping Database",
+  "Guest Wi‑Fi traffic sniffing? Enable client isolation now"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12214,6 +12214,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIIPGsSaHR_lw3tH6o53m91_n5PeP_PAAKNHwACudeZUPsYeYn2DiFePQQ",
    "message_id": 2108
+  },
+  "5f1bba3b": {
+   "title": "Guest Wi‑Fi traffic sniffing? Enable client isolation now",
+   "description": "Guest Wi‑Fi networks can become eavesdropping hotspots if client traffic isn’t isolated. Enable client isolation to lock down each user’s connection and protect your wireless environment.\n\n#Shorts #GuestWifiIsolation #NetworkSecurity #WiFi #Cybersecurity #NetworkEngineering",
+   "tags": [
+    "GuestWifiIsolation",
+    "NetworkSecurity",
+    "WiFi",
+    "Cybersecurity",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop your guests from snooping each other’s traffic in under a minute.\nGuest Wi‑Fi networks can become eavesdropping hotspots if client traffic isn’t isolated. Enable client isolation to lock down each user’s connection and protect your wireless environment.\nApply the CLI: wifi‑ap guest‑ssid isolation enable and save.\nHave you enabled client isolation on your guest SSID? Share your experience below.\n#GuestWifiIsolation #NetworkSecurity #WiFi #Cybersecurity #NetworkEngineering",
+   "linkedin_caption": "Guest Wi‑Fi traffic sniffing is a real risk when client traffic isn’t isolated. By enabling client isolation you lock each user’s connection, preventing eavesdropping and strengthening your wireless security posture. How are you securing guest Wi‑Fi in your organization?\n\n——— Türkçe ———\n\nGuest Wi‑Fi trafiği izinsiz dinlenebilir, özellikle istemci trafiği izole edilmezse. Client isolation'ı etkinleştirerek her kullanıcının bağlantısını kilitleyebilir, dinlemeleri önleyebilir ve kablosuz ortamınızı güvenli hâle getirebilirsiniz. Kuruluşunuzda misafir Wi‑Fi güvenliğini nasıl sağlıyorsunuz?\n\n#GuestWifiIsolation #NetworkSecurity #Cybersecurity",
+   "status": "yt_failed",
+   "hook": "Stop letting guest Wi‑Fi users sniff each other's traffic.",
+   "duration_seconds": 20.93,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 3 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIIQ2sSrUyzqaNojj83chWEIzrq8o_aAAIhIAACudeZUCRKr8A4yv6WPQQ",
+   "message_id": 2115
   }
  }
 }
