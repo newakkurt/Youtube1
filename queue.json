@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent Multicast Drops: Baseline Access Port Storm-Control",
   "Stop DHCP Rate‑Limit on Trusted Uplinks – Preserve IP Allocation",
   "Stop Unused Switch Ports Backdoor Risk – Blackhole VLAN & Shutdown",
   "Unauthenticated First-Hop Redundancy? Add MD5 Auth to HSRP, VRRP, GLBP",
@@ -100,7 +99,8 @@
   "Guest Wi‑Fi traffic sniffing? Enable client isolation now",
   "Config Drift Detected? Trigger an Alarm Before Auto‑Fix",
   "Uplink Dropping DHCP Leases? Remove Trusted Rate Limits",
-  "Isolating Guest vs Quarantine VLANs: Fix Overlaps & 802.1X"
+  "Isolating Guest vs Quarantine VLANs: Fix Overlaps & 802.1X",
+  "Never embed credentials in code – use env vars or vault"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12334,6 +12334,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIIV2sTOWcAAZfcprOpXAfEONq2tEM__gACnyIAAnBAmFDshLm0FbUAAek9BA",
    "message_id": 2135
+  },
+  "3e2aa9a2": {
+   "title": "Never embed credentials in code – use env vars or vault",
+   "description": "Hard‑coding secrets invites immediate compromise. Use environment variables with proper error handling or dedicated vault tools to keep credentials safe.\n\n#Shorts #SecureAutomation #NetworkSecurity #Python #DevOps #SecretsManagement",
+   "tags": [
+    "SecureAutomation",
+    "NetworkSecurity",
+    "Python",
+    "DevOps",
+    "SecretsManagement",
+    "Shorts"
+   ],
+   "instagram_caption": "Never embed credentials in code – keep secrets out of your scripts! Hard‑coding usernames and passwords in Python automation invites instant compromise. Use os.getenv with defaults or raise errors to catch missing values before a crash, and encrypt secrets with Ansible Vault or pull them from HashiCorp Vault at runtime. Which method have you used in production? Drop a comment or save this for next time. #SecureAutomation #NetworkSecurity #Python #DevOps #SecretsManagement",
+   "linkedin_caption": "Never embed credentials in code – use env vars or vault. Hard‑coding secrets invites immediate compromise. Use environment variables with proper error handling or dedicated vault tools to keep credentials safe. Engineers, do you follow these best practices?\n\n——— Türkçe ———\n\nKodda kimlik bilgilerini gömmek yerine env vars veya vault kullanın. Hard‑coding gizli bilgileri anında tehlikeye atar. Ortam değişkenlerini uygun hata yönetimiyle veya özel vault araçlarıyla kullanarak kimlik bilgilerini güvenli tutun. Mühendisler, bu en iyi uygulamaları benimsiyor musunuz?\n\n#SecureAutomation #SecretsManagement #NetworkSecurity",
+   "status": "yt_failed",
+   "hook": "Never hard‑code usernames and passwords in your Python automation scripts.",
+   "duration_seconds": 26.12,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 2 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIIW2sTaLwXxsW5yLEWW5rbv2KyWMbXAAKvIgACcECYULVcN-C3HN4lPQQ",
+   "message_id": 2139
   }
  }
 }
