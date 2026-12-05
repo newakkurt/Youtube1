@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Unauthenticated First-Hop Redundancy? Add MD5 Auth to HSRP, VRRP, GLBP",
   "Never Lose DHCP Snooping Bindings – Export to TFTP Before Reload",
   "Routing Leaks on Access Ports: Fix with Passive Interface",
   "Avoid BPDU Filter Mistakes on Access Ports – Preserve Loop Protection",
@@ -100,7 +99,8 @@
   "Isolating Guest vs Quarantine VLANs: Fix Overlaps & 802.1X",
   "Never embed credentials in code – use env vars or vault",
   "Automation Breaking VLANs? Enforce Strict VLAN Naming",
-  "Spine CPU spikes? Set SNMP & Netmiko threshold alerts now"
+  "Spine CPU spikes? Set SNMP & Netmiko threshold alerts now",
+  "Switch Web GUI Attack Risks: Disable HTTP Server and Enforce SSH"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12424,6 +12424,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIIZWsTuLhCOg9Y-RFYm1rmPTjLEH_9AALSIgACcECYULMPtQABq_p8hT0E",
    "message_id": 2149
+  },
+  "b5999b42": {
+   "title": "Switch Web GUI Attack Risks: Disable HTTP Server and Enforce SSH",
+   "description": "Running web-based HTTP or HTTPS interfaces on production switches exposes your control plane to avoidable vulnerabilities. Lock down your switch management plane by verifying SSH access and disabling the HTTP server completely.\n\n#Shorts #SwitchSecurity #NetworkEngineering #Cisco #CyberSecurity #SysAdmin",
+   "tags": [
+    "SwitchSecurity",
+    "NetworkEngineering",
+    "Cisco",
+    "CyberSecurity",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Web GUIs on switches = an open door to attackers. First, verify SSH works, then issue no ip http server and no ip http secure-server. The CLI over SSH keeps the management plane hardened while the web GUI adds needless attack surface. Double‑check SSH before disabling the web server to avoid admin lockout. Have you disabled HTTP on your production switches? Comment below or save & share to help others lock down their control planes. #SwitchSecurity #NetworkEngineering #Cisco #CyberSecurity #SysAdmin",
+   "linkedin_caption": "Running web-based HTTP or HTTPS interfaces on production switches exposes your control plane to avoidable vulnerabilities. Lock down your switch management plane by verifying SSH access and disabling the HTTP server completely. Have you disabled HTTP on your production switches?\n\n——— Türkçe ———\n\nProduction switch'lerde web tabanlı HTTP veya HTTPS arayüzleri çalıştırmak, control plane'inizi önlenebilir açıklara maruz bırakır. SSH erişimini doğrulayarak ve HTTP server'ı tamamen kapatıp switch management plane'inizi güvenceye alın. Production switch'lerinizde HTTP'yi devre dışı bıraktınız mı?\n\n#SwitchSecurity #NetworkEngineering #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Stop leaving web management interfaces enabled on enterprise switches.",
+   "duration_seconds": 30.13,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 412 Client Error: Precondition Failed for url: https://litte | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 2 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIIaWsT11yYF4V5ffzvFnibSJz_qoXPAAIBIwACcECYUBl2NzLNn48cPQQ",
+   "message_id": 2153
   }
  }
 }
