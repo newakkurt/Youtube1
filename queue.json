@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Never Lose DHCP Snooping Bindings – Export to TFTP Before Reload",
   "Routing Leaks on Access Ports: Fix with Passive Interface",
   "Avoid BPDU Filter Mistakes on Access Ports – Preserve Loop Protection",
   "HA heartbeat causing failover issues? Isolate on dedicated ports",
@@ -100,7 +99,8 @@
   "Never embed credentials in code – use env vars or vault",
   "Automation Breaking VLANs? Enforce Strict VLAN Naming",
   "Spine CPU spikes? Set SNMP & Netmiko threshold alerts now",
-  "Switch Web GUI Attack Risks: Disable HTTP Server and Enforce SSH"
+  "Switch Web GUI Attack Risks: Disable HTTP Server and Enforce SSH",
+  "VTY Brute-Force Risk: Restrict Unused Lines and Block Logins"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12454,6 +12454,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIIaWsT11yYF4V5ffzvFnibSJz_qoXPAAIBIwACcECYUBl2NzLNn48cPQQ",
    "message_id": 2153
+  },
+  "afef55d6": {
+   "title": "VTY Brute-Force Risk: Restrict Unused Lines and Block Logins",
+   "description": "Unused Cisco VTY lines expose management planes to simultaneous brute-force credential stuffing attacks. Enforce SSH on active lines and disable the rest to lock down remote access.\n\n#Shorts #VTYHardening #NetworkSecurity #CiscoIOS #CyberSecurity #NetworkEngineering",
+   "tags": [
+    "VTYHardening",
+    "NetworkSecurity",
+    "CiscoIOS",
+    "CyberSecurity",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Think those unused VTY ports are harmless? Leaving them open turns your switches into a playground for brute‑force credential stuffing attacks.\n\nThe fix is simple: lock down active lines to SSH only and disable the rest with ACLs or ‘transport input none’. Never let unused VTY ports listen – it eliminates parallel login exploits.\n\nHave you disabled unused VTY lines in your gear? Drop a comment and let’s share tips!",
+   "linkedin_caption": "Unused Cisco VTY lines leave the management plane vulnerable to brute‑force credential stuffing. By enforcing SSH on the active lines and disabling the unused ones, you can lock down remote access and reduce risk. How do you protect your VTY lines?\n\n——— Türkçe ———\n\nKullanılmayan Cisco VTY hatları, yönetim katmanını brute‑force kimlik bilgisi doldurma saldırılarına karşı savunmasız bırakıyor. Aktif hatlarda SSH zorunlu kılarak ve kullanılmayanları devre dışı bırakarak uzaktan erişimi kilitleyebilir ve riski azaltabilirsiniz. VTY hatlarınızı nasıl koruyorsunuz?\n\n#VTYHardening #NetworkSecurity #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Leaving open VTY lines invites massive concurrent brute-force attacks on switches.",
+   "duration_seconds": 29.55,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> tmpfiles: video değil (text/html; charset=utf-8) | litterbox: yükleme hatası 412 Client Error: Precondition Failed for url: https://litte | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', Timeo"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 2 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIIbmsT_xRY8GJ1ekrPe-lA2VXSorDuAAJFIQACcECgUJ_jSPkoJB5TPQQ",
+   "message_id": 2158
   }
  }
 }
