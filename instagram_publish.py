@@ -128,7 +128,20 @@ def _host_catbox(path: str) -> str:
     return r.text.strip()
 
 
-HOSTS = (_host_litterbox, _host_uguu, _host_0x0, _host_catbox)
+def _host_tmpfiles(path: str) -> str:
+    with open(path, "rb") as f:
+        r = requests.post(
+            "https://tmpfiles.org/api/v1/upload",
+            files={"file": (os.path.basename(path), f, "video/mp4")},
+            headers={"User-Agent": UA}, timeout=300,
+        )
+    r.raise_for_status()
+    page = r.json()["data"]["url"]
+    # API sayfa linki döndürür; doğrudan indirme linki /dl/ altındadır.
+    return re.sub(r"^https?://tmpfiles\.org/(?:dl/)?", "https://tmpfiles.org/dl/", page)
+
+
+HOSTS = (_host_tmpfiles, _host_litterbox, _host_uguu, _host_0x0, _host_catbox)
 
 
 def _is_direct_mp4(url: str) -> str:
