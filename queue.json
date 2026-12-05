@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Avoid BPDU Filter Mistakes on Access Ports – Preserve Loop Protection",
   "HA heartbeat causing failover issues? Isolate on dedicated ports",
   "Rogue DHCP Offers? Secure Uplink Ports with DHCP Snooping Trust",
   "Loop Guard & UDLD: Prevent Trunk Failures",
@@ -100,7 +99,8 @@
   "Spine CPU spikes? Set SNMP & Netmiko threshold alerts now",
   "Switch Web GUI Attack Risks: Disable HTTP Server and Enforce SSH",
   "VTY Brute-Force Risk: Restrict Unused Lines and Block Logins",
-  "Avoid CPU overload: Limit Syslog to critical levels"
+  "Avoid CPU overload: Limit Syslog to critical levels",
+  "Fix Root Bridge Election: Manually Set STP Priority Low"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12515,6 +12515,37 @@
    "ig_id": "18056906435813847",
    "file_id": "BAACAgQAAxkDAAIIdWsUMZAIbDWBrPTeEenVRxSyfYoNAAKSIQACcECgUEgAAvSjdv_ePQQ",
    "message_id": 2165
+  },
+  "d39d3fbf": {
+   "title": "Fix Root Bridge Election: Manually Set STP Priority Low",
+   "description": "Letting STP choose a root bridge at random can cause loops and sub‑optimal paths. Manually assign the lowest priority to your spine switches so the network always converges on the intended root.\n\n#Shorts #STPpriority #NetworkEngineering #Switches #SpanningTree #BestPractices",
+   "tags": [
+    "STPpriority",
+    "NetworkEngineering",
+    "Switches",
+    "SpanningTree",
+    "BestPractices",
+    "Shorts"
+   ],
+   "instagram_caption": "Random STP root picks can turn your spine into a spaghetti maze. Instead, pin the lowest priority on your spine switches and let the network always converge on the bridge you choose. Have you enforced a fixed STP root in your environment? Tell me below! #STPpriority #NetworkEngineering #SpanningTree #BestPractices #Switches",
+   "linkedin_caption": "Letting STP pick a root bridge at random can lead to loops and sub‑optimal paths. By manually setting the lowest priority on your spine switches, you guarantee the network converges on the intended root every time. How do you handle root bridge selection?\n\n——— Türkçe ———\n\nSTP'nin kök köprüyü rastgele seçmesine izin vermek döngülere ve alt‑optimum yollarına yol açabilir. Omurga anahtarlarınızda en düşük önceliği manuel olarak ayarlayarak ağın her zaman istediğiniz köke yönelmesini sağlarsınız. Kök köprü seçimini nasıl yönetiyorsunuz?\n\n#STPpriority #NetworkEngineering #BestPractices",
+   "status": "yt_failed",
+   "hook": "Never let STP pick a random root bridge.",
+   "duration_seconds": 25.01,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18069310898519347"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 2 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18069310898519347",
+   "file_id": "BAACAgQAAxkDAAIIeWsURDiuvEFsjwABdZGXYPMw6v2LTAACrCEAAnBAoFDpNp-yy4hLaj0E",
+   "message_id": 2169
   }
  }
 }
