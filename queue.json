@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop Unused Switch Ports Backdoor Risk – Blackhole VLAN & Shutdown",
   "Unauthenticated First-Hop Redundancy? Add MD5 Auth to HSRP, VRRP, GLBP",
   "Never Lose DHCP Snooping Bindings – Export to TFTP Before Reload",
   "Routing Leaks on Access Ports: Fix with Passive Interface",
@@ -100,7 +99,8 @@
   "Uplink Dropping DHCP Leases? Remove Trusted Rate Limits",
   "Isolating Guest vs Quarantine VLANs: Fix Overlaps & 802.1X",
   "Never embed credentials in code – use env vars or vault",
-  "Automation Breaking VLANs? Enforce Strict VLAN Naming"
+  "Automation Breaking VLANs? Enforce Strict VLAN Naming",
+  "Spine CPU spikes? Set SNMP & Netmiko threshold alerts now"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12394,6 +12394,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIIX2sTgUVZBYOXLlviPfWvKhLHWEFaAAKxIgACcECYUEHU6qwRZ4X7PQQ",
    "message_id": 2143
+  },
+  "7d1d3d14": {
+   "title": "Spine CPU spikes? Set SNMP & Netmiko threshold alerts now",
+   "description": "Learn how to build SNMP and Netmiko based alerts for CPU and memory on critical spine devices. Proactively catch resource spikes before they impact your network.\n\n#Shorts #SpineAlert #NetworkEngineering #SNMP #Automation #Monitoring",
+   "tags": [
+    "SpineAlert",
+    "NetworkEngineering",
+    "SNMP",
+    "Automation",
+    "Monitoring",
+    "Shorts"
+   ],
+   "instagram_caption": "Spine CPU spikes silently crippling traffic? Don’t ignore them. Set SNMP CPU threshold alerts on your spine switches—or script Netmiko to push memory usage alarms via API. Always define both CPU and memory thresholds to trigger proactive remediation. Which of these have you hit in production? Tell me in the comments. #SpineAlert #NetworkEngineering #SNMP #Automation #Monitoring",
+   "linkedin_caption": "Spine CPU spikes? Set SNMP & Netmiko threshold alerts now. Learn how to build SNMP and Netmiko based alerts for CPU and memory on critical spine devices. Proactively catch resource spikes before they impact your network. Are you ready to set proactive alerts?\n\n——— Türkçe ———\n\nSpine CPU spikes? Set SNMP & Netmiko threshold alerts now. Learn how to build SNMP and Netmiko based alerts for CPU and memory on critical spine devices. Proactively catch resource spikes before they impact your network. Proaktif uyarıları ayarlamaya hazır mısınız?\n\n#SpineAlert #NetworkEngineering #SNMP",
+   "status": "yt_failed",
+   "hook": "Never ignore spine CPU spikes— they silently cripple traffic.",
+   "duration_seconds": 21.29,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 412 Client Error: Precondition Failed for url: https://litte | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 2 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIIZWsTuLhCOg9Y-RFYm1rmPTjLEH_9AALSIgACcECYULMPtQABq_p8hT0E",
+   "message_id": 2149
   }
  }
 }
