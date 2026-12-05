@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Rogue DHCP Offers? Secure Uplink Ports with DHCP Snooping Trust",
   "Loop Guard & UDLD: Prevent Trunk Failures",
   "Inter‑VLAN Any‑Any Rules Leak Traffic – Switch to Port‑Based ACLs",
   "Config Drift Alert First, Not Auto-Fix: Preserve Planned Exceptions",
@@ -100,7 +99,8 @@
   "VTY Brute-Force Risk: Restrict Unused Lines and Block Logins",
   "Avoid CPU overload: Limit Syslog to critical levels",
   "Fix Root Bridge Election: Manually Set STP Priority Low",
-  "Prevent VLAN blackout: Set storm‑control broadcast level & shutdown"
+  "Prevent VLAN blackout: Set storm‑control broadcast level & shutdown",
+  "SSL VPN Inactivity Risks: Enforce Strict Idle Timeouts"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12577,6 +12577,37 @@
    "ig_id": "18119865962034330",
    "file_id": "BAACAgQAAxkDAAIIf2sUYBwbIxFAA1n6s1NHiQzq1r4cAALcIQACcECgUC7tts3CKioOPQQ",
    "message_id": 2175
+  },
+  "81cd86da": {
+   "title": "SSL VPN Inactivity Risks: Enforce Strict Idle Timeouts",
+   "description": "Leaving default idle timeout settings on SSL VPN profiles risks exposing your internal network to unauthorized intruders through abandoned sessions. Configure strict inactivity timers across all client profiles to automatically terminate dormant tunnels.\n\n#Shorts #SSLVPN #NetworkSecurity #CyberSecurity #Firewall #SysAdmin",
+   "tags": [
+    "SSLVPN",
+    "NetworkSecurity",
+    "CyberSecurity",
+    "Firewall",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Is your SSL VPN leaving idle sessions wide open? \n\nDefault idle timeouts let attackers hijack unattended tunnels. Set aggressive idle values and enforce re‑auth on every dormant session to close the door fast. \n\nWhich of these have you hit in production? Tell me in the comments.\n\n#SSLVPN #NetworkSecurity #CyberSecurity #SysAdmin #Firewall",
+   "linkedin_caption": "Leaving default idle timeout settings on SSL VPN profiles can leave your internal network vulnerable to unauthorized access through abandoned sessions. Enforce strict inactivity timers on every client profile to close dormant tunnels automatically. How do you handle idle timeouts in your environment?\n\n——— Türkçe ———\n\nSSL VPN profillerinde varsayılan boşta kalma süresi ayarlarını bırakmak, terk edilmiş oturumlar aracılığıyla yetkisiz erişim riskini artırır. Tüm istemci profillerinde sıkı inaktivite zamanlayıcıları uygulayarak boşta kalan tünelleri otomatik olarak kapatın. Ortamınızda boşta kalma süresi ayarlarını nasıl yönetiyorsunuz?\n\n#SSLVPN #NetworkSecurity #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Never leave default idle timeouts active on your SSL VPN profiles.",
+   "duration_seconds": 26.0,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18114685502232260"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 2 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18114685502232260",
+   "file_id": "BAACAgQAAxkDAAIIg2sUiVdA0s6sbkXfAlGYqXsDmXUnAAI5IgACcECgUPVPvDs4lyL_PQQ",
+   "message_id": 2179
   }
  }
 }
