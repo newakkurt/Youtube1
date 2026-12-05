@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop DHCP Rate‑Limit on Trusted Uplinks – Preserve IP Allocation",
   "Stop Unused Switch Ports Backdoor Risk – Blackhole VLAN & Shutdown",
   "Unauthenticated First-Hop Redundancy? Add MD5 Auth to HSRP, VRRP, GLBP",
   "Never Lose DHCP Snooping Bindings – Export to TFTP Before Reload",
@@ -100,7 +99,8 @@
   "Config Drift Detected? Trigger an Alarm Before Auto‑Fix",
   "Uplink Dropping DHCP Leases? Remove Trusted Rate Limits",
   "Isolating Guest vs Quarantine VLANs: Fix Overlaps & 802.1X",
-  "Never embed credentials in code – use env vars or vault"
+  "Never embed credentials in code – use env vars or vault",
+  "Automation Breaking VLANs? Enforce Strict VLAN Naming"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12364,6 +12364,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIIW2sTaLwXxsW5yLEWW5rbv2KyWMbXAAKvIgACcECYULVcN-C3HN4lPQQ",
    "message_id": 2139
+  },
+  "667e05d8": {
+   "title": "Automation Breaking VLANs? Enforce Strict VLAN Naming",
+   "description": "Inconsistent VLAN labels can cause automation scripts to push configuration changes to the wrong VLAN IDs. Standardize every VLAN name with its ID and role to protect your network pipelines.\n\n#Shorts #VLANAutomation #NetworkAutomation #Cisco #NetworkEngineering #NetOps",
+   "tags": [
+    "VLANAutomation",
+    "NetworkAutomation",
+    "Cisco",
+    "NetworkEngineering",
+    "NetOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Random VLAN names are silently sabotaging your automation. Unstandardized VLAN descriptions confuse regex and push configs to the wrong broadcast domains. Prefix every VLAN name with its ID and role—10-DATA, 20-VOICE, 30-MGMT—to keep automated pipelines safe from costly outages. Which of these have you hit in production? Tell me in the comments. #VLANAutomation #NetworkAutomation #Cisco #NetOps",
+   "linkedin_caption": "Don’t let inconsistent VLAN labels break your automation. Enforce strict naming by pairing VLAN ID and role to safeguard your network pipelines. Ready to standardize your VLAN naming?\n\n——— Türkçe ———\n\nOtomasyon, tutarsız VLAN etiketleriyle mi bozuluyor? VLAN adlarını ID ve role göre zorunlu kitlek, ağ boru hattınızı koruyun. VLAN adlandırmanızı standardize etmeye hazırsınız mı?\n\n#VLANAutomation #NetworkEngineering #NetOps",
+   "status": "yt_failed",
+   "hook": "Stop using random VLAN names across your switches before running automation scripts.",
+   "duration_seconds": 28.63,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "Hiçbir host uygun değil -> litterbox: yükleme hatası 500 Server Error: Internal Server Error for url: https://lit | uguu: yükleme hatası HTTPSConnectionPool(host='uguu.se', port=443): Max retries e | 0x0: yükleme hatası ('Connection aborted.', TimeoutError('The write operation ti | catbox: yükleme h"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 2 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAIIX2sTgUVZBYOXLlviPfWvKhLHWEFaAAKxIgACcECYUEHU6qwRZ4X7PQQ",
+   "message_id": 2143
   }
  }
 }
