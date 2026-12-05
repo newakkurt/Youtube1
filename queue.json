@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Routing Leaks on Access Ports: Fix with Passive Interface",
   "Avoid BPDU Filter Mistakes on Access Ports – Preserve Loop Protection",
   "HA heartbeat causing failover issues? Isolate on dedicated ports",
   "Rogue DHCP Offers? Secure Uplink Ports with DHCP Snooping Trust",
@@ -100,7 +99,8 @@
   "Automation Breaking VLANs? Enforce Strict VLAN Naming",
   "Spine CPU spikes? Set SNMP & Netmiko threshold alerts now",
   "Switch Web GUI Attack Risks: Disable HTTP Server and Enforce SSH",
-  "VTY Brute-Force Risk: Restrict Unused Lines and Block Logins"
+  "VTY Brute-Force Risk: Restrict Unused Lines and Block Logins",
+  "Avoid CPU overload: Limit Syslog to critical levels"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12484,6 +12484,37 @@
    },
    "file_id": "BAACAgQAAxkDAAIIbmsT_xRY8GJ1ekrPe-lA2VXSorDuAAJFIQACcECgUJ_jSPkoJB5TPQQ",
    "message_id": 2158
+  },
+  "9e6492f6": {
+   "title": "Avoid CPU overload: Limit Syslog to critical levels",
+   "description": "Too many debug logs can max out CPU and fill your syslog server. Learn how to set severity levels to critical only and keep your network healthy.\n\n#Shorts #SyslogOptimization #NetworkEngineering #CyberSecurity #Syslog #ITOps",
+   "tags": [
+    "SyslogOptimization",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "Syslog",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "CPU spikes from debug logs? Keep it low‑volume by sending only critical alerts to syslog. On IOS set logging trap critical and logging buffered critical. Which of these have you hit in production? Tell me in the comments.\n\n#SyslogOptimization #NetworkEngineering #CyberSecurity #ITOps #AvoidCPUOverload",
+   "linkedin_caption": "Debug logs can overwhelm your CPU and flood the syslog server. In this short video I show how to restrict Syslog to critical severity levels, keeping your network performant and secure. Are you monitoring your syslog levels?\n\n——— Türkçe ———\n\nDebug logları CPU’nuzu zorlayabilir ve syslog sunucunuzu doldurabilir. Bu kısa videoda Syslog’u sadece kritik seviyelere sınırlamayı gösteriyorum, böylece ağınız sağlıklı kalır. Syslog seviyelerinizi izliyor musunuz?\n\n#SyslogOptimization #NetworkEngineering #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Sending every debug log to syslog will choke your device.",
+   "duration_seconds": 20.81,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18056906435813847"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 2 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18056906435813847",
+   "file_id": "BAACAgQAAxkDAAIIdWsUMZAIbDWBrPTeEenVRxSyfYoNAAKSIQACcECgUEgAAvSjdv_ePQQ",
+   "message_id": 2165
   }
  }
 }
