@@ -138,10 +138,41 @@ def _host_tmpfiles(path: str) -> str:
     r.raise_for_status()
     page = r.json()["data"]["url"]
     # API sayfa linki döndürür; doğrudan indirme linki /dl/ altındadır.
-    return re.sub(r"^https?://tmpfiles\.org/(?:dl/)?", "https://tmpfiles.org/dl/", page)
+    direct = re.sub(r"^https?://tmpfiles\.org/(?:dl/)?", "https://tmpfiles.org/dl/", page)
+    if not _is_direct_mp4(direct):
+        return direct
+    # /dl/ HTML döndürürse sayfadaki gerçek indirme linkini ayıkla.
+    html = requests.get(direct, headers={"User-Agent": UA}, timeout=30).text
+    found = re.search(r'href="((?:https?://tmpfiles\.org)?/dl/[^"]+)"', html)
+    if not found:
+        return direct
+    link = found.group(1)
+    return link if link.startswith("http") else "https://tmpfiles.org" + link
 
 
-HOSTS = (_host_tmpfiles, _host_litterbox, _host_uguu, _host_0x0, _host_catbox)
+def _host_tmpfilelink(path: str) -> str:
+    with open(path, "rb") as f:
+        r = requests.post(
+            "https://tmpfile.link/api/upload",
+            files={"file": (os.path.basename(path), f, "video/mp4")},
+            headers={"User-Agent": UA}, timeout=300,
+        )
+    r.raise_for_status()
+    return r.json()["downloadLink"]
+
+
+def _host_x0at(path: str) -> str:
+    with open(path, "rb") as f:
+        r = requests.post(
+            "https://x0.at",
+            files={"file": (os.path.basename(path), f, "video/mp4")},
+            headers={"User-Agent": "curl/8.5.0"}, timeout=300,
+        )
+    r.raise_for_status()
+    return r.text.strip()
+
+
+HOSTS = (_host_tmpfiles, _host_tmpfilelink, _host_x0at, _host_litterbox, _host_uguu, _host_0x0, _host_catbox)
 
 
 def _is_direct_mp4(url: str) -> str:
@@ -180,6 +211,24 @@ def upload_public(path: str):
             return url, name
         notes.append(f"{name}: {why}")
     raise RuntimeError("Hiçbir host uygun değil -> " + " | ".join(notes))
+
+
+def test_hosts() -> int:
+    """Paylaşım yapmadan her geçici host'u küçük bir test videosuyla dener; çalışan sayısını döndürür."""
+    sample = "hosttest.mp4"
+    subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-f", "lavfi", "-i",
+                    "testsrc=size=320x568:rate=30:duration=3", "-pix_fmt", "yuv420p", sample], check=True)
+    working = 0
+    for fn in HOSTS:
+        name = fn.__name__.replace("_host_", "")
+        try:
+            url = fn(sample)
+            why = _is_direct_mp4(url) if url.startswith("http") else f"beklenmedik cevap {url[:50]}"
+        except Exception as e:
+            why = f"yükleme hatası {str(e)[:150]}"
+        print(f"HOSTTEST {name}: {why or 'OK'}", flush=True)
+        working += not why
+    return working
 
 
 def publish_reel(video_path: str, caption: str, timeout_s: int = 420) -> str:

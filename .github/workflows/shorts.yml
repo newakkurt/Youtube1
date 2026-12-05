@@ -12,7 +12,7 @@ on:
     inputs:
       mode:
         type: choice
-        options: [generate, long, process, report, lead, igtest, li_status, litest, ytcheck, yt_subs]
+        options: [generate, long, process, report, lead, igtest, hosttest, li_status, litest, ytcheck, yt_subs]
         default: generate
 
 concurrency:

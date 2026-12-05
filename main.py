@@ -85,9 +85,11 @@ def post_instagram(item, path):
         ig_id = instagram_publish.publish_reel(str(path), caption)
         item["ig_id"] = ig_id
         item["instagram"] = {"status": "published", "media_id": ig_id}
+        print(f"INSTAGRAM_UPLOAD_OK: media_id={ig_id}", flush=True)
         tg.send(f"📸 Instagram'a yüklendi: {item['title']}")
     except Exception as e:
-        item["instagram"] = {"status": "failed", "error": str(e)[:300]}
+        item["instagram"] = {"status": "failed", "error": str(e)[:600]}
+        print(f"INSTAGRAM_UPLOAD_FAILED: {str(e)[:600]}", flush=True)
         tg.send(f"⚠️ Instagram hatası: {str(e)[:400]}")
 
 
@@ -409,6 +411,7 @@ if __name__ == "__main__":
         "process": lambda: process(state),
         "report": lambda: report(state),
         "igtest": lambda: ig_test(state),
+        "hosttest": lambda: __import__("instagram_publish").test_hosts(),
         "lead": run_lead,
         "li_status": lambda: post_linkedin_status(state),
         "ytcheck": lambda: tg.send(youtube.check_token()[1]),
