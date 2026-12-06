@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Never Let STP Root Bridge Pick Itself – Set Core Priority Low",
   "Prevent rogue routers: Add MD5 auth to HSRP, VRRP, GLBP",
   "Primary TACACS+ Failure? Configure Local AAA Fallback Correctly",
   "Overloaded Switch CPU from Bulk Python Commands? Add Pauses & Concurrency Limits",
@@ -100,7 +99,8 @@
   "SSL VPN Inactivity Risks: Enforce Strict Idle Timeouts",
   "Ansible Cascading Outages: Replace ignore_errors",
   "SSH Brute-Force Floods: Restrict Line VTY Allocation",
-  "Native VLAN mismatch causes VLAN hopping – fix with unused VLAN"
+  "Native VLAN mismatch causes VLAN hopping – fix with unused VLAN",
+  "Primary TACACS+ Crash? Enable Local Fallback"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12701,6 +12701,37 @@
    "ig_id": "18135637279692868",
    "file_id": "BAACAgQAAxkDAAIIk2sVCRf2DpWSIufBBJzalX-UONPrAAK2OAACt6GpUO-_xpIhS3KuPQQ",
    "message_id": 2195
+  },
+  "d0626b25": {
+   "title": "Primary TACACS+ Crash? Enable Local Fallback",
+   "description": "A primary TACACS+ outage can lock out admins instantly. Configure local fallback for authentication, authorization, and accounting to keep your network running.\n\n#Shorts #TACACSfallback #NetworkSecurity #AAA #Cisco #SysAdmin",
+   "tags": [
+    "TACACSfallback",
+    "NetworkSecurity",
+    "AAA",
+    "Cisco",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Never let a dead TACACS+ lock out your admins. Set AAA login method to fallback local when the primary TACACS+ is unreachable. Also apply the same fallback to authorization and accounting to cover all AAA functions. Always configure local fallback for every AAA server group. Which of these have you hit in production? Tell me in the comments. #Shorts #TACACSfallback #NetworkSecurity #AAA #Cisco",
+   "linkedin_caption": "A primary TACACS+ crash can lock out admins instantly. Configure local fallback for authentication, authorization, and accounting to keep your network running during an outage. Have you configured local fallback?\n\n——— Türkçe ———\n\nPrimary TACACS+ kesintisi adminleri anında sistem dışında bırakabilir. Network operasyonunuzun devam etmesi için authentication, authorization ve accounting süreçlerinde local fallback yapılandırın. Local fallback yapılandırdınız mı?\n\n#TACACSfallback #NetworkSecurity #AAA",
+   "status": "yt_failed",
+   "hook": "Never let a dead TACACS+ lock out your admins.",
+   "duration_seconds": 21.85,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17891035980624984"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 1 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "17891035980624984",
+   "file_id": "BAACAgQAAxkDAAIImWsVJbJa5hE90TkziPkbsXMx4c8lAALbOAACt6GpUGTkE8WBctmWPQQ",
+   "message_id": 2201
   }
  }
 }
