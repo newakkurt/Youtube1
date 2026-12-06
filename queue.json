@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Inter‑VLAN Any‑Any Rules Leak Traffic – Switch to Port‑Based ACLs",
   "Config Drift Alert First, Not Auto-Fix: Preserve Planned Exceptions",
   "Never Let STP Root Bridge Pick Itself – Set Core Priority Low",
   "Prevent rogue routers: Add MD5 auth to HSRP, VRRP, GLBP",
@@ -100,7 +99,8 @@
   "Fix Root Bridge Election: Manually Set STP Priority Low",
   "Prevent VLAN blackout: Set storm‑control broadcast level & shutdown",
   "SSL VPN Inactivity Risks: Enforce Strict Idle Timeouts",
-  "Ansible Cascading Outages: Replace ignore_errors"
+  "Ansible Cascading Outages: Replace ignore_errors",
+  "SSH Brute-Force Floods: Restrict Line VTY Allocation"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12639,6 +12639,37 @@
    "ig_id": "18092176385524285",
    "file_id": "BAACAgQAAxkDAAIIh2sUrgWrGNIuTAABhLJY52qvNwQgAQACViIAAnBAoFDxP2SJtzzk1T0E",
    "message_id": 2183
+  },
+  "37ff3cc4": {
+   "title": "SSH Brute-Force Floods: Restrict Line VTY Allocation",
+   "description": "Leaving default VTY line allocations open allows attackers to run parallel dictionary attacks against switch management planes. Restrict active lines and disable remote transport protocols on unused sessions to lock down access.\n\n#Shorts #VTYSecurity #NetworkSecurity #Cisco #NetworkEngineering #CyberSecurity",
+   "tags": [
+    "VTYSecurity",
+    "NetworkSecurity",
+    "Cisco",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever wonder why your switch becomes a prime target for brute‑force floods? Leaving the default sixteen VTY lines open lets attackers launch parallel dictionary attacks against your management plane. Tighten the pool to just lines 0‑1, apply \"transport input none\" to the rest, and set strict login‑block thresholds—fewer open sessions mean fewer opportunities for attackers.\n\nHave you already narrowed your VTY lines in production? Share your experience or save this tip for future reference.\n\n#NetworkSecurity #Cisco #VTYSecurity #CyberSecurity #NetworkEngineering",
+   "linkedin_caption": "Default VTY line allocations allow attackers to launch parallel dictionary attacks against switch management planes. Restrict active lines and disable remote transport protocols on unused sessions to prevent SSH brute-force floods and secure access. How do you protect your VTY lines?\n\n——— Türkçe ———\n\nVarsayılan VTY line yapılandırmasını açık bırakmak, saldırganların switch management plane hedefine paralel dictionary attack yapmasına yol açar. SSH brute-force flood riskine karşı aktif line'ları sınırlandırıp boş oturumlarda remote transport protokollerini kapatın. VTY line'larınızı nasıl koruyorsunuz?\n\n#NetworkSecurity #VTYSecurity #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Leaving sixteen open VTY lines invites parallel brute-force credential stuffing.",
+   "duration_seconds": 24.63,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18147538333718188"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 1 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18147538333718188",
+   "file_id": "BAACAgQAAxkDAAIIjWsU0Tjqu2SjEub2tajh0a2dJZXxAAJbIgACcECgULWRICDMCkk2PQQ",
+   "message_id": 2189
   }
  }
 }
