@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Overloaded Switch CPU from Bulk Python Commands? Add Pauses & Concurrency Limits",
   "Stop Switch CPU Spikes When Mass‑Configuring with Python",
   "Slow Devices Drop on MAB: Tune Switch Inactivity Timers",
   "Detect Config Drift Before It Breaks Your Network",
@@ -100,7 +99,8 @@
   "Native VLAN mismatch causes VLAN hopping – fix with unused VLAN",
   "Primary TACACS+ Crash? Enable Local Fallback",
   "Stop exposing IPv6: Disable IPv6 commands and routing on switches",
-  "DHCP Pool Exhaustion? Cap Untrusted Ports at 15 PPS"
+  "DHCP Pool Exhaustion? Cap Untrusted Ports at 15 PPS",
+  "Stop VLAN 1 Native – Use Unused VLAN & Blackhole Ports"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12794,6 +12794,37 @@
    "ig_id": "18141834850647223",
    "file_id": "BAACAgQAAxkDAAIIo2sVhlY96b4AATwTmhgpJnrxJ01R6AACiTkAArehqVDYZuZmN5jrOz0E",
    "message_id": 2211
+  },
+  "7998e775": {
+   "title": "Stop VLAN 1 Native – Use Unused VLAN & Blackhole Ports",
+   "description": "Learn why leaving VLAN 1 as native creates CDP/STP errors and opens VLAN‑hopping doors. Follow the exact CLI steps to set a safe native VLAN and blackhole idle ports.\n\n#Shorts #NativeVLANFix #NetworkSecurity #Cisco #VLAN #CyberOps",
+   "tags": [
+    "NativeVLANFix",
+    "NetworkSecurity",
+    "Cisco",
+    "VLAN",
+    "CyberOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Your VLAN 1 is still native? That’s an open door for CDP/STP glitches and VLAN hopping.\n\nNever leave VLAN 1 as native on a trunk. Set a dedicated, unused native VLAN on both ends – e.g., switchport trunk native vlan 100.\nThen create a blackhole VLAN, like 999, assign idle ports to it, and shut them down: vlan 999, interface Gi1/0/24, switchport access vlan 999, shutdown. Keep the native VLAN unused and matching, and isolate every idle port.\n\nWhich of these have you hit in production? Tell me in the comments.\n\n#NativeVLANFix #NetworkSecurity #Cisco #VLAN #CyberOps",
+   "linkedin_caption": "Leaving VLAN 1 as native creates CDP/STP errors and opens VLAN‑hopping doors. This video walks through the exact CLI steps to set a safe native VLAN and blackhole idle ports. Engineers, ready to secure your network? #NetworkSecurity #VLAN #CyberOps\n\n——— Türkçe ———\n\nVLAN 1’i native olarak bırakmak CDP/STP hatalarına neden olur ve VLAN‑hopping kapılarını açar. Bu video, güvenli bir native VLAN ayarlamak ve boş portları blackhole etmek için tam CLI adımlarını gösteriyor. Mühendisler, network’ünüzü korumaya hazır mısınız? #NetworkSecurity #VLAN #CyberOps\n\n#NetworkSecurity #VLAN #CyberOps",
+   "status": "yt_failed",
+   "hook": "Never leave VLAN 1 as native on a trunk.",
+   "duration_seconds": 31.14,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17909536095600378"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 1 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "17909536095600378",
+   "file_id": "BAACAgQAAxkDAAIIpGsVls13l3K-Nh3Nqd_MaJOk8YUmAAKUOQACt6GpUEIRxyC2W9zdPQQ",
+   "message_id": 2212
   }
  }
 }
