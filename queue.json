@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Primary TACACS+ Failure? Configure Local AAA Fallback Correctly",
   "Overloaded Switch CPU from Bulk Python Commands? Add Pauses & Concurrency Limits",
   "Stop Switch CPU Spikes When Mass‑Configuring with Python",
   "Slow Devices Drop on MAB: Tune Switch Inactivity Timers",
@@ -100,7 +99,8 @@
   "SSH Brute-Force Floods: Restrict Line VTY Allocation",
   "Native VLAN mismatch causes VLAN hopping – fix with unused VLAN",
   "Primary TACACS+ Crash? Enable Local Fallback",
-  "Stop exposing IPv6: Disable IPv6 commands and routing on switches"
+  "Stop exposing IPv6: Disable IPv6 commands and routing on switches",
+  "DHCP Pool Exhaustion? Cap Untrusted Ports at 15 PPS"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12763,6 +12763,37 @@
    "ig_id": "18123561470048545",
    "file_id": "BAACAgQAAxkDAAIIn2sVUDxogl0DeTnJYVOM7YJt8TIWAAI-OQACt6GpUH0wwnkwHMNhPQQ",
    "message_id": 2207
+  },
+  "e979de41": {
+   "title": "DHCP Pool Exhaustion? Cap Untrusted Ports at 15 PPS",
+   "description": "Uncapped untrusted access ports leave central DHCP servers vulnerable to pool exhaustion and starvation attacks. Configure interface rate limits to stop floods while maintaining reliable lease acquisition for legitimate hosts.\n\n#Shorts #DHCPSnooping #NetworkSecurity #CiscoSwitching #CCNA #NetworkEngineering",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkSecurity",
+    "CiscoSwitching",
+    "CCNA",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop the DHCP flood before it drains your pool. A rogue client or misbehaving NIC can exhaust your IP pool in seconds. Under access interfaces, set ip dhcp snooping limit rate 15 to cap untrusted ports—15 packets per second is enough for legitimate boot bursts while blocking rapid floods. Have you hit this in production? Drop a comment below. #DHCPSnooping #NetworkSecurity #CiscoSwitching #CCNA #NetworkEngineering",
+   "linkedin_caption": "Uncapped untrusted access ports expose your central DHCP servers to exhaustion and starvation attacks. By applying interface rate limits, you can halt floods yet keep legitimate hosts reliably acquiring leases. What would you do?\n\n——— Türkçe ———\n\nKısıtlanmamış güvenilmeyen erişim portları, merkezi DHCP sunucularınızı yetersizlik ve açma saldırılarına maruz bırakıyor. Interface rate limits uygulayarak, saldırıları durdururken gerçek hostların lease kazanımını güvenilir kılabilirsiniz. Ne yapardınız?\n\n#DHCPSnooping #NetworkSecurity #CiscoSwitching",
+   "status": "yt_failed",
+   "hook": "Stop leaving untrusted switch ports open to DHCP starvation attacks.",
+   "duration_seconds": 26.76,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18141834850647223"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 1 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18141834850647223",
+   "file_id": "BAACAgQAAxkDAAIIo2sVhlY96b4AATwTmhgpJnrxJ01R6AACiTkAArehqVDYZuZmN5jrOz0E",
+   "message_id": 2211
   }
  }
 }
