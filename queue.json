@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent rogue routers: Add MD5 auth to HSRP, VRRP, GLBP",
   "Primary TACACS+ Failure? Configure Local AAA Fallback Correctly",
   "Overloaded Switch CPU from Bulk Python Commands? Add Pauses & Concurrency Limits",
   "Stop Switch CPU Spikes When Mass‑Configuring with Python",
@@ -100,7 +99,8 @@
   "Ansible Cascading Outages: Replace ignore_errors",
   "SSH Brute-Force Floods: Restrict Line VTY Allocation",
   "Native VLAN mismatch causes VLAN hopping – fix with unused VLAN",
-  "Primary TACACS+ Crash? Enable Local Fallback"
+  "Primary TACACS+ Crash? Enable Local Fallback",
+  "Stop exposing IPv6: Disable IPv6 commands and routing on switches"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12732,6 +12732,37 @@
    "ig_id": "17891035980624984",
    "file_id": "BAACAgQAAxkDAAIImWsVJbJa5hE90TkziPkbsXMx4c8lAALbOAACt6GpUGTkE8WBctmWPQQ",
    "message_id": 2201
+  },
+  "199c10d4": {
+   "title": "Stop exposing IPv6: Disable IPv6 commands and routing on switches",
+   "description": "Learn how disabling unused IPv6 on switches and routers reduces your attack surface. Follow the quick commands to lock down your network today.\n\n#Shorts #IPv6Security #NetworkSecurity #Cisco #NetworkEngineering #Cybersecurity",
+   "tags": [
+    "IPv6Security",
+    "NetworkSecurity",
+    "Cisco",
+    "NetworkEngineering",
+    "Cybersecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Think your network is safe just because you don't use IPv6? Think again. If IPv6 is unused, turn it off: in global config, run ‘no ipv6 unicast-routing’ and on each interface run ‘no ipv6 enable’. This cuts the attack surface on switches and routers. Which of these commands have you hit in production? #IPv6Security #NetworkSecurity #Cisco #NetworkEngineering #Cybersecurity",
+   "linkedin_caption": "Stop exposing IPv6 across your infrastructure. Disabling unused IPv6 commands and routing on switches and routers reduces your attack surface. Learn the quick commands to lock down your network and secure your environment today. Do you disable unused IPv6 on your network devices?\n\n——— Türkçe ———\n\nAltyapınızda IPv6'yı açıkta bırakmayı durdurun. Switch ve router'larda kullanılmayan IPv6 komutlarını ve routing'i devre dışı bırakmak attack surface'i daraltır. Ağınızı korumak için pratik komutları hemen öğrenin. Ağ cihazlarınızda kullanılmayan IPv6'yı devre dışı bırakıyor musunuz?\n\n#IPv6Security #NetworkSecurity #Cybersecurity",
+   "status": "yt_failed",
+   "hook": "Stop exposing your network with unused IPv6.",
+   "duration_seconds": 22.09,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18123561470048545"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 1 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18123561470048545",
+   "file_id": "BAACAgQAAxkDAAIIn2sVUDxogl0DeTnJYVOM7YJt8TIWAAI-OQACt6GpUH0wwnkwHMNhPQQ",
+   "message_id": 2207
   }
  }
 }
