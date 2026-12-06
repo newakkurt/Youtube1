@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Config Drift Alert First, Not Auto-Fix: Preserve Planned Exceptions",
   "Never Let STP Root Bridge Pick Itself – Set Core Priority Low",
   "Prevent rogue routers: Add MD5 auth to HSRP, VRRP, GLBP",
   "Primary TACACS+ Failure? Configure Local AAA Fallback Correctly",
@@ -100,7 +99,8 @@
   "Prevent VLAN blackout: Set storm‑control broadcast level & shutdown",
   "SSL VPN Inactivity Risks: Enforce Strict Idle Timeouts",
   "Ansible Cascading Outages: Replace ignore_errors",
-  "SSH Brute-Force Floods: Restrict Line VTY Allocation"
+  "SSH Brute-Force Floods: Restrict Line VTY Allocation",
+  "Native VLAN mismatch causes VLAN hopping – fix with unused VLAN"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12670,6 +12670,37 @@
    "ig_id": "18147538333718188",
    "file_id": "BAACAgQAAxkDAAIIjWsU0Tjqu2SjEub2tajh0a2dJZXxAAJbIgACcECgULWRICDMCkk2PQQ",
    "message_id": 2189
+  },
+  "490f60b8": {
+   "title": "Native VLAN mismatch causes VLAN hopping – fix with unused VLAN",
+   "description": "A native VLAN mismatch can open VLAN hopping attacks and cause CDP/STP errors. Use an unused VLAN as native and isolate unused ports in a blackhole VLAN to harden your trunks.\n\n#Shorts #NativeVLAN #Networking #Cybersecurity #VLAN #NetworkEngineering",
+   "tags": [
+    "NativeVLAN",
+    "Networking",
+    "Cybersecurity",
+    "VLAN",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "VLAN hopping? It starts with a single mis‑configured trunk.\n\nNever leave VLAN 1 as native on any trunk. Configure an unused VLAN as the native on both ends, and isolate any unused ports in a blackhole VLAN that you shut down. Dedicated native VLANs and blackhole idle ports keep your trunks secure.\n\nWhat native VLAN practices are you using in production? Drop a comment!",
+   "linkedin_caption": "Native VLAN mismatch can open VLAN hopping attacks and cause CDP/STP errors. A quick fix is to set an unused VLAN as the native VLAN and isolate unused ports into a blackhole VLAN to harden trunks. What do you think? #Networking #Cybersecurity #VLAN\n\n——— Türkçe ———\n\nNative VLAN mismatch, VLAN hopping saldırılarına yol açabilir ve CDP/STP hatalarına neden olabilir. Kullanılmayan bir VLANı native olarak ayarlayıp, kullanılmayan portları blackhole VLAN içine izole ederek trunk'larınızı güçlendirebilirsiniz. Ne düşünüyorsunuz? #Networking #Cybersecurity #VLAN\n\n#Networking #Cybersecurity #VLAN",
+   "status": "yt_failed",
+   "hook": "Never leave VLAN 1 as native on any trunk.",
+   "duration_seconds": 19.97,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18135637279692868"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 1 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18135637279692868",
+   "file_id": "BAACAgQAAxkDAAIIk2sVCRf2DpWSIufBBJzalX-UONPrAAK2OAACt6GpUO-_xpIhS3KuPQQ",
+   "message_id": 2195
   }
  }
 }
