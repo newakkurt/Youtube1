@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Slow Devices Drop on MAB: Tune Switch Inactivity Timers",
   "Detect Config Drift Before It Breaks Your Network",
   "Reboot Wipes DHCP Snooping: Configure Persistent Database",
   "Native VLAN mismatch opens VLAN hopping – use VLAN 4094 and verify trunks",
@@ -100,7 +99,8 @@
   "Stop exposing IPv6: Disable IPv6 commands and routing on switches",
   "DHCP Pool Exhaustion? Cap Untrusted Ports at 15 PPS",
   "Stop VLAN 1 Native – Use Unused VLAN & Blackhole Ports",
-  "Syslog Floods Spike Switch CPU: Cap Logging Trap Levels"
+  "Syslog Floods Spike Switch CPU: Cap Logging Trap Levels",
+  "Reboot Clears DHCP Bindings? Save the Database to Flash"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12856,6 +12856,31 @@
    "ig_id": "18126729587515306",
    "file_id": "BAACAgQAAxkDAAIIqGsV24A6LJkOsUWYCfRUWya-bUaeAAIOOgACt6GpUJU0be54okmzPQQ",
    "message_id": 2216
+  },
+  "long_5322e17a": {
+   "title": "Reboot Clears DHCP Bindings? Save the Database to Flash",
+   "description": "Learn why a switch reload wipes dynamic DHCP snooping tables and how to configure persistent database storage. We examine the exact Cisco IOS commands to store bindings locally on flash or remotely via TFTP. Discover how proper write-delay tuning prevents flash wear and post-reboot traffic blackholes.\n\nChapters:\n0:00 Reboot Clears DHCP Bindings? Save the Database to Flash\n0:25 Post-Reboot Symptoms on Access Switches\n0:50 Why DHCP Snooping Tables Disappear\n1:17 Vulnerable Access Layer Architecture\n1:40 Configure Persistent DHCP Snooping Database\n2:05 Verifying Database Agent and Bindings\n2:31 Common Implementation Mistakes\n2:55 Three Key Takeaways\n3:18 How Do You Store Snooping Databases?\n\n#DHCPSnooping #NetworkSecurity #CiscoCLI #Switching #NetworkEngineering",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkSecurity",
+    "CiscoCLI",
+    "Switching",
+    "NetworkEngineering"
+   ],
+   "status": "yt_failed",
+   "format": "long",
+   "duration_seconds": 220.78,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "skipped",
+    "reason": "16:9 long-form video"
+   },
+   "linkedin": {
+    "status": "skipped",
+    "reason": "long-form distribution not enabled"
+   }
   }
  }
 }
