@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Loop Guard & UDLD: Prevent Trunk Failures",
   "Inter‑VLAN Any‑Any Rules Leak Traffic – Switch to Port‑Based ACLs",
   "Config Drift Alert First, Not Auto-Fix: Preserve Planned Exceptions",
   "Never Let STP Root Bridge Pick Itself – Set Core Priority Low",
@@ -100,7 +99,8 @@
   "Avoid CPU overload: Limit Syslog to critical levels",
   "Fix Root Bridge Election: Manually Set STP Priority Low",
   "Prevent VLAN blackout: Set storm‑control broadcast level & shutdown",
-  "SSL VPN Inactivity Risks: Enforce Strict Idle Timeouts"
+  "SSL VPN Inactivity Risks: Enforce Strict Idle Timeouts",
+  "Ansible Cascading Outages: Replace ignore_errors"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12608,6 +12608,37 @@
    "ig_id": "18114685502232260",
    "file_id": "BAACAgQAAxkDAAIIg2sUiVdA0s6sbkXfAlGYqXsDmXUnAAI5IgACcECgUPVPvDs4lyL_PQQ",
    "message_id": 2179
+  },
+  "813294a5": {
+   "title": "Ansible Cascading Outages: Replace ignore_errors",
+   "description": "Silently skipping failed playbook tasks creates cascading outages across enterprise switches. Replace blind ignore_errors settings with block rescue logic and explicit failed_when conditions.\n\n#Shorts #AnsibleAutomation #NetworkAutomation #NetDevOps #NetworkEngineering #SysAdmin",
+   "tags": [
+    "AnsibleAutomation",
+    "NetworkAutomation",
+    "NetDevOps",
+    "NetworkEngineering",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop ignoring errors—your playbooks might be silently tearing down your fabric. A single \"ignore_errors: yes\" in an interface mismatch can let downstream tasks push broken configs across switches, causing cascading outages. Replace blind ignores with block/rescue blocks or explicit failed_when conditions so failures surface early and you fail fast. Have you seen a cascading outage due to ignore_errors? Save or share if this hits your reality. #AnsibleAutomation #NetworkAutomation #NetDevOps #NetworkEngineering #SysAdmin",
+   "linkedin_caption": "Ansible Cascading Outages: Replace ignore_errors. Silently skipping failed playbook tasks can cause cascading outages across enterprise switches. Use block rescue logic and explicit failed_when conditions instead. How would you handle this?\n\n——— Türkçe ———\n\nAnsible Cascading Outages: Replace ignore_errors. Oyun kitabı görevleri başarısız olduğunda sessizce atlanması kurumsal anahtarlar arasında kademeli kesintilere yol açabilir. Bunun yerine block rescue logic ve explicit failed_when koşullarını kullanın. Bunu nasıl yönetirsiniz?\n\n#AnsibleAutomation #NetworkAutomation #NetDevOps",
+   "status": "yt_failed",
+   "hook": "Stop putting ignore_errors yes across your network automation playbooks.",
+   "duration_seconds": 28.97,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18092176385524285"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 1 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18092176385524285",
+   "file_id": "BAACAgQAAxkDAAIIh2sUrgWrGNIuTAABhLJY52qvNwQgAQACViIAAnBAoFDxP2SJtzzk1T0E",
+   "message_id": 2183
   }
  }
 }
