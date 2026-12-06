@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop Switch CPU Spikes When Mass‑Configuring with Python",
   "Slow Devices Drop on MAB: Tune Switch Inactivity Timers",
   "Detect Config Drift Before It Breaks Your Network",
   "Reboot Wipes DHCP Snooping: Configure Persistent Database",
@@ -100,7 +99,8 @@
   "Primary TACACS+ Crash? Enable Local Fallback",
   "Stop exposing IPv6: Disable IPv6 commands and routing on switches",
   "DHCP Pool Exhaustion? Cap Untrusted Ports at 15 PPS",
-  "Stop VLAN 1 Native – Use Unused VLAN & Blackhole Ports"
+  "Stop VLAN 1 Native – Use Unused VLAN & Blackhole Ports",
+  "Syslog Floods Spike Switch CPU: Cap Logging Trap Levels"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12825,6 +12825,37 @@
    "ig_id": "17909536095600378",
    "file_id": "BAACAgQAAxkDAAIIpGsVls13l3K-Nh3Nqd_MaJOk8YUmAAKUOQACt6GpUEIRxyC2W9zdPQQ",
    "message_id": 2212
+  },
+  "494d6235": {
+   "title": "Syslog Floods Spike Switch CPU: Cap Logging Trap Levels",
+   "description": "Streaming debug-level syslog messages wastes collector storage and risks spiking switch CPU past safe operating limits. Cap your device traps at warning or informational levels to maintain stable control-plane performance.\n\n#Shorts #SyslogConfig #NetworkEngineering #CiscoIOS #SyslogTrap #NetworkMonitoring",
+   "tags": [
+    "SyslogConfig",
+    "NetworkEngineering",
+    "CiscoIOS",
+    "SyslogTrap",
+    "NetworkMonitoring",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop the CPU spikes—ditch debug logs.\n\nStreaming RFC 5424 severity 7 debug messages can overload your collector and push switch CPU past safe limits. Filter at the source—use logging trap warning so only actionable alerts get through. Preserve control‑plane performance and storage by capping traps at warning or informational levels.\n\nHave you hit this in production? Tell me in the comments.\n\n#SyslogConfig #NetworkEngineering #CiscoIOS #SyslogTrap #NetworkMonitoring",
+   "linkedin_caption": "Streaming debug-level syslog messages can quickly fill collector storage and push switch CPU beyond safe limits. By capping traps to warning or informational levels, you protect the control plane and keep performance steady. How do you manage syslog flood risks?\n\n——— Türkçe ———\n\nDebug seviyesindeki syslog mesajlarının akışı, toplama depolamasını hızla doldurur ve switch CPU'sunu güvenli sınırların üzerine çıkarabilir. Tuzakları uyarı ya da bilgi seviyesine sınırlayarak kontrol düzlemini korur ve performansı istikrarlı tutarsınız. Syslog taşkınlarıyla nasıl başa çıkıyorsunuz?\n\n#SyslogConfig #NetworkEngineering #CiscoIOS",
+   "status": "yt_failed",
+   "hook": "Never forward RFC 5424 severity 7 debug logs to your syslog collector.",
+   "duration_seconds": 25.71,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18126729587515306"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 1 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18126729587515306",
+   "file_id": "BAACAgQAAxkDAAIIqGsV24A6LJkOsUWYCfRUWya-bUaeAAIOOgACt6GpUJU0be54okmzPQQ",
+   "message_id": 2216
   }
  }
 }
