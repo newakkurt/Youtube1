@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Fiber Trunk Failures? Enable Loop Guard and UDLD",
   "Broadcast Storm Cripples VLAN? Set Storm-Control Threshold & Action",
   "Avoid Video Drops: Tune Storm‑Control Thresholds Correctly",
   "802.1X Auth‑Fail Devices Dropping Into Production? Use a Quarantine VLAN",
@@ -100,7 +99,8 @@
   "RADIUS Outage Halts Ports? Configure Critical VLAN",
   "Flash I/O Spikes: Tune DHCP Snooping Database Timeout",
   "Mini Switch Attack? Enable PortFast & BPDU Guard to Stop Err‑Disable",
-  "Unused Switch Ports? Blackhole VLAN + Shutdown to Block Intruders"
+  "Unused Switch Ports? Blackhole VLAN + Shutdown to Block Intruders",
+  "DHCP Snooping Rate‑Limit on Untrusted Ports Stops Storms"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13005,6 +13005,37 @@
    "ig_id": "17868116106692340",
    "file_id": "BAACAgQAAxkDAAIIwGsWeGfalQABdP7ydfredGvrl3eFKAACGygAArehsVALS0kNcZAJGj0E",
    "message_id": 2240
+  },
+  "2750ea08": {
+   "title": "DHCP Snooping Rate‑Limit on Untrusted Ports Stops Storms",
+   "description": "A DHCP storm on an access port can cripple your network. Learn how to set DHCP snooping rate‑limit on untrusted ports while keeping uplinks open.\n\n#Shorts #DHCPRateLimit #NetworkSecurity #CiscoSwitches #DHCP #ITOps",
+   "tags": [
+    "DHCPRateLimit",
+    "NetworkSecurity",
+    "CiscoSwitches",
+    "DHCP",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Tired of rogue devices flooding your switch? Set DHCP snooping rate‑limit on untrusted ports to 15 pps – but leave uplinks unthrottled. This keeps your DHCP server and CPU healthy while still letting legit traffic flow. Which of these have you hit in production? Tell me in the comments. #DHCPRateLimit #NetworkSecurity #CiscoSwitches #DHCP #ITOps",
+   "linkedin_caption": "DHCP Snooping Rate‑Limit on Untrusted Ports Stops Storms. A DHCP storm on an access port can cripple your network. Learn how to set DHCP snooping rate‑limit on untrusted ports while keeping uplinks open. Got a question? Drop it in the comments.\n\n——— Türkçe ———\n\nDHCP Snooping Rate‑Limit on Untrusted Ports Stops Storms. A DHCP storm on an access port can cripple your network. Learn how to set DHCP snooping rate‑limit on untrusted ports while keeping uplinks open. Soru mu var? Yorumlarda paylaşın.\n\n#DHCPRateLimit #NetworkSecurity #CiscoSwitches",
+   "status": "yt_failed",
+   "hook": "Never let a rogue device flood DHCP on an access port.",
+   "duration_seconds": 22.81,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18052781228617226"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 0 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18052781228617226",
+   "file_id": "BAACAgQAAxkDAAIIxmsWoSmyTusc3ZoSzU70Ms6TD7SkAAJ1KAACt6GxUK2NICJ7-9xdPQQ",
+   "message_id": 2246
   }
  }
 }
