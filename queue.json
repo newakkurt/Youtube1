@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Broadcast Storm Cripples VLAN – Enable Storm-Control Threshold",
   "Fiber Trunk Failures? Enable Loop Guard and UDLD",
   "Broadcast Storm Cripples VLAN? Set Storm-Control Threshold & Action",
   "Avoid Video Drops: Tune Storm‑Control Thresholds Correctly",
@@ -100,7 +99,8 @@
   "Reboot Clears DHCP Bindings? Save the Database to Flash",
   "RADIUS Outage Halts Ports? Configure Critical VLAN",
   "Flash I/O Spikes: Tune DHCP Snooping Database Timeout",
-  "Mini Switch Attack? Enable PortFast & BPDU Guard to Stop Err‑Disable"
+  "Mini Switch Attack? Enable PortFast & BPDU Guard to Stop Err‑Disable",
+  "Unused Switch Ports? Blackhole VLAN + Shutdown to Block Intruders"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12974,6 +12974,37 @@
    "ig_id": "18028021757719668",
    "file_id": "BAACAgQAAxkDAAIIumsWWqPltBrsklVD04IJPy5FQqXTAALCJwACt6GxUHXlQ6TpkAQ5PQQ",
    "message_id": 2234
+  },
+  "898701fc": {
+   "title": "Unused Switch Ports? Blackhole VLAN + Shutdown to Block Intruders",
+   "description": "Learn how to secure unused switch ports by moving them to a blackhole VLAN and shutting them down. Follow up with extra hardening like port security, 802.1X, or ACLs to stop physical intruders.\n\n#Shorts #blackholevlan #NetworkSecurity #CyberSecurity #SwitchHardening #PortSecurity",
+   "tags": [
+    "blackholevlan",
+    "NetworkSecurity",
+    "CyberSecurity",
+    "SwitchHardening",
+    "PortSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop leaving unused switch ports open – they’re a backdoor. Move each port to a dedicated VLAN 999 with no IP or routing, then shut the interface down and apply Port‑Security, 802.1X, or ACLs to block physical intruders. Never let an unused port stay live; blackhole it and lock it down. Have you implemented blackhole VLANs in production? Drop a comment or save this for later! #NetworkSecurity #SwitchHardening #PortSecurity #BlackholeVLAN #CyberSecurity",
+   "linkedin_caption": "Unsecured switch ports can become a gateway for intruders. In this short guide, we move unused ports into a blackhole VLAN and shut them down, then suggest additional hardening steps such as port security, 802.1X, or ACLs to block physical threats. Ready to secure your network? #NetworkSecurity #SwitchHardening #PortSecurity\n\n——— Türkçe ———\n\nİşlenmemiş switch portları, fiziksel tehditlerin giriş kapısı olabilir. Bu kısa rehberde, portları blackhole VLAN'a taşıyıp kapatıyoruz, ardından port güvenliği, 802.1X veya ACL'ler gibi ek güçlendirme adımları öneriyoruz. Ağınızı güvence altına almaya hazır mısınız? #NetworkSecurity #SwitchHardening #PortSecurity",
+   "status": "yt_failed",
+   "hook": "Never leave unused switch ports active—they’re a backdoor for attackers.",
+   "duration_seconds": 23.99,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17868116106692340"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 0 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "17868116106692340",
+   "file_id": "BAACAgQAAxkDAAIIwGsWeGfalQABdP7ydfredGvrl3eFKAACGygAArehsVALS0kNcZAJGj0E",
+   "message_id": 2240
   }
  }
 }
