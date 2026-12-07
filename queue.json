@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Reboot Wipes DHCP Snooping: Configure Persistent Database",
   "Native VLAN mismatch opens VLAN hopping – use VLAN 4094 and verify trunks",
   "Broadcast Storm Cripples VLAN – Enable Storm-Control Threshold",
   "Fiber Trunk Failures? Enable Loop Guard and UDLD",
@@ -100,7 +99,8 @@
   "Stop VLAN 1 Native – Use Unused VLAN & Blackhole Ports",
   "Syslog Floods Spike Switch CPU: Cap Logging Trap Levels",
   "Reboot Clears DHCP Bindings? Save the Database to Flash",
-  "RADIUS Outage Halts Ports? Configure Critical VLAN"
+  "RADIUS Outage Halts Ports? Configure Critical VLAN",
+  "Flash I/O Spikes: Tune DHCP Snooping Database Timeout"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12912,6 +12912,37 @@
    "ig_id": "18460123696124348",
    "file_id": "BAACAgQAAxkDAAIIr2sWA2yWWb1QgxBtt7V3DPl2VPXKAAJgJwACt6GxUDcpQm7Lh-xaPQQ",
    "message_id": 2223
+  },
+  "0633ab5d": {
+   "title": "Flash I/O Spikes: Tune DHCP Snooping Database Timeout",
+   "description": "Constant database updates to switch flash during DHCP churn can degrade performance and spike switch CPU. Learn how setting a dedicated directory and write-delay interval protects your hardware.\n\n#Shorts #DHCPSnooping #NetworkEngineering #CiscoSwitch #NetworkAdmin #SwitchPerformance",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkEngineering",
+    "CiscoSwitch",
+    "NetworkAdmin",
+    "SwitchPerformance",
+    "Shorts"
+   ],
+   "instagram_caption": "Tired of DHCP churn hammering your switch CPU? \n\nWriting every lease instantly to flash wears out the storage and spikes I/O. Point the database agent to a dedicated directory and bump the write‑delay timeout to batch updates—keeps your switch flash healthy and responsive.\n\nWhich of these have you hit in production? Tell me in the comments. #DHCPSnooping #NetworkEngineering #CiscoSwitch #NetworkAdmin #SwitchPerformance",
+   "linkedin_caption": "The video highlights how constant database updates to switch flash during DHCP churn can cause flash I/O spikes and CPU degradation. Learn how configuring a dedicated directory and write-delay interval can safeguard your hardware. How do you handle DHCP snooping spikes?\n\n——— Türkçe ———\n\nVideo, DHCP churn sırasında anahtar flash'a sürekli veritabanı güncellemelerinin flash I/O sıçramalarına ve CPU düşüşüne yol açabileceğini gösteriyor. Dedicated directory ve write-delay interval ayarlamanın donanımınızı koruyabileceğini öğrenin. DHCP snooping I/O sıçramalarını nasıl yönetiyorsunuz?\n\n#DHCPSnooping #NetworkEngineering #SwitchPerformance",
+   "status": "yt_failed",
+   "hook": "Stop writing every DHCP lease instantly to switch flash memory.",
+   "duration_seconds": 21.96,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "17956180284346666"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 0 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "17956180284346666",
+   "file_id": "BAACAgQAAxkDAAIItmsWJdecvg-SjfQOkkGzfpckbpfaAAKQJwACt6GxUKYG0Uhp8BV_PQQ",
+   "message_id": 2230
   }
  }
 }
