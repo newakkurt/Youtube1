@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Detect Config Drift Before It Breaks Your Network",
   "Reboot Wipes DHCP Snooping: Configure Persistent Database",
   "Native VLAN mismatch opens VLAN hopping – use VLAN 4094 and verify trunks",
   "Broadcast Storm Cripples VLAN – Enable Storm-Control Threshold",
@@ -100,7 +99,8 @@
   "DHCP Pool Exhaustion? Cap Untrusted Ports at 15 PPS",
   "Stop VLAN 1 Native – Use Unused VLAN & Blackhole Ports",
   "Syslog Floods Spike Switch CPU: Cap Logging Trap Levels",
-  "Reboot Clears DHCP Bindings? Save the Database to Flash"
+  "Reboot Clears DHCP Bindings? Save the Database to Flash",
+  "RADIUS Outage Halts Ports? Configure Critical VLAN"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12881,6 +12881,37 @@
     "status": "skipped",
     "reason": "long-form distribution not enabled"
    }
+  },
+  "43cd03b6": {
+   "title": "RADIUS Outage Halts Ports? Configure Critical VLAN",
+   "description": "A sudden RADIUS or NAC server outage can freeze an entire enterprise network if ports default to fail-close. Configure 802.1X critical authentication and fallback VLANs beforehand to keep critical operations running.\n\n#Shorts #RadiusFailure #NetworkEngineering #CyberSecurity #CiscoSwitch #SysAdmin",
+   "tags": [
+    "RadiusFailure",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "CiscoSwitch",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop your network from freezing in a blink!\nNever run 802.1X access ports without a server-dead action. If your RADIUS or NAC server crashes, switches go fail-close and all traffic drops instantly.\n\nSet up critical authentication recovery and a fallback VLAN so manufacturing and users stay online. Predefine fail-open policies so outages never paralyze your production floor. Which of these have you hit in production? Drop a comment!\n\n#RadiusOutage #NetworkEngineering #CyberSecurity #CiscoSwitch #FailClose",
+   "linkedin_caption": "A sudden RADIUS or NAC server outage can freeze an entire enterprise network if ports default to fail-close. Configure 802.1X critical authentication and fallback VLANs beforehand to keep critical operations running. Have you configured critical VLANs in your network?\n\n——— Türkçe ———\n\nAni bir RADIUS veya NAC server kesintisi, portlar fail-close durumuna geçerse tüm kurumsal ağı durdurabilir. Kritik operasyonların sürmesi için önceden 802.1X critical authentication ve fallback VLAN yapılandırın. Ağınızda critical VLAN yapılandırdınız mı?\n\n#NetworkEngineering #RadiusFailure #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Never run 802.1X access ports without defining server-dead action.",
+   "duration_seconds": 29.82,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18460123696124348"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 0 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18460123696124348",
+   "file_id": "BAACAgQAAxkDAAIIr2sWA2yWWb1QgxBtt7V3DPl2VPXKAAJgJwACt6GxUDcpQm7Lh-xaPQQ",
+   "message_id": 2223
   }
  }
 }
