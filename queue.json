@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Broadcast Storm Cripples VLAN? Set Storm-Control Threshold & Action",
   "Avoid Video Drops: Tune Storm‑Control Thresholds Correctly",
   "802.1X Auth‑Fail Devices Dropping Into Production? Use a Quarantine VLAN",
   "Broadcast storm knocks out VLAN – enable storm‑control trap or shutdown",
@@ -100,7 +99,8 @@
   "Flash I/O Spikes: Tune DHCP Snooping Database Timeout",
   "Mini Switch Attack? Enable PortFast & BPDU Guard to Stop Err‑Disable",
   "Unused Switch Ports? Blackhole VLAN + Shutdown to Block Intruders",
-  "DHCP Snooping Rate‑Limit on Untrusted Ports Stops Storms"
+  "DHCP Snooping Rate‑Limit on Untrusted Ports Stops Storms",
+  "Golden Config Drift? Auto‑Compare Live Settings with Ansible"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13036,6 +13036,37 @@
    "ig_id": "18052781228617226",
    "file_id": "BAACAgQAAxkDAAIIxmsWoSmyTusc3ZoSzU70Ms6TD7SkAAJ1KAACt6GxUK2NICJ7-9xdPQQ",
    "message_id": 2246
+  },
+  "daf35089": {
+   "title": "Golden Config Drift? Auto‑Compare Live Settings with Ansible",
+   "description": "Learn how to set up golden configuration templates with rConfig or Ansible and use Netmiko to automatically compare them against live device configs. Detect and fix config drift before it leads to outages or security gaps.\n\n#Shorts #ConfigDrift #NetworkAutomation #Ansible #Netmiko #GoldenConfig",
+   "tags": [
+    "ConfigDrift",
+    "NetworkAutomation",
+    "Ansible",
+    "Netmiko",
+    "GoldenConfig",
+    "Shorts"
+   ],
+   "instagram_caption": "Tired of silent config drift breaking your network? Define a golden config template with rConfig or Ansible and run Netmiko daily to compare live settings. Detect mismatches instantly and remediate to keep security tight. Which of these have you hit in production? Let me know in comments.\n\n#ConfigDrift #NetworkAutomation #Ansible #Netmiko #GoldenConfig",
+   "linkedin_caption": "Discover how to build golden configuration templates with rConfig or Ansible and leverage Netmiko to automatically compare them against live device configurations. Spot config drift early and keep your network reliable. Ready to tighten your config control?\n\n——— Türkçe ———\n\nrConfig veya Ansible ile altın konfigürasyon şablonları oluşturup, Netmiko kullanarak bunları canlı cihaz konfigürasyonlarıyla otomatik karşılaştırmayı öğrenin. Konfigürasyon kaymalarını erken tespit edin ve ağınızın güvenilirliğini koruyun. Kontrolünüzü sıkılaştırmaya hazır mısınız?\n\n#ConfigDrift #NetworkAutomation #Ansible",
+   "status": "yt_failed",
+   "hook": "Stop letting silent config drift break your network.",
+   "duration_seconds": 19.01,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18133983104490012"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 0 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18133983104490012",
+   "file_id": "BAACAgQAAxkDAAIIzGsW52vJ1s3HLEVJidC5svsY1GdqAAIsJgACoee5UIWrRGWFK4pJPQQ",
+   "message_id": 2252
   }
  }
 }
