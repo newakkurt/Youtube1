@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Native VLAN mismatch opens VLAN hopping – use VLAN 4094 and verify trunks",
   "Broadcast Storm Cripples VLAN – Enable Storm-Control Threshold",
   "Fiber Trunk Failures? Enable Loop Guard and UDLD",
   "Broadcast Storm Cripples VLAN? Set Storm-Control Threshold & Action",
@@ -100,7 +99,8 @@
   "Syslog Floods Spike Switch CPU: Cap Logging Trap Levels",
   "Reboot Clears DHCP Bindings? Save the Database to Flash",
   "RADIUS Outage Halts Ports? Configure Critical VLAN",
-  "Flash I/O Spikes: Tune DHCP Snooping Database Timeout"
+  "Flash I/O Spikes: Tune DHCP Snooping Database Timeout",
+  "Mini Switch Attack? Enable PortFast & BPDU Guard to Stop Err‑Disable"
  ],
  "items": {
   "dcdc2b1c": {
@@ -12943,6 +12943,37 @@
    "ig_id": "17956180284346666",
    "file_id": "BAACAgQAAxkDAAIItmsWJdecvg-SjfQOkkGzfpckbpfaAAKQJwACt6GxUKYG0Uhp8BV_PQQ",
    "message_id": 2230
+  },
+  "6e845071": {
+   "title": "Mini Switch Attack? Enable PortFast & BPDU Guard to Stop Err‑Disable",
+   "description": "A stealth mini switch can bring an entire campus down. Enabling PortFast and BPDU Guard on edge ports forces an err‑disable, eliminating the root bridge takeover risk.\n\n#Shorts #PortFastGuard #NetworkSecurity #Cisco #STP #ErrDisable",
+   "tags": [
+    "PortFastGuard",
+    "NetworkSecurity",
+    "Cisco",
+    "STP",
+    "ErrDisable",
+    "Shorts"
+   ],
+   "instagram_caption": "Mini switch attack? Lock it down in seconds!\n\nNever let a hidden mini‑switch sit on a user desk. Enable PortFast on every access port to speed up link up. Turn on BPDU Guard so a rogue switch triggers err‑disable instantly. Lock down edge ports with PortFast + BPDU Guard.\n\nHave you deployed PortFast and BPDU Guard on all access ports? Share your experience below.\n\n#PortFast #BPDUGuard #NetworkSecurity #Cisco #STP",
+   "linkedin_caption": "Mini Switch Attack? Enable PortFast & BPDU Guard to Stop Err‑Disable. In this video we reveal how a stealth mini switch can jeopardize an entire campus and why applying PortFast and BPDU Guard on edge ports forces an err‑disable, protecting the network. What’s your go‑to safeguard?\n\n——— Türkçe ———\n\nMini Switch Attack? Enable PortFast & BPDU Guard to Stop Err‑Disable. Bu videoda, bir stealth mini switch'in kampüsü nasıl riske atabileceğini ve edge portlarda PortFast ve BPDU Guard uygulamanın err‑disable'ı tetikleyerek ağı koruduğunu gösteriyoruz. Hangi önlemi tercih ediyorsunuz?\n\n#PortFastGuard #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Never let a hidden mini‑switch sit on a user desk.",
+   "duration_seconds": 18.51,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "published",
+    "media_id": "18028021757719668"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 0 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "ig_id": "18028021757719668",
+   "file_id": "BAACAgQAAxkDAAIIumsWWqPltBrsklVD04IJPy5FQqXTAALCJwACt6GxUHXlQ6TpkAQ5PQQ",
+   "message_id": 2234
   }
  }
 }
