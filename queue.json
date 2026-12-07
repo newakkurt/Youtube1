@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Avoid Video Drops: Tune Storm‑Control Thresholds Correctly",
   "802.1X Auth‑Fail Devices Dropping Into Production? Use a Quarantine VLAN",
   "Broadcast storm knocks out VLAN – enable storm‑control trap or shutdown",
   "DHCP Snooping Bindings Vanish? Save DB with Custom Flash Path & Timeout",
@@ -100,7 +99,8 @@
   "Mini Switch Attack? Enable PortFast & BPDU Guard to Stop Err‑Disable",
   "Unused Switch Ports? Blackhole VLAN + Shutdown to Block Intruders",
   "DHCP Snooping Rate‑Limit on Untrusted Ports Stops Storms",
-  "Golden Config Drift? Auto‑Compare Live Settings with Ansible"
+  "Golden Config Drift? Auto‑Compare Live Settings with Ansible",
+  "MAB Drops Slow Devices: Fix Reauth & Inactivity Timers"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13067,6 +13067,36 @@
    "ig_id": "18133983104490012",
    "file_id": "BAACAgQAAxkDAAIIzGsW52vJ1s3HLEVJidC5svsY1GdqAAIsJgACoee5UIWrRGWFK4pJPQQ",
    "message_id": 2252
+  },
+  "d8d3610b": {
+   "title": "MAB Drops Slow Devices: Fix Reauth & Inactivity Timers",
+   "description": "Default MAB timers can cause slow-booting endpoints to fail authentication and enter an endless quarantine loop. Adjust switch reauth and inactivity timers when using FortiNAC or RADIUS to ensure reliable device connectivity.\n\n#Shorts #NetworkSecurity #Networking #RADIUS #CyberSecurity #SysAdmin",
+   "tags": [
+    "NetworkSecurity",
+    "Networking",
+    "RADIUS",
+    "CyberSecurity",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Tired of slow‑boot industrial endpoints stuck in quarantine loops? Default MAB timers assume fast hardware; when a device boots slower, the initial RADIUS or FortiNAC query can miss before the interface is ready, triggering quarantine. Set longer inactivity timers and stretch the reauthentication period on the switch port to match the device’s boot time. Align MAB session timeouts with real boot times to keep them out of quarantine. Which timer tweak saved your network? #Shorts #NetworkSecurity #RADIUS #SysAdmin #CyberSecurity",
+   "linkedin_caption": "MAB can drop slow devices when timers default. Adjust switch reauth and inactivity timers with FortiNAC or RADIUS for reliable connectivity. Any thoughts?\n\n——— Türkçe ———\n\nMAB, varsayılan zamanlayıcılar sayesinde yavaş cihazları düşürebilir. Switch reauth ve inactivity zamanlayıcılarını FortiNAC veya RADIUS ile ayarlayarak güvenilir bağlantı sağlayın. Ne düşünüyorsunuz?\n\n#NetworkSecurity #Networking #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Never use default MAB timers on slow-booting industrial endpoints.",
+   "duration_seconds": 27.44,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Monday, 07-Dec-26 11:51:34 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AWTtr-ZsQ1hjBkoJx_lokTt\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅\nLinkedIn token'inin bitmesine 0 gun kaldi. OAuth 2.0 tools sayfasindan yeni token uret, LINKEDIN_ACCESS_TOKEN ve LINKEDIN_TOKEN_DATE secret'larini"
+   },
+   "file_id": "BAACAgQAAxkDAAII0GsXDla-CR1mX0Ih6dXM6gyg8fGWAAJsJgACoee5UHVnAR3Q150jPQQ",
+   "message_id": 2256
   }
  }
 }
