@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Sticky MAC Vanishes After Reload – Save Startup-Config Now",
   "Prevent Auto‑Config Pushes Outside Maintenance Windows",
   "DHCP Snooping starvation on user ports? Set 15 pps rate‑limit",
   "Never hardcode passwords in Python – use env vars or Ansible Vault",
@@ -100,7 +99,8 @@
   "Config Drift Detected? Alert First, Auto‑Remediate Later",
   "Never let DAI drop traffic – trust DHCP‑snooping uplinks & static ARP",
   "Time Sync Chaos? Fix Log Correlation with NTP Sync",
-  "Physical Jack Intrusions: Isolate Empty Ports in Blackhole VLAN"
+  "Physical Jack Intrusions: Isolate Empty Ports in Blackhole VLAN",
+  "Firewall Split-Brain Chaos: Wire HA Heartbeats Point-to-Point"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13367,6 +13367,36 @@
    },
    "file_id": "BAACAgQAAxkDAAII_msYT1EWdKIBz4LjqdyNU857KXrmAALHIQACoefBUJ4pL8jUhEjkPQQ",
    "message_id": 2302
+  },
+  "90a979de": {
+   "title": "Firewall Split-Brain Chaos: Wire HA Heartbeats Point-to-Point",
+   "description": "Routing firewall HA heartbeats over shared switching infrastructure risks severe split-brain outages during network congestion. Isolate your cluster state synchronization by wiring dedicated physical ports directly with crossover cables.\n\n#Shorts #FirewallHA #NetworkEngineering #CyberSecurity #HighAvailability #SysAdmin",
+   "tags": [
+    "FirewallHA",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "HighAvailability",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Never route firewall HA heartbeats across shared production switches. Routing them over shared infrastructure risks catastrophic split‑brain failovers when congestion drops probe packets. The fix? Dedicate physical interfaces on each chassis and link them directly with crossover cabling—immune to transit switch outages. Have you hit this in production? Drop a comment or save/share if it helped!",
+   "linkedin_caption": "Explore how routing firewall HA heartbeats over shared switches can cause split‑brain outages during congestion, and learn why wiring dedicated physical ports with crossover cables isolates the cluster state. Do you face this issue?\n\n——— Türkçe ———\n\nFirewall HA heartbeats’in shared switches üzerinden yönlendirilmesinin split‑brain outages oluşturabileceğini keşfedin, ve neden crossover cables ile özel fiziksel portlar bağlayarak cluster state’i izole ettiğini öğrenin. Bu durumu yaşıyor musunuz?\n\n#FirewallHA #NetworkEngineering #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Never route firewall HA heartbeats across shared production switches.",
+   "duration_seconds": 26.24,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Tuesday, 08-Dec-26 14:10:04 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AdbkUGydlWTA910luOIx9kB\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJAmsYgEB9OjDoR43zeGrWVqFvLmmIAALzHwACoefJUJHpVa15GCD-PQQ",
+   "message_id": 2306
   }
  }
 }
