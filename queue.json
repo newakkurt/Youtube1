@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Native VLAN 1 on Trunks Enables VLAN Hopping – Use Isolated VLAN",
   "Public Wi‑Fi Guest Network Leaks Traffic? Enable Client Isolation",
   "Sticky MAC Vanishes After Reload – Save Startup-Config Now",
   "Prevent Auto‑Config Pushes Outside Maintenance Windows",
@@ -100,7 +99,8 @@
   "Stop DAI traffic loss: Trust only uplinks & static ARP servers",
   "DAI err-disable? Trust only DHCP‑snooping uplinks & static ARP servers",
   "Config Drift Detected? Alert First, Auto‑Remediate Later",
-  "Never let DAI drop traffic – trust DHCP‑snooping uplinks & static ARP"
+  "Never let DAI drop traffic – trust DHCP‑snooping uplinks & static ARP",
+  "Time Sync Chaos? Fix Log Correlation with NTP Sync"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13307,6 +13307,36 @@
    },
    "file_id": "BAACAgQAAxkDAAII9GsX8lvF7TfxE6tlYeNQZhDINaEgAALbIAACoefBUE0iSzvw0VUAAT0E",
    "message_id": 2292
+  },
+  "a329fcd6": {
+   "title": "Time Sync Chaos? Fix Log Correlation with NTP Sync",
+   "description": "Time mismatches scramble timestamps, making event correlation impossible during crises. Verify NTP sync with ntpq -p or timedatectl status to ensure consistency.\n\n#Shorts #TimeSync #NetworkSecurity #CyberSecurity #NTP #LogCorrelation",
+   "tags": [
+    "TimeSync",
+    "NetworkSecurity",
+    "CyberSecurity",
+    "NTP",
+    "LogCorrelation",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop letting your switches, firewalls, and servers drift apart in time. Configure NTP to the same pool across all devices, set identical timezone on each device (e.g., UTC), and always verify time sync with ntpq -p after updates. Time mismatches scramble timestamps, making event correlation impossible during crises. Which of these have you hit in production? Tell me in the comments. #TimeSync #NTP #LogCorrelation #NetworkSecurity #CyberSecurity",
+   "linkedin_caption": "Time mismatches scramble timestamps, breaking event correlation during crises. Verify NTP sync with ntpq -p or timedatectl status to keep logs consistent. #TimeSync #NetworkSecurity #CyberSecurity Are you handling time sync issues?\n\n——— Türkçe ———\n\nZaman uyuşmazlıkları zaman damgalarını karıştırarak olay korelasyonunu zorlaştırır. Log tutarlılığını sağlamak için ntpq -p veya timedatectl status ile NTP senkronizasyonunu doğrulayın. #TimeSync #NetworkSecurity #CyberSecurity Zaman senkronizasyonu sorunlarını ele alıyor musunuz?\n\n#TimeSync #NetworkSecurity #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Stop letting your switches, firewalls, and servers drift apart in time.",
+   "duration_seconds": 20.14,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Tuesday, 08-Dec-26 09:03:51 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ABSLtH6ofXZmI-DzJ_iJpBm\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAII-msYOHpWFNwsCPqArDZ_khY2xL1WAAJNIQACoefBUPZkumoZBYziPQQ",
+   "message_id": 2298
   }
  }
 }
