@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Avoid Manual Port Restores: Set Err‑Disable Recovery Timer",
   "Native VLAN 1 on Trunks Enables VLAN Hopping – Use Isolated VLAN",
   "Public Wi‑Fi Guest Network Leaks Traffic? Enable Client Isolation",
   "Sticky MAC Vanishes After Reload – Save Startup-Config Now",
@@ -100,7 +99,8 @@
   "HA heartbeat failing? Isolate it on dedicated ports",
   "Stop DAI traffic loss: Trust only uplinks & static ARP servers",
   "DAI err-disable? Trust only DHCP‑snooping uplinks & static ARP servers",
-  "Config Drift Detected? Alert First, Auto‑Remediate Later"
+  "Config Drift Detected? Alert First, Auto‑Remediate Later",
+  "Never let DAI drop traffic – trust DHCP‑snooping uplinks & static ARP"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13277,6 +13277,36 @@
    },
    "file_id": "BAACAgQAAxkDAAII7msXzRaajBGg61bkCxOHOc0UjATTAAKYIAACoefBUL25X9JdC0ZRPQQ",
    "message_id": 2286
+  },
+  "79a39246": {
+   "title": "Never let DAI drop traffic – trust DHCP‑snooping uplinks & static ARP",
+   "description": "Dynamic ARP Inspection can silently drop legitimate traffic if trusted ports are mis‑configured. Learn the exact steps to trust only DHCP‑snooping uplinks and static ARP server ports.\n\n#Shorts #DAItrust #NetworkSecurity #Cisco #SysAdmin #NetworkEngineering",
+   "tags": [
+    "DAItrust",
+    "NetworkSecurity",
+    "Cisco",
+    "SysAdmin",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Did your DAI silently drop traffic? Trust only DHCP‑snooping uplinks and static ARP server ports, and keep every other port out of the trust list. That’s the simplest rule to stop legitimate traffic from vanishing. Which of these have you hit in production? Drop a comment. #DAItrust #NetworkSecurity #Cisco #SysAdmin #NetworkEngineering",
+   "linkedin_caption": "Dynamic ARP Inspection can silently drop legitimate traffic when trusted ports are mis‑configured. In this short video I show the exact steps to trust only DHCP‑snooping uplinks and static ARP server ports, keeping your network safe. How do you ensure only trusted ports?\n\n——— Türkçe ———\n\nDynamic ARP Inspection, güvenilir portlar yanlış yapılandırıldığında meşru trafiği sessizce düşürebilir. Bu kısa videoda yalnızca DHCP‑snooping uplink'lerini ve static ARP sunucu portlarını nasıl güvene alacağınızı adım adım gösteriyorum. Nasıl güvenilir portları sağlıyorsunuz?\n\n#DAItrust #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Never trust every port when DAI is active.",
+   "duration_seconds": 19.21,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Tuesday, 08-Dec-26 04:04:41 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AU7s1XGdnp5b2k7xyWfilN1\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAII9GsX8lvF7TfxE6tlYeNQZhDINaEgAALbIAACoefBUE0iSzvw0VUAAT0E",
+   "message_id": 2292
   }
  }
 }
