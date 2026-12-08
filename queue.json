@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Eliminate Wi‑Fi Handover Drops with 802.11r Fast BSS Transition",
   "Bulk password change script fails – test on one switch first",
   "Avoid Manual Port Restores: Set Err‑Disable Recovery Timer",
   "Native VLAN 1 on Trunks Enables VLAN Hopping – Use Isolated VLAN",
@@ -100,7 +99,8 @@
   "DAI Drops Server Traffic? Trust Uplinks and ARP ACLs",
   "Remove SNMPv2c Community Strings – Enable SNMPv3 authPriv",
   "HA heartbeat failing? Isolate it on dedicated ports",
-  "Stop DAI traffic loss: Trust only uplinks & static ARP servers"
+  "Stop DAI traffic loss: Trust only uplinks & static ARP servers",
+  "DAI err-disable? Trust only DHCP‑snooping uplinks & static ARP servers"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13217,6 +13217,36 @@
    },
    "file_id": "BAACAgQAAxkDAAII5GsXoSpQXOl6rP9Xf7eGiKMyz7M1AAJ6IAACoefBUF223uXTuzrWPQQ",
    "message_id": 2276
+  },
+  "2dbb1989": {
+   "title": "DAI err-disable? Trust only DHCP‑snooping uplinks & static ARP servers",
+   "description": "Learn the exact CLI steps to configure trusted ports when Dynamic ARP Inspection is enabled. Follow the rule: only DHCP‑snooping‑trusted uplinks and static ARP server ports should be marked as trusted.\n\n#Shorts #DAItrust #NetworkSecurity #Cisco #DAI #NetworkEngineering",
+   "tags": [
+    "DAItrust",
+    "NetworkSecurity",
+    "Cisco",
+    "DAI",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Never trust every port when DAI is on—trust only the right ones! Enable DHCP snooping on VLAN 10, mark your uplink Gi1/0/1 as trusted, and set the static ARP server (00:11:22:33:44:55) on that VLAN. Those are the only ports that become DAI‑trusted. Which of these have you hit in production? Comment below! #DAItrust #NetworkSecurity #Cisco #DHCPsnooping",
+   "linkedin_caption": "Learn the exact CLI steps to configure trusted ports when Dynamic ARP Inspection is enabled. Follow the rule: only DHCP‑snooping‑trusted uplinks and static ARP server ports should be marked as trusted. What challenges do you face when setting trusted ports? #DAItrust #NetworkSecurity #Cisco\n\n——— Türkçe ———\n\nDynamic ARP Inspection etkinken güvenli portları yapılandırmak için tam CLI adımlarını öğrenin. Kural: yalnızca DHCP‑snooping‑trusted uplink ve static ARP server portları güvenli olarak işaretlenmelidir. Ne tür zorluklarla karşılaşıyorsunuz? #DAItrust #NetworkSecurity #Cisco\n\n#DAItrust #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Never trust every port when DAI is on.",
+   "duration_seconds": 32.69,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Monday, 07-Dec-26 23:04:27 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A595C8EN28SrQeiJMvraE2N\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAII6GsXq_0Nom6kwlIkThDiXD3HOkrPAAJ_IAACoefBUHESgWSDW4GmPQQ",
+   "message_id": 2280
   }
  }
 }
