@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Broadcast storm knocks out VLAN – enable storm‑control trap or shutdown",
   "DHCP Snooping Bindings Vanish? Save DB with Custom Flash Path & Timeout",
   "Root Guard Misuse on Access Ports – Enable Only on Edge Trunks",
   "Eliminate Wi‑Fi Handover Drops with 802.11r Fast BSS Transition",
@@ -100,7 +99,8 @@
   "DHCP Snooping Rate‑Limit on Untrusted Ports Stops Storms",
   "Golden Config Drift? Auto‑Compare Live Settings with Ansible",
   "MAB Drops Slow Devices: Fix Reauth & Inactivity Timers",
-  "DAI Drops Server Traffic? Trust Uplinks and ARP ACLs"
+  "DAI Drops Server Traffic? Trust Uplinks and ARP ACLs",
+  "Remove SNMPv2c Community Strings – Enable SNMPv3 authPriv"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13127,6 +13127,36 @@
    },
    "file_id": "BAACAgQAAxkDAAII1GsXTiUaoyi3KH2VoMA7hpGF-4w4AAK7JgACoee5UEWCKj_ZzfwLPQQ",
    "message_id": 2260
+  },
+  "163b5b42": {
+   "title": "Remove SNMPv2c Community Strings – Enable SNMPv3 authPriv",
+   "description": "Learn how to retire risky SNMPv2c community strings and secure your network with SNMPv3 authPriv. Includes CLI steps and guidance for legacy equipment.\n\n#Shorts #SNMPv3Upgrade #NetworkSecurity #Cybersecurity #SNMP #ITOps",
+   "tags": [
+    "SNMPv3Upgrade",
+    "NetworkSecurity",
+    "Cybersecurity",
+    "SNMP",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop leaving your network exposed—switch to SNMPv3 authPriv now!\n\nSNMPv2c community strings are a known risk. Retire them by creating a v3 group with privacy and adding users with SHA‑256 auth and AES‑128 privacy. The CLI is straightforward: snmp-server group SEC v3 priv … and snmp-server user admin SEC v3 auth sha MyAuthPass priv aes 128 MyPrivPass.\n\nIf your gear can’t support authPriv, either push a firmware upgrade or isolate the device with ACLs so only trusted systems can query SNMP.\n\nHave you hit this in production yet? Comment below or save to your playbook. #SNMPv3Upgrade #NetworkSecurity #Cybersecurity #SNMP #ITOps",
+   "linkedin_caption": "Discover how to retire risky SNMPv2c community strings and protect your infrastructure by enabling SNMPv3 authPriv. The video walks through CLI steps and offers guidance for legacy gear. Ready to strengthen your network?\n\n——— Türkçe ———\n\nRiskli SNMPv2c community stringlerini kaldırıp SNMPv3 authPriv ile altyapınızı korumayı keşfedin. Video, CLI adımlarını gösteriyor ve eski ekipmanlar için rehberlik sağlıyor. Ağ güvenliğinizi bugün nasıl güçlendireceksiniz?\n\n#SNMPv3Upgrade #NetworkSecurity #Cybersecurity",
+   "status": "yt_failed",
+   "hook": "Stop using SNMPv2c community strings on any device.",
+   "duration_seconds": 29.72,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Monday, 07-Dec-26 19:10:28 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A8zcVEZ0T5pz-t1OGlfgqJD\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAII2GsXdSf-RpOLGkjOS-A4ihNduFQvAAJWIAACoefBUKYPoxoqY-HkPQQ",
+   "message_id": 2264
   }
  }
 }
