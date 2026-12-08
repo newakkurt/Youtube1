@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Bulk password change script fails – test on one switch first",
   "Avoid Manual Port Restores: Set Err‑Disable Recovery Timer",
   "Native VLAN 1 on Trunks Enables VLAN Hopping – Use Isolated VLAN",
   "Public Wi‑Fi Guest Network Leaks Traffic? Enable Client Isolation",
@@ -100,7 +99,8 @@
   "Remove SNMPv2c Community Strings – Enable SNMPv3 authPriv",
   "HA heartbeat failing? Isolate it on dedicated ports",
   "Stop DAI traffic loss: Trust only uplinks & static ARP servers",
-  "DAI err-disable? Trust only DHCP‑snooping uplinks & static ARP servers"
+  "DAI err-disable? Trust only DHCP‑snooping uplinks & static ARP servers",
+  "Config Drift Detected? Alert First, Auto‑Remediate Later"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13247,6 +13247,36 @@
    },
    "file_id": "BAACAgQAAxkDAAII6GsXq_0Nom6kwlIkThDiXD3HOkrPAAJ_IAACoefBUHESgWSDW4GmPQQ",
    "message_id": 2280
+  },
+  "332fdfd5": {
+   "title": "Config Drift Detected? Alert First, Auto‑Remediate Later",
+   "description": "Detecting configuration drift without proper alerts can cause silent outages. This short shows how to set up notifications and an approval gate to keep your network safe.\n\n#Shorts #ConfigAlert #NetworkSecurity #Automation #DevOps #Cisco",
+   "tags": [
+    "ConfigAlert",
+    "NetworkSecurity",
+    "Automation",
+    "DevOps",
+    "Cisco",
+    "Shorts"
+   ],
+   "instagram_caption": "Your network just changed—are you sure it's safe? \n\nNever auto‑fix a live config change without first raising an alert. Use Cisco’s Config‑Change Notification and forward syslogs to your SIEM so you’re always in the loop. \n\nAdd a GitOps approval gate in Jenkins—any deviation from the approved template will generate a ticket. Keep the rule simple: alert first, then verify, before any auto‑remediation. \n\nWhich of these steps are you using in production? Drop a comment! \n\n#ConfigAlert #NetworkSecurity #Automation #DevOps #Cisco",
+   "linkedin_caption": "Config Drift Detected? Alert First, Auto‑Remediate Later – silent outages arise when drift isn’t flagged. This short demonstrates how to set up notifications and an approval gate so your network remains secure. How do you tackle config drift?\n\n——— Türkçe ———\n\nConfig Drift Detected? Alert First, Auto‑Remediate Later – yapılandırma kayması uyarı almadığında sessiz kesintilere yol açabilir. Bu kısa videoda, bildirimleri ve bir approval gate’i nasıl yapılandıracağınızı gösteriyoruz, ağınızın güvenliğini koruyarak. Yapılandırma kaymasını nasıl yönetiyorsunuz?\n\n#ConfigAlert #NetworkSecurity #Automation",
+   "status": "yt_failed",
+   "hook": "Never auto‑fix a live config change without raising an alert.",
+   "duration_seconds": 23.14,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Tuesday, 08-Dec-26 01:25:40 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ADyX-23FEkqPEc45LjsVQv0\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAII7msXzRaajBGg61bkCxOHOc0UjATTAAKYIAACoefBUL25X9JdC0ZRPQQ",
+   "message_id": 2286
   }
  }
 }
