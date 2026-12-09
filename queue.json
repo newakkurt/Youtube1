@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Block Auto Config Pushes Outside Maintenance – Enable MAINTENANCE_MODE",
   "Clean Fiber Patch Cables: Stop High dBm Loss & Link Drops",
   "Automation Failure Halts Config Push: Enable any_errors_fatal",
   "Schedule off‑hours failover drills to avoid WAN outages",
@@ -100,7 +99,8 @@
   "Double-Tagging VLAN Hopping: Set Native VLAN to an Unused ID",
   "Enforce MFA on VPN – Stop Password‑Only Phishing Risk",
   "Stop config drift: Use Git for network backups",
-  "Default VLAN 1 on Trunks? Block VLAN Hopping with a Dummy ID"
+  "Default VLAN 1 on Trunks? Block VLAN Hopping with a Dummy ID",
+  "DHCP Snooping Rate‑Limit Missing? Prevent IP Pool Exhaustion"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13547,6 +13547,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJHmsZGm0MCoJphGAO_7b7NTTP2fLMAAIDIgACO-_RUIJwU-zNAAE0HD0E",
    "message_id": 2334
+  },
+  "1bbb026b": {
+   "title": "DHCP Snooping Rate‑Limit Missing? Prevent IP Pool Exhaustion",
+   "description": "Leaving untrusted ports unregulated lets a single device consume the entire DHCP pool, locking out the server. Apply DHCP snooping with a 15 pps rate‑limit to protect against starvation attacks.\n\n#Shorts #DHCPRateLimit #NetworkSecurity #CiscoSwitches #DHCP #NetworkEngineering",
+   "tags": [
+    "DHCPRateLimit",
+    "NetworkSecurity",
+    "CiscoSwitches",
+    "DHCP",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Untrusted ports can steal every address from your DHCP pool. Enable DHCP snooping globally, trust only uplink ports and set a 15 pps limit on every untrusted interface. Always cap untrusted ports – it stops starvation attacks. Which of these have you hit in production? Tell me in the comments.\n#DHCPRateLimit #NetworkSecurity #CiscoSwitches #NetworkEngineering",
+   "linkedin_caption": "A missing DHCP snooping rate‑limit can let an untrusted port drain your entire IP pool. The video shows how setting a 15 pps limit on your Cisco switches stops starvation attacks. Secure your network and keep the server alive. How do you protect your DHCP pool?\n\n——— Türkçe ———\n\nDHCP snooping rate‑limit eksikliği, güvensiz bir portun tüm IP havuzunu tüketmesine izin verir. Video, 15 pps limiti uygulayarak Cisco anahtarlarında açlık saldırılarını durdurmanın yolunu gösterir. Ağınızı güvence altına alın. DHCP havuzunuzu nasıl koruyorsunuz?\n\n#DHCPRateLimit #NetworkSecurity #CiscoSwitches",
+   "status": "yt_failed",
+   "hook": "Untrusted ports can steal every address from your DHCP pool.",
+   "duration_seconds": 20.59,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Wednesday, 09-Dec-26 04:05:11 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"APzse6DYL0ZfSFbzvuNpyiV\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJJGsZQ_o6XWQZjR7J2hEZSs3MVcFcAAJBIgACO-_RUHdUsuwx7TXWPQQ",
+   "message_id": 2340
   }
  }
 }
