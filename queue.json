@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Untrusted ports get DHCP starvation – set per‑port rate limit",
   "Stop LLDP/CDP Leaks: Disable Discovery on All Ports",
   "Block Auto Config Pushes Outside Maintenance – Enable MAINTENANCE_MODE",
   "Clean Fiber Patch Cables: Stop High dBm Loss & Link Drops",
@@ -100,7 +99,8 @@
   "Firewall Split-Brain Chaos: Wire HA Heartbeats Point-to-Point",
   "Avoid Unexpected PSU & Fan Outages – Enable SNMP EnvMon Traps",
   "Double-Tagging VLAN Hopping: Set Native VLAN to an Unused ID",
-  "Enforce MFA on VPN – Stop Password‑Only Phishing Risk"
+  "Enforce MFA on VPN – Stop Password‑Only Phishing Risk",
+  "Stop config drift: Use Git for network backups"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13487,6 +13487,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJEmsY0XhtbE9-gKfNr3YUEY_ep5bwAAIjIAACoefJUI3dLNnGjEsNPQQ",
    "message_id": 2322
+  },
+  "c222da52": {
+   "title": "Stop config drift: Use Git for network backups",
+   "description": "Learn how to lock down network configuration changes by storing them in Git. Track who made each edit and when, eliminating drift and audit headaches.\n\n#Shorts #GitConfig #NetworkEngineering #CyberSecurity #VersionControl #Automation",
+   "tags": [
+    "GitConfig",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "VersionControl",
+    "Automation",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop saving configs on random USB drives today.\n\nCommit every change to a Git repository, tag commits with author and timestamp, and keep daily version control. Audits become painless and drift is eliminated.\n\nWhich of these have you hit in production? Tell me in the comments.\n\n#GitConfig #NetworkEngineering #CyberSecurity #VersionControl #Automation",
+   "linkedin_caption": "Discover how storing network configurations in Git can lock down changes, reveal who edited what and when, and erase drift and audit headaches. Bring version control to your infrastructure and keep your network reliable. How do you keep configs consistent?\n\n——— Türkçe ———\n\nNetwork konfigürasyonlarını Git’te saklayarak değişiklikleri kilitlemeyi, kim ne zaman neyi düzenlediğini görmeyi ve drift ile denetim sıkıntılarını ortadan kaldırmayı öğrenin. Altyapınıza sürüm kontrolü ekleyin ve ağınızın güvenilirliğini artırın. Konfigürasyonları nasıl tutarsınız?\n\n#GitConfig #NetworkEngineering #Automation",
+   "status": "yt_failed",
+   "hook": "Stop saving configs on random USB drives today.",
+   "duration_seconds": 17.89,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Tuesday, 08-Dec-26 23:04:37 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ARU84qefteD0rX6PLzDyMOR\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJGGsY_Yq4eg91snk97F_WT5dUxRXKAAK5JQACO-_JUA9KCWa4veshPQQ",
+   "message_id": 2328
   }
  }
 }
