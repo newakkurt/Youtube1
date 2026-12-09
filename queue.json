@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Automation Failure Halts Config Push: Enable any_errors_fatal",
   "Schedule off‑hours failover drills to avoid WAN outages",
   "Limit MACs per Port to Prevent Port‑Security Err‑Disable",
   "Stop Config Drift Chaos: Use Golden Templates & Alerts",
@@ -100,7 +99,8 @@
   "Stop config drift: Use Git for network backups",
   "Default VLAN 1 on Trunks? Block VLAN Hopping with a Dummy ID",
   "DHCP Snooping Rate‑Limit Missing? Prevent IP Pool Exhaustion",
-  "MAB timers dropping printers – set longer reauth & fail‑open VLAN"
+  "MAB timers dropping printers – set longer reauth & fail‑open VLAN",
+  "Prevent ARP Bloat: Disable Proxy ARP on L3 Ports"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13607,6 +13607,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJKmsZjDFR0caLiJsY4_91wYkPlFxOAAKsIgACO-_RUHYF9iI0YN0GPQQ",
    "message_id": 2346
+  },
+  "bd46715d": {
+   "title": "Prevent ARP Bloat: Disable Proxy ARP on L3 Ports",
+   "description": "Leaving Proxy ARP enabled on your Layer 3 interfaces invites broadcast storms and bloats switch memory. Learn why disabling it with no ip proxy-arp protects your routing tables.\n\n#Shorts #ProxyARP #NetworkEngineering #Cisco #CyberSecurity #SysAdmin",
+   "tags": [
+    "ProxyARP",
+    "NetworkEngineering",
+    "Cisco",
+    "CyberSecurity",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Think Proxy ARP is harmless? Think again.\n\nLeaving it enabled on your Layer‑3 interfaces lets the switch answer every ARP request, filling memory with bogus entries and turning a simple lookup into a broadcast storm. Run \"no ip proxy-arp\" on each routed port and SVI, and keep it off unless a legacy device explicitly demands it.\n\nHave you hit ARP bloat in production? Tell me in the comments.\n\n#ARP #NetworkSecurity #Cisco #SysAdmin #Networking",
+   "linkedin_caption": "Proxy ARP left active on L3 ports can trigger broadcast storms and fill switch memory, risking your routing tables. Discover how turning it off with the ‘no ip proxy-arp’ command keeps your network clean and efficient. Are you ready to protect your infrastructure?\n\n——— Türkçe ———\n\nProxy ARP aktif bırakıldığında L3 portlarda broadcast storm’ları tetikleyebilir ve switch belleğini doldurarak routing tablolarınızı tehlikeye atabilir. ‘no ip proxy-arp’ komutuyla kapatmanın ağınızı nasıl temiz ve verimli tuttuğunu keşfedin. Altyapınızı korumaya hazır mısınız?\n\n#ProxyARP #NetworkEngineering #Cisco",
+   "status": "yt_failed",
+   "hook": "Leaving Proxy ARP enabled silently bloats your router's ARP table.",
+   "duration_seconds": 26.59,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Wednesday, 09-Dec-26 13:14:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AObu8wVztQS-SUQKhFvn7X9\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJLWsZxKloUQprd3j_D9_l02UqoiAOAAI1IwACO-_RUEemUt7Npe4-PQQ",
+   "message_id": 2349
   }
  }
 }
