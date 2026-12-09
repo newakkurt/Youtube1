@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Never hardcode passwords in Python – use env vars or Ansible Vault",
   "Untrusted ports get DHCP starvation – set per‑port rate limit",
   "Stop LLDP/CDP Leaks: Disable Discovery on All Ports",
   "Block Auto Config Pushes Outside Maintenance – Enable MAINTENANCE_MODE",
@@ -100,7 +99,8 @@
   "Physical Jack Intrusions: Isolate Empty Ports in Blackhole VLAN",
   "Firewall Split-Brain Chaos: Wire HA Heartbeats Point-to-Point",
   "Avoid Unexpected PSU & Fan Outages – Enable SNMP EnvMon Traps",
-  "Double-Tagging VLAN Hopping: Set Native VLAN to an Unused ID"
+  "Double-Tagging VLAN Hopping: Set Native VLAN to an Unused ID",
+  "Enforce MFA on VPN – Stop Password‑Only Phishing Risk"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13457,6 +13457,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJDGsYxcuLjoOIPeoI-JbfLdwNdK48AAIgIAACoefJUEWlAAG8vaZeyz0E",
    "message_id": 2316
+  },
+  "03fc7b11": {
+   "title": "Enforce MFA on VPN – Stop Password‑Only Phishing Risk",
+   "description": "Password‑only VPN connections are a phishing magnet. Enforce multi‑factor authentication on all IPsec and SSL VPNs to close the gap.\n\n#Shorts #VPNMFA #NetworkSecurity #Cybersecurity #VPN #MFA",
+   "tags": [
+    "VPNMFA",
+    "NetworkSecurity",
+    "Cybersecurity",
+    "VPN",
+    "MFA",
+    "Shorts"
+   ],
+   "instagram_caption": "Password‑only VPN? That’s a phishing magnet. \n\nNever allow VPN access with just a password—enable MFA on all IPsec and SSL tunnels through RADIUS‑based two‑factor on the gateway. \n\nHave you enforced MFA on your VPN yet? Tell me in the comments. \n\n#VPNMFA #NetworkSecurity #Cybersecurity #MFA #IPsec",
+   "linkedin_caption": "Password‑only VPN connections are a phishing magnet. Enforce MFA on all IPsec and SSL VPNs to close the gap. Implementing MFA is a simple but powerful step that protects your users from credential theft. Are you ready to strengthen your network’s defenses?\n\n——— Türkçe ———\n\nPassword‑only VPN bağlantıları phishing tuzağıdır. Tüm IPsec ve SSL VPN’lerde MFA uygulayarak boşluğu kapatın. MFA’yı uygulamak, kullanıcılarınızı kimlik avına karşı koruyan basit ama güçlü bir adımdır. Ağ savunmanızı güçlendirmeye hazır mısınız?\n\n#VPNMFA #NetworkSecurity #Cybersecurity",
+   "status": "yt_failed",
+   "hook": "Never allow VPN access with only a password.",
+   "duration_seconds": 21.66,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Tuesday, 08-Dec-26 19:56:37 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ar_gf-LzhyFJkgJrsUjES-r\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJEmsY0XhtbE9-gKfNr3YUEY_ep5bwAAIjIAACoefJUI3dLNnGjEsNPQQ",
+   "message_id": 2322
   }
  }
 }
