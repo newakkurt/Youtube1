@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DHCP Snooping starvation on user ports? Set 15 pps rate‑limit",
   "Never hardcode passwords in Python – use env vars or Ansible Vault",
   "Untrusted ports get DHCP starvation – set per‑port rate limit",
   "Stop LLDP/CDP Leaks: Disable Discovery on All Ports",
@@ -100,7 +99,8 @@
   "Time Sync Chaos? Fix Log Correlation with NTP Sync",
   "Physical Jack Intrusions: Isolate Empty Ports in Blackhole VLAN",
   "Firewall Split-Brain Chaos: Wire HA Heartbeats Point-to-Point",
-  "Avoid Unexpected PSU & Fan Outages – Enable SNMP EnvMon Traps"
+  "Avoid Unexpected PSU & Fan Outages – Enable SNMP EnvMon Traps",
+  "Double-Tagging VLAN Hopping: Set Native VLAN to an Unused ID"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13427,6 +13427,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJCGsYpH-3r4t4XMiIQiV-X8MXB0GEAAIOIAACoefJUMvnS11RY8_tPQQ",
    "message_id": 2312
+  },
+  "fa453579": {
+   "title": "Double-Tagging VLAN Hopping: Set Native VLAN to an Unused ID",
+   "description": "Leaving trunk native VLANs set to default VLAN 1 makes switches vulnerable to double-tagging VLAN hopping exploits. Secure your 802.1Q trunks by assigning an isolated, unused VLAN ID on both endpoints.\n\n#Shorts #vlanhopping #networking #cybersecurity #cisco #networkengineer",
+   "tags": [
+    "vlanhopping",
+    "networking",
+    "cybersecurity",
+    "cisco",
+    "networkengineer",
+    "Shorts"
+   ],
+   "instagram_caption": "Your trunk’s default VLAN 1 could be the gateway for a double‑tagging attack.  Attackers slip an outer VLAN 1 tag past the switch, sneaking nested packets into isolated subnets.  The fix is simple: set a unique, unused VLAN ID on both trunk ends—e.g., run switchport trunk native vlan 999.  Keep the native ID unrouted across the enterprise.  Have you assigned a dedicated native VLAN on your trunks yet?  Let me know in the comments! #vlanhopping #networksecurity #cisco #networkengineering #cybersecurity",
+   "linkedin_caption": "Double‑Tagging VLAN Hopping is a real threat when trunk native VLANs stay at the default VLAN 1. Set a unique, unused VLAN ID on both ends to lock down 802.1Q trunks. How do you secure your infrastructure? #vlanhopping #networking #cybersecurity\n\n——— Türkçe ———\n\nDouble‑Tagging VLAN Hopping, trunk native VLAN’ların varsayılan VLAN 1’de kalması durumunda gerçek bir tehdittir. Her iki uçta izole, kullanılmayan bir VLAN ID atayarak 802.1Q trunk’ları güvenli hâle getirin. Altyapınızı nasıl koruyorsunuz? #vlanhopping #networking #cybersecurity\n\n#vlanhopping #networking #cybersecurity",
+   "status": "yt_failed",
+   "hook": "Default native VLAN one on trunks exposes your network to double-tagging attacks.",
+   "duration_seconds": 26.84,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Tuesday, 08-Dec-26 19:06:49 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AMX2hMD55_b51bcSStTW40S\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJDGsYxcuLjoOIPeoI-JbfLdwNdK48AAIgIAACoefJUEWlAAG8vaZeyz0E",
+   "message_id": 2316
   }
  }
 }
