@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop Static‑IP Devices Dropping: Add DHCP Snooping Static Bindings",
   "Prevent Fiber Link Collapse: Enable UDLD Globally and Per Interface",
   "No rollback plan? Config changes crash network – enforce Management",
   "MTU mismatch stalls SAN traffic – set Jumbo 9000 on every port",
@@ -100,7 +99,8 @@
   "Prevent ARP Bloat: Disable Proxy ARP on L3 Ports",
   "Never use VLAN 1 as native – Dummy VLAN & Blackhole fix",
   "Starvation Attacks Lock DHCP Pools: Rate Limit Access Ports",
-  "Untracked CLI Changes? Audit Golden Configs via rConfig"
+  "Untracked CLI Changes? Audit Golden Configs via rConfig",
+  "Sticky MAC Vanishes After Reboot? Save to Startup-Config"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13727,6 +13727,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJO2saM3IlrttLar8YVSawc63LeDsKAAJhHAACO-_ZUC85ocY3NOqePQQ",
    "message_id": 2363
+  },
+  "9f7eee78": {
+   "title": "Sticky MAC Vanishes After Reboot? Save to Startup-Config",
+   "description": "Using sticky MAC as a basic anti-spoofing tool is useful, but it disappears when the switch restarts unless you save the configuration. Run the proper save command and regularly audit learned MAC addresses, combined with DHCP snooping and ACLs, to keep your network secure.\n\n#Shorts #StickyMAC #NetworkSecurity #Cisco #PortSecurity #NetworkEngineering",
+   "tags": [
+    "StickyMAC",
+    "NetworkSecurity",
+    "Cisco",
+    "PortSecurity",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever notice your sticky MACs vanish after a reboot? That’s a silent security hole.\n\nEnable port‑security with the sticky option, then run `copy running-config startup-config` (or `write memory`) so the MACs stick. Audit learned MACs daily and layer on DHCP snooping and ACLs for extra protection.\n\nWhat other safeguards are you using in production? Drop a comment. \n\n#StickyMAC #PortSecurity #NetworkSecurity #Cisco #NetworkEngineering",
+   "linkedin_caption": "Sticky MAC is a handy anti‑spoofing tool, but it disappears when the switch reboots unless you save the configuration. Remember to run the proper save command and regularly audit learned MAC addresses, alongside DHCP snooping and ACLs, to keep your network secure. How do you ensure sticky MAC persistence in your network?\n\n——— Türkçe ———\n\nSticky MAC, temel bir anti‑spoofing aracı olarak faydalıdır ancak anahtar yeniden başlatıldığında yapılandırmayı kaydetmezseniz kaybolur. Doğru kaydetme komutunu çalıştırın ve öğrenilen MAC adreslerini düzenli olarak denetleyin; DHCP snooping ve ACL'lerle birlikte ağınızı güvenli tutun. Ağınızda sticky MAC kalıcılığını nasıl sağlıyorsunuz?\n\n#NetworkSecurity #Cisco #PortSecurity",
+   "status": "yt_failed",
+   "hook": "Never let sticky MAC disappear after a reboot.",
+   "duration_seconds": 21.96,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Wednesday, 09-Dec-26 23:05:21 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AsOVZDSNjWXwLKhl_SS07ws\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJQWsaTzSizkGXaG_4r9nP73FZpR2LAAJtHAACO-_ZUFdE_InR7wQxPQQ",
+   "message_id": 2369
   }
  }
 }
