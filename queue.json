@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Limit MACs per Port to Prevent Port‑Security Err‑Disable",
   "Stop Config Drift Chaos: Use Golden Templates & Alerts",
   "Stop Static‑IP Devices Dropping: Add DHCP Snooping Static Bindings",
   "Prevent Fiber Link Collapse: Enable UDLD Globally and Per Interface",
@@ -100,7 +99,8 @@
   "DHCP Snooping Rate‑Limit Missing? Prevent IP Pool Exhaustion",
   "MAB timers dropping printers – set longer reauth & fail‑open VLAN",
   "Prevent ARP Bloat: Disable Proxy ARP on L3 Ports",
-  "Never use VLAN 1 as native – Dummy VLAN & Blackhole fix"
+  "Never use VLAN 1 as native – Dummy VLAN & Blackhole fix",
+  "Starvation Attacks Lock DHCP Pools: Rate Limit Access Ports"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13667,6 +13667,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJM2sZ_OP4eTVbAAHLJsNX29iC7w-dDQACcSMAAjvv0VBGJJCNxcxxKT0E",
    "message_id": 2355
+  },
+  "3ba173c7": {
+   "title": "Starvation Attacks Lock DHCP Pools: Rate Limit Access Ports",
+   "description": "Failing to rate-limit DHCP requests on untrusted ports allows rogue machines or starvation attacks to exhaust IP pools. Enforce a strict rate limit like fifteen packets per second to safeguard your server and subnet.\n\n#Shorts #DHCPSnooping #NetworkEngineering #CyberSecurity #SysAdmin #Cisco",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "SysAdmin",
+    "Cisco",
+    "Shorts"
+   ],
+   "instagram_caption": "Untrusted user ports left unthrottled? That's a recipe for DHCP exhaustion. A single broken or rogue host can flood discovery packets and lock your DHCP server. The fix? Apply a DHCP snooping rate‑limit of 15 packets per second on every untrusted access interface and clamp ingress broadcast rates before a bad actor drains your subnet.\n\nWhich of these have you hit in production? Tell me in the comments.\n\n#DHCPSnooping #NetworkEngineering #CyberSecurity #SysAdmin #Cisco",
+   "linkedin_caption": "Failing to rate-limit DHCP requests on untrusted ports allows rogue machines or starvation attacks to exhaust and lock IP pools. Enforce a strict rate limit like fifteen packets per second on access ports to safeguard your server and subnet. Do you rate-limit your access ports?\n\n——— Türkçe ———\n\nUntrusted port'larda DHCP isteklerine rate limit uygulamamak, rogue makinelerin veya starvation attack'lerin IP pool'ları tüketip kilitlemesine yol açar. Server ve subnet'inizi korumak için access port'larda saniyede 15 paket gibi katı bir rate limit uygulayın. Access port'larınızda rate limit uyguluyor musunuz?\n\n#DHCPSnooping #NetworkEngineering #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Never leave untrusted user ports unthrottled under DHCP snooping.",
+   "duration_seconds": 26.66,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Wednesday, 09-Dec-26 19:08:42 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A1dNXdXUlVKPxR6lJsdjptB\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJN2saF73GoljGzv3QmdW8UdY8UUdNAAJdHAACO-_ZUKATdtu3IwlxPQQ",
+   "message_id": 2359
   }
  }
 }
