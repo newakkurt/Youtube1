@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent Fiber Link Collapse: Enable UDLD Globally and Per Interface",
   "No rollback plan? Config changes crash network – enforce Management",
   "MTU mismatch stalls SAN traffic – set Jumbo 9000 on every port",
   "Guest Wi‑Fi users can sniff traffic – enable Client Isolation",
@@ -100,7 +99,8 @@
   "Never use VLAN 1 as native – Dummy VLAN & Blackhole fix",
   "Starvation Attacks Lock DHCP Pools: Rate Limit Access Ports",
   "Untracked CLI Changes? Audit Golden Configs via rConfig",
-  "Sticky MAC Vanishes After Reboot? Save to Startup-Config"
+  "Sticky MAC Vanishes After Reboot? Save to Startup-Config",
+  "Broadcast storm kills VLAN? Set storm‑control trap or shutdown"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13757,6 +13757,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJQWsaTzSizkGXaG_4r9nP73FZpR2LAAJtHAACO-_ZUFdE_InR7wQxPQQ",
    "message_id": 2369
+  },
+  "bd753c50": {
+   "title": "Broadcast storm kills VLAN? Set storm‑control trap or shutdown",
+   "description": "Broadcast storms caused by loops or faulty NICs can take down an entire VLAN. Learn how to set storm‑control thresholds and choose trap or shutdown actions to keep your network safe.\n\n#Shorts #stormcontrol #networking #cybersecurity #networkengineer #datacenter",
+   "tags": [
+    "stormcontrol",
+    "networking",
+    "cybersecurity",
+    "networkengineer",
+    "datacenter",
+    "Shorts"
+   ],
+   "instagram_caption": "A loop or bad NIC can blow up your whole VLAN in seconds—don’t let it happen. Set storm‑control on every access port, cap the bandwidth, and decide whether to trap or automatically shut the port down. Protect every VLAN. Have you ever seen a broadcast storm crash production? Drop a comment or share this with your team. #stormcontrol #networking #cybersecurity #datacenter #networkengineer",
+   "linkedin_caption": "Broadcast storms can bring an entire VLAN down. In this short video we show how to set storm‑control thresholds and decide between trap or shutdown to safeguard your network. Stay ahead of disruption by mastering storm‑control settings. Are you ready to protect your VLAN?\n\n——— Türkçe ———\n\nBroadcast storm'lar bir VLAN'ı tamamen çökertebilir. Bu kısa videoda, storm‑control eşiklerini nasıl ayarlayacağınızı ve ağınızı korumak için trap veya shutdown seçenekleri arasından nasıl seçim yapacağınızı gösteriyoruz. Boşluklara karşı önceden önlem alarak storm‑control ayarlarını öğrenin. VLAN'nızı korumaya hazır mısınız?\n\n#Shorts #stormcontrol #networking",
+   "status": "yt_failed",
+   "hook": "Never let a loop or bad NIC cripple your VLAN.",
+   "duration_seconds": 19.9,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Wednesday, 09-Dec-26 23:55:58 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AduhxVuMBkJRq4N5a__1b7W\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJR2saWxEObzoT4b8KmL6yBZTOKeOEAAJ2HAACO-_ZUP3aUlUitqzsPQQ",
+   "message_id": 2375
   }
  }
 }
