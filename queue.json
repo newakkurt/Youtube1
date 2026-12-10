@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "No rollback plan? Config changes crash network – enforce Management",
   "MTU mismatch stalls SAN traffic – set Jumbo 9000 on every port",
   "Guest Wi‑Fi users can sniff traffic – enable Client Isolation",
   "BGP Route Leaking Breaks Transit: Filter with AS-Path ACLs",
@@ -100,7 +99,8 @@
   "Starvation Attacks Lock DHCP Pools: Rate Limit Access Ports",
   "Untracked CLI Changes? Audit Golden Configs via rConfig",
   "Sticky MAC Vanishes After Reboot? Save to Startup-Config",
-  "Broadcast storm kills VLAN? Set storm‑control trap or shutdown"
+  "Broadcast storm kills VLAN? Set storm‑control trap or shutdown",
+  "Telnet & HTTP Open? Close Them and Lock SSH to Bastion"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13787,6 +13787,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJR2saWxEObzoT4b8KmL6yBZTOKeOEAAJ2HAACO-_ZUP3aUlUitqzsPQQ",
    "message_id": 2375
+  },
+  "a4d3f534": {
+   "title": "Telnet & HTTP Open? Close Them and Lock SSH to Bastion",
+   "description": "Secure your switches by disabling Telnet and HTTP, then restrict SSH access to a trusted bastion host using an ACL. Follow these exact commands to harden remote management and eliminate unnecessary attack surfaces.\n\n#Shorts #SSHHardening #NetworkSecurity #Cisco #SysAdmin #CyberDefense",
+   "tags": [
+    "SSHHardening",
+    "NetworkSecurity",
+    "Cisco",
+    "SysAdmin",
+    "CyberDefense",
+    "Shorts"
+   ],
+   "instagram_caption": "Is your switch still speaking Telnet or HTTP?\n\nDisable those services and lock SSH to only your trusted bastion. Use an ACL to allow the bastion IP on vty lines, then enable SSH v2. This removes a common attack surface for remote management.\n\nHave you hardened your switches like this? Comment below or save this for your checklist!\n\n#SSHHardening #NetworkSecurity #Cisco #SysAdmin #CyberDefense",
+   "linkedin_caption": "Learn how to harden remote management: disable Telnet and HTTP on your switches, then lock SSH access to a trusted bastion host with an ACL. Eliminate unnecessary attack surfaces and strengthen your network. What steps will you take to secure your network?\n\n——— Türkçe ———\n\nUzak yönetimi güçlendirmek için switchlerinizi Telnet ve HTTP'yi devre dışı bırakın, ardından SSH erişimini ACL kullanarak güvenilir bir bastion hostuna kilitleyin. Gereksiz saldırı yüzeylerini ortadan kaldırın ve ağınızı güçlendirin. Ağınızı korumak için hangi adımları atacaksınız?\n\n#SSHHardening #NetworkSecurity #SysAdmin",
+   "status": "yt_failed",
+   "hook": "Never leave Telnet or HTTP open on your switches.",
+   "duration_seconds": 33.62,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 10-Dec-26 01:07:18 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A7bGxqGlUgh8E9kV2w9m7bG\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJS2saa8p-QVi50prjyAQebIHCzc5cAAKOHAACO-_ZUHoCfjqmsQ6WPQQ",
+   "message_id": 2379
   }
  }
 }
