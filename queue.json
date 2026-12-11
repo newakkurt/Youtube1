@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DAI Drops Legitimate Packets: Set Proper Trust Ports",
   "DHCP Snooping bindings disappear after reload – save to flash or TFTP",
   "Neighbor discovery leaks? Turn off LLDP and CDP on every port",
   "Prevent DHCP Starvation: Rate‑Limit Untrusted Ports",
@@ -100,7 +99,8 @@
   "Config Drift Alert First, Auto‑Fix Later – Prevent Unexpected Outages",
   "Storm Locks VLAN? Configure Storm-Control Thresholds & Action",
   "Fake Route Announcements? Enable OSPF Area & EIGRP MD5 Authentication",
-  "Switch reload empties snooping DB – Save bindings to flash"
+  "Switch reload empties snooping DB – Save bindings to flash",
+  "Stop route leaks: Block unwanted BGP announcements with AS-Path ACL"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14057,6 +14057,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJbWsbvPw9BlRqULrtrnjPmLMLDJQLAAINIgAC-g7gUDubEs9bC_GjPQQ",
    "message_id": 2413
+  },
+  "728d52c8": {
+   "title": "Stop route leaks: Block unwanted BGP announcements with AS-Path ACL",
+   "description": "Learn how to stop route leaks by applying AS-Path ACL filters on BGP sessions. This quick guide shows the exact command and the best practice to keep your network safe.\n\n#Shorts #ASPathACL #NetworkSecurity #BGP #Routing #CyberSec",
+   "tags": [
+    "ASPathACL",
+    "NetworkSecurity",
+    "BGP",
+    "Routing",
+    "CyberSec",
+    "Shorts"
+   ],
+   "instagram_caption": "Route leaks can hijack your traffic—stop them before they hit your network. Use an AS‑Path ACL on every BGP neighbor. Deny updates ending in the attacker’s AS, e.g., ip as-path access-list 10 deny _65001$. Apply the filter before accepting any updates to keep the routing table clean. Have you implemented AS‑Path ACLs in production? Drop a comment. #ASPathACL #BGP #NetworkSecurity #Routing #CyberSec",
+   "linkedin_caption": "Stop route leaks: Block unwanted BGP announcements with AS-Path ACL. Learn how to stop route leaks by applying AS-Path ACL filters on BGP sessions. This quick guide shows the exact command and the best practice to keep your network safe. Engineers, what strategies do you use to prevent BGP leaks?\n\n——— Türkçe ———\n\nStop route leaks: Block unwanted BGP announcements with AS-Path ACL. AS-Path ACL filtrelerini BGP oturumlarına uygulayarak rota sızıntılarını nasıl durduracağınızı öğrenin. Bu hızlı rehber, tam komutu ve en iyi uygulamayı göstererek ağınızı güvenli tutar. Mühendisler, BGP sızıntılarını önlemek için hangi stratejileri kullanıyorsunuz?\n\n#ASPathACL #NetworkSecurity #BGP",
+   "status": "yt_failed",
+   "hook": "Stop route leaks before they hijack your traffic.",
+   "duration_seconds": 20.52,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 11-Dec-26 01:28:26 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AKb6KMD4ZNNw-sc5-l6kby8\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJc2sbwj5deEbJc3UddY3tdBTk9mjmAAISIgAC-g7gUHUro9MjsovqPQQ",
+   "message_id": 2419
   }
  }
 }
