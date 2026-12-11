@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Exposed Firewall UI? Lock Down Management Ports with ACLs",
   "Zero Handoff Drops: Enable 802.11r Fast BSS Transition",
   "Replace PAgP with LACP Active Mode to Stabilize EtherChannel",
   "DAI Drops Legitimate Packets: Set Proper Trust Ports",
@@ -100,7 +99,8 @@
   "SNMP community strings expose topology – restrict with ACL",
   "Auto-Remediate Overwriting Hotfixes? Run Audit Alerts First",
   "Prevent SNMP Topology Leaks: Apply ACL to Community String",
-  "Config Drift Alert First, Auto‑Fix Later – Prevent Unexpected Outages"
+  "Config Drift Alert First, Auto‑Fix Later – Prevent Unexpected Outages",
+  "Storm Locks VLAN? Configure Storm-Control Thresholds & Action"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13967,6 +13967,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJX2sbdRR1W8LfSfjnUS_kiz8n1257AAIyIQAC-g7YUJYvR6s8NzvbPQQ",
    "message_id": 2399
+  },
+  "321809d6": {
+   "title": "Storm Locks VLAN? Configure Storm-Control Thresholds & Action",
+   "description": "A misconfigured NIC can generate a broadcast storm that disables an entire VLAN. Learn how to set precise storm‑control limits, monitor traffic, and pick the right action—trap or shutdown—to keep your network resilient.\n\n#Shorts #stormcontrol #networksecurity #networkengineering #cisco #bestpractices",
+   "tags": [
+    "stormcontrol",
+    "networksecurity",
+    "networkengineering",
+    "cisco",
+    "bestpractices",
+    "Shorts"
+   ],
+   "instagram_caption": "Never let a rogue NIC lock your whole VLAN.\n\nA broadcast storm can cripple an entire VLAN, so set a tight storm‑control threshold—e.g., storm‑control broadcast 5.00—and keep an eye on traffic with NetFlow. Once you see the pattern, decide whether to send a trap to alert your team or shut the interface to protect the rest of the network. Start low, monitor, and tighten as you go.\n\nWhat threshold do you use in your environment? Save & share to keep your VLANs resilient.\n#stormcontrol #networksecurity #networkengineering #cisco #bestpractices",
+   "linkedin_caption": "Storm Locks VLAN? Configure Storm‑Control Thresholds & Action. A misconfigured NIC can cause a broadcast storm disabling a VLAN. Learn to set limits, monitor traffic, and choose the right action—trap or shutdown—to keep your network resilient. How do you handle storm‑control in your network?\n\n——— Türkçe ———\n\nStorm Locks VLAN? Configure Storm‑Control Thresholds & Action. Bir NIC yanlış yapılandırıldığında, yayın fırtınası oluşturarak tüm bir VLAN'ı devre dışı bırakabilir. Sınırları ayarlayın, trafiği izleyin ve doğru eylemi seçin—trap veya shutdown—kendi ağınızın dayanıklılığını koruyun. Ağınızda storm‑control ile nasıl başa çıkıyorsunuz?\n\n#stormcontrol #networksecurity #cisco",
+   "status": "yt_failed",
+   "hook": "Never let a rogue NIC lock your whole VLAN.",
+   "duration_seconds": 20.92,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 10-Dec-26 23:04:23 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ABpKd5eYyku4mT3GF-wPFpj\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJZWsboHm00wR6afjU9kWa3BZAbJqqAALzIQAC-g7gUOz7STjz0aTEPQQ",
+   "message_id": 2405
   }
  }
 }
