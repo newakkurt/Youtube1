@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Replace PAgP with LACP Active Mode to Stabilize EtherChannel",
   "DAI Drops Legitimate Packets: Set Proper Trust Ports",
   "DHCP Snooping bindings disappear after reload – save to flash or TFTP",
   "Neighbor discovery leaks? Turn off LLDP and CDP on every port",
@@ -100,7 +99,8 @@
   "Prevent SNMP Topology Leaks: Apply ACL to Community String",
   "Config Drift Alert First, Auto‑Fix Later – Prevent Unexpected Outages",
   "Storm Locks VLAN? Configure Storm-Control Thresholds & Action",
-  "Fake Route Announcements? Enable OSPF Area & EIGRP MD5 Authentication"
+  "Fake Route Announcements? Enable OSPF Area & EIGRP MD5 Authentication",
+  "Switch reload empties snooping DB – Save bindings to flash"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14027,6 +14027,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJaWsbogwAAWk85F23Ta_2Onkx2Ez7fwAC9SEAAvoO4FBAIIjGkLZ6wD0E",
    "message_id": 2409
+  },
+  "09080f00": {
+   "title": "Switch reload empties snooping DB – Save bindings to flash",
+   "description": "When a switch reload clears the DHCP snooping database, IP Source Guard and DAI can drop static‑IP devices and clients that haven't renewed their lease. Saving the table to flash and adding manual static bindings keeps critical gear online after reloads.\n\n#Shorts #StickySnooping #NetworkSecurity #Cisco #DHCP #DAI",
+   "tags": [
+    "StickySnooping",
+    "NetworkSecurity",
+    "Cisco",
+    "DHCP",
+    "DAI",
+    "Shorts"
+   ],
+   "instagram_caption": "Never reload a switch without saving DHCP snooping – here's why.\n\nReloading wipes the snooping DB, so IP Source Guard and DAI can drop static‑IP devices that haven’t renewed. Persist the table to flash (ip dhcp snooping database flash:snooping.db) and add static bindings for printers, PLCs, cameras (ip dhcp snooping static binding <MAC> <VLAN> <IP>) to keep them online after a reboot.\n\nHave you hit this in production? Drop a comment or save for next time! #NetworkSecurity #DHCP #Cisco #IPSourceGuard #Snooping",
+   "linkedin_caption": "When a switch reload clears the DHCP snooping DB, devices with static‑IP can be dropped by IP Source Guard & DAI if they haven’t renewed. Persisting the table to flash and adding manual static bindings keeps critical gear online. What strategies do you use? #NetworkSecurity #Cisco #DHCP\n\n——— Türkçe ———\n\nBir switch reload sırasında DHCP snooping DB temizlenirse, statik‑IP'ye sahip cihazlar IP Source Guard & DAI tarafından yenilenmezse düşebilir. Tabloyu flash'a kaydetmek ve manuel statik bağlamalar eklemek kritik ekipmanları çevrimiçi tutar. Hangi stratejileri kullanıyorsunuz? #NetworkSecurity #Cisco #DHCP\n\n#NetworkSecurity #Cisco #DHCP",
+   "status": "yt_failed",
+   "hook": "Never reload a switch without persisting DHCP snooping bindings",
+   "duration_seconds": 26.98,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 11-Dec-26 01:05:59 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AHFMg259KrZ2PVt5KtmmZiZ\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJbWsbvPw9BlRqULrtrnjPmLMLDJQLAAINIgAC-g7gUDubEs9bC_GjPQQ",
+   "message_id": 2413
   }
  }
 }
