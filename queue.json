@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Zero Handoff Drops: Enable 802.11r Fast BSS Transition",
   "Replace PAgP with LACP Active Mode to Stabilize EtherChannel",
   "DAI Drops Legitimate Packets: Set Proper Trust Ports",
   "DHCP Snooping bindings disappear after reload – save to flash or TFTP",
@@ -100,7 +99,8 @@
   "Auto-Remediate Overwriting Hotfixes? Run Audit Alerts First",
   "Prevent SNMP Topology Leaks: Apply ACL to Community String",
   "Config Drift Alert First, Auto‑Fix Later – Prevent Unexpected Outages",
-  "Storm Locks VLAN? Configure Storm-Control Thresholds & Action"
+  "Storm Locks VLAN? Configure Storm-Control Thresholds & Action",
+  "Fake Route Announcements? Enable OSPF Area & EIGRP MD5 Authentication"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13997,6 +13997,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJZWsboHm00wR6afjU9kWa3BZAbJqqAALzIQAC-g7gUOz7STjz0aTEPQQ",
    "message_id": 2405
+  },
+  "c4da9585": {
+   "title": "Fake Route Announcements? Enable OSPF Area & EIGRP MD5 Authentication",
+   "description": "Learn how to lock down OSPF and EIGRP with MD5 (and SHA‑256 where supported) to stop rogue route announcements. Simple CLI steps protect your network without adding complexity.\n\n#Shorts #SecureRouting #NetworkSecurity #Routing #Cisco #CyberDefense",
+   "tags": [
+    "SecureRouting",
+    "NetworkSecurity",
+    "Routing",
+    "Cisco",
+    "CyberDefense",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop attackers hijacking your OSPF/EIGRP routes – lock them down in minutes. Never leave an OSPF area unauthenticated – enable area authentication with MD5. For EIGRP, set MD5 on each network and key‑chain. Enabling authentication on every routing domain blocks fake updates. Have you applied these measures in production? Drop a comment or share! #SecureRouting #NetworkSecurity #Cisco #Routing #CyberDefense",
+   "linkedin_caption": "Want to stop rogue route announcements? In this short video, learn how to enable MD5 authentication for OSPF Area and EIGRP, and use SHA‑256 where supported. Simple CLI steps lock down your routing without adding complexity. Ready to secure your network?\n\n——— Türkçe ———\n\nKötü niyetli rotayı önlemek ister misiniz? Bu kısa videoda OSPF Area ve EIGRP için MD5 kimlik doğrulamayı etkinleştirmeyi öğrenin ve destekleniyorsa SHA‑256 kullanın. Basit CLI adımları rotanızı karmaşıklık eklemeden güvence altına alır. Ağınızı güvenle korumaya hazır mısınız?\n\n#SecureRouting #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Never leave OSPF areas unauthenticated – attackers can hijack routes.",
+   "duration_seconds": 30.39,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 10-Dec-26 23:10:29 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AmqFdiz7Ai5t8y3GK50g62X\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJaWsbogwAAWk85F23Ta_2Onkx2Ez7fwAC9SEAAvoO4FBAIIjGkLZ6wD0E",
+   "message_id": 2409
   }
  }
 }
