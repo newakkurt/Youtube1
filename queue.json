@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DHCP Snooping bindings disappear after reload – save to flash or TFTP",
   "Neighbor discovery leaks? Turn off LLDP and CDP on every port",
   "Prevent DHCP Starvation: Rate‑Limit Untrusted Ports",
   "Rogue DHCP Hijacks Subnets: Enable DHCP Snooping Trust",
@@ -100,7 +99,8 @@
   "Storm Locks VLAN? Configure Storm-Control Thresholds & Action",
   "Fake Route Announcements? Enable OSPF Area & EIGRP MD5 Authentication",
   "Switch reload empties snooping DB – Save bindings to flash",
-  "Stop route leaks: Block unwanted BGP announcements with AS-Path ACL"
+  "Stop route leaks: Block unwanted BGP announcements with AS-Path ACL",
+  "Automated Config Pushes Break Switches: Gate CI/CD Jobs"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14087,6 +14087,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJc2sbwj5deEbJc3UddY3tdBTk9mjmAAISIgAC-g7gUHUro9MjsovqPQQ",
    "message_id": 2419
+  },
+  "3b377d24": {
+   "title": "Automated Config Pushes Break Switches: Gate CI/CD Jobs",
+   "description": "Running unattended configuration scripts via cron or GitHub Actions outside maintenance windows risks sudden production outages. Secure your NetDevOps pipeline with manual approval gates and dry-run validations.\n\n#Shorts #NetworkAutomation #NetworkEngineering #NetDevOps #SysAdmin #Infrastructure",
+   "tags": [
+    "NetworkAutomation",
+    "NetworkEngineering",
+    "NetDevOps",
+    "SysAdmin",
+    "Infrastructure",
+    "Shorts"
+   ],
+   "instagram_caption": "Think you can run config scripts on autopilot? One wrong push from a cron job or GitHub Action outside a maintenance window can trigger a mid‑day outage. Protect your network by gating every pipeline with manual approval, dry‑run checks, and peer sign‑off, and lock deployments to scheduled windows. Which of these have you hit in production? Tell me in the comments! #NetDevOps #NetworkAutomation #SysAdmin #Infrastructure #NetworkEngineering",
+   "linkedin_caption": "Automated Config Pushes Break Switches: Gate CI/CD Jobs. Running unattended configuration scripts via cron or GitHub Actions outside maintenance windows risks sudden production outages. Secure your NetDevOps pipeline with manual approval gates and dry‑run validations. Engineers, how will you safeguard your network? #NetDevOps #NetworkAutomation #SysAdmin\n\n——— Türkçe ———\n\nAutomated Config Pushes Break Switches: Gate CI/CD Jobs. Çalıştırılmayan konfigürasyon scriptleri cron veya GitHub Actions ile bakım penceresi dışında çalıştırıldığında ani üretim arızaları riski oluşur. NetDevOps pipeline'ınızı manuel onay kapıları ve dry‑run doğrulamaları ile güvence altına alın. Mühendisler, ağınızı nasıl koruyacaksınız? #NetDevOps #NetworkAutomation #SysAdmin\n\n#NetDevOps #NetworkAutomation #SysAdmin",
+   "status": "yt_failed",
+   "hook": "Never let automated cron jobs push network configurations outside maintenance windows.",
+   "duration_seconds": 27.44,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 11-Dec-26 04:05:58 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AcSlblRLyfvwLGSlj8Hi1Ht\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJd2sb5yj7hifcyjUknzTQChXbtBHiAAI3IgAC-g7gUIb6Xh08FpSmPQQ",
+   "message_id": 2423
   }
  }
 }
