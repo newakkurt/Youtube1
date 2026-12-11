@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Rogue Packets Crash DHCP: Set Snooping Rate-Limit",
   "IP source routing attacks? Disable globally on all devices",
   "Exposed Firewall UI? Lock Down Management Ports with ACLs",
   "Zero Handoff Drops: Enable 802.11r Fast BSS Transition",
@@ -100,7 +99,8 @@
   "Telnet & HTTP Open? Close Them and Lock SSH to Bastion",
   "Any‑Any Inter‑VLAN Rule? Replace with Least‑Privilege Port Policy",
   "SNMP community strings expose topology – restrict with ACL",
-  "Auto-Remediate Overwriting Hotfixes? Run Audit Alerts First"
+  "Auto-Remediate Overwriting Hotfixes? Run Audit Alerts First",
+  "Prevent SNMP Topology Leaks: Apply ACL to Community String"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13907,6 +13907,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJV2sbLquneVLtpuwE6pXH9fVY8Is2AAIFIQAC-g7YUOdQelgzBWbSPQQ",
    "message_id": 2391
+  },
+  "7b830014": {
+   "title": "Prevent SNMP Topology Leaks: Apply ACL to Community String",
+   "description": "Leaving default SNMP community strings exposed allows unauthorized users to map your entire network topology. Restrict SNMP access using standard access-lists pointed strictly at your trusted NMS.\n\n#Shorts #SNMPsecurity #NetworkEngineering #CyberSecurity #SysAdmin #NetworkMonitoring",
+   "tags": [
+    "SNMPsecurity",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "SysAdmin",
+    "NetworkMonitoring",
+    "Shorts"
+   ],
+   "instagram_caption": "Default SNMP community strings? A quick snmpwalk and you’ve got your ARP tables, routing paths and neighbor data in hand. The fix? Lock every community string with an IP ACL that only allows your dedicated NMS hosts—never expose SNMP globally. Have you had to patch this in production? Comment below or save this tip for next time. #SNMPsecurity #NetworkEngineering #CyberSecurity #SysAdmin #NetworkMonitoring",
+   "linkedin_caption": "Prevent SNMP Topology Leaks: Apply ACL to Community String. Leaving default SNMP community strings exposed lets unauthorized users map your entire network topology. Restrict SNMP access using standard access‑lists pointed strictly at your trusted NMS. Are you securing your SNMP? #SNMPsecurity #NetworkEngineering #CyberSecurity\n\n——— Türkçe ———\n\nSNMP Topoloji Sızıntılarını Önleyin: Community String’e ACL Uygulayın. Varsayılan SNMP community string'lerini açık bırakmak yetkisiz kullanıcıların tüm ağ topolojisini haritalamasına izin verir. SNMP erişimini, yalnızca güvenilen NMS’e odaklanan standart access‑list'ler ile sınırlayın. SNMP'nizi güvenliyor musunuz? #SNMPsecurity #NetworkEngineering #CyberSecurity\n\n#SNMPsecurity #NetworkEngineering #CyberSecurity",
+   "status": "yt_failed",
+   "hook": "Default SNMP community strings instantly leak your entire network topology to attackers.",
+   "duration_seconds": 28.09,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 10-Dec-26 19:07:21 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AoB9iseo-33Osjp4LgQl99o\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJW2sbaOyq2FDIBZHbNqdxOVRLtIBWAAIxIQAC-g7YUJyzWkq3c1blPQQ",
+   "message_id": 2395
   }
  }
 }
