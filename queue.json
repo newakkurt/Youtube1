@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "IP source routing attacks? Disable globally on all devices",
   "Exposed Firewall UI? Lock Down Management Ports with ACLs",
   "Zero Handoff Drops: Enable 802.11r Fast BSS Transition",
   "Replace PAgP with LACP Active Mode to Stabilize EtherChannel",
@@ -100,7 +99,8 @@
   "Any‑Any Inter‑VLAN Rule? Replace with Least‑Privilege Port Policy",
   "SNMP community strings expose topology – restrict with ACL",
   "Auto-Remediate Overwriting Hotfixes? Run Audit Alerts First",
-  "Prevent SNMP Topology Leaks: Apply ACL to Community String"
+  "Prevent SNMP Topology Leaks: Apply ACL to Community String",
+  "Config Drift Alert First, Auto‑Fix Later – Prevent Unexpected Outages"
  ],
  "items": {
   "dcdc2b1c": {
@@ -13937,6 +13937,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJW2sbaOyq2FDIBZHbNqdxOVRLtIBWAAIxIQAC-g7YUJyzWkq3c1blPQQ",
    "message_id": 2395
+  },
+  "60516af9": {
+   "title": "Config Drift Alert First, Auto‑Fix Later – Prevent Unexpected Outages",
+   "description": "Learn why generating an alert on config drift beats auto‑remediation. Follow the exact steps to audit changes, notify teams, and keep exceptions intact.\n\n#Shorts #ConfigAlert #NetworkSecurity #Automation #ConfigManagement #Ops",
+   "tags": [
+    "ConfigAlert",
+    "NetworkSecurity",
+    "Automation",
+    "ConfigManagement",
+    "Ops",
+    "Shorts"
+   ],
+   "instagram_caption": "Never let a config drift go unchecked—alert first, fix later. Enable NetConf’s audit mode and syslog to capture any deviation from the golden template, and forward those alerts to PagerDuty while emailing the change‑approval team. Require manual approval before remediation—so automation never breaks planned changes. Which of these steps have you hit in production? #Shorts #ConfigAlert #NetworkSecurity #Automation #ConfigManagement",
+   "linkedin_caption": "Config Drift Alert First, Auto‑Fix Later – Prevent Unexpected Outages. This video shows why an alert on config drift beats auto‑remediation. Follow the exact steps to audit changes, notify teams, and keep exceptions intact. How does your team handle this?\n\n——— Türkçe ———\n\nConfig Drift Alert First, Auto‑Fix Later – Prevent Unexpected Outages. Bu video, config driftte bir uyarının otomatik düzeltmeye göre üstünlüğünü gösteriyor. Adımları izleyin: değişiklikleri denetleyin, takımları bilgilendirin, istisnaları koruyun. Takımınız bu durumu nasıl yönetiyor?\n\n#Shorts #ConfigAlert #Automation",
+   "status": "yt_failed",
+   "hook": "Never auto‑fix a config drift without an alarm.",
+   "duration_seconds": 29.92,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 10-Dec-26 19:59:12 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AS_ji7Fny1-qpZrCD6Hwwnh\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJX2sbdRR1W8LfSfjnUS_kiz8n1257AAIyIQAC-g7YUJYvR6s8NzvbPQQ",
+   "message_id": 2399
   }
  }
 }
