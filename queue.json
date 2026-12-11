@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent DHCP Starvation: Rate‑Limit Untrusted Ports",
   "Rogue DHCP Hijacks Subnets: Enable DHCP Snooping Trust",
   "Secure DHCP Snooping Bindings: Save to Flash or TFTP Before Reload",
   "DHCP Snooping Starvation Attack: Limit Untrusted Ports to 15pps",
@@ -100,7 +99,8 @@
   "Switch reload empties snooping DB – Save bindings to flash",
   "Stop route leaks: Block unwanted BGP announcements with AS-Path ACL",
   "Automated Config Pushes Break Switches: Gate CI/CD Jobs",
-  "Source Routing Enabled – Disable Globally to Stop Path Hijacking"
+  "Source Routing Enabled – Disable Globally to Stop Path Hijacking",
+  "DHCP Offers Dropped? Remove Snooping Rate Limits on Uplinks"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14147,6 +14147,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJemscLYoxg0EnPOFgcqZtFgb2Pt8rAAK-IgAC-g7gUDh5UVsWEzQrPQQ",
    "message_id": 2426
+  },
+  "5e2f3bc6": {
+   "title": "DHCP Offers Dropped? Remove Snooping Rate Limits on Uplinks",
+   "description": "Applying DHCP snooping rate limits on trusted uplinks can drop legitimate server offers and break network IP allocation. Keep rate limiting on untrusted access ports and always validate switch behavior in a lab.\n\n#Shorts #DHCPSnooping #NetworkEngineering #Cisco #NetworkSecurity #SysAdmin",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkEngineering",
+    "Cisco",
+    "NetworkSecurity",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Snooping your uplinks? You might be dropping legit DHCP offers. Throttling trusted uplink ports triggers err‑disable and knocks out server offers, breaking client leases. Keep rate limits on untrusted access ports only, and always verify switch syntax in a lab before going live. Have you hit this in production? Save for later or share with your team.",
+   "linkedin_caption": "When DHCP snooping rate limits are applied to trusted uplinks, legitimate server offers can be dropped, disrupting IP allocation. Keep limits only on untrusted access ports and always validate switch behavior in a lab before production. Have you seen this issue?\n\n——— Türkçe ———\n\nDHCP snooping hız sınırlamaları güvenilir uplink'lerde uygulandığında, geçerli sunucu teklifleri düşebilir ve IP tahsisi bozulur. Sınırlamaları yalnızca güvenilmeyen erişim portlarında tutun ve switch davranışını üretime almadan önce bir laboratuvarda doğrulayın. Bu sorunu gördünüz mü?\n\n#DHCPSnooping #NetworkEngineering #Cisco",
+   "status": "yt_failed",
+   "hook": "Never apply DHCP snooping rate limits to trusted uplink ports.",
+   "duration_seconds": 27.99,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 11-Dec-26 15:43:30 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AQeb8a6larKnWCQlstKYkuh\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJfmsciqVnNUq2uzyAT-CU4I2dcgcSAAKfHAAC-g7oUKjyBpzAOBLaPQQ",
+   "message_id": 2430
   }
  }
 }
