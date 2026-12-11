@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Neighbor discovery leaks? Turn off LLDP and CDP on every port",
   "Prevent DHCP Starvation: Rate‑Limit Untrusted Ports",
   "Rogue DHCP Hijacks Subnets: Enable DHCP Snooping Trust",
   "Secure DHCP Snooping Bindings: Save to Flash or TFTP Before Reload",
@@ -100,7 +99,8 @@
   "Fake Route Announcements? Enable OSPF Area & EIGRP MD5 Authentication",
   "Switch reload empties snooping DB – Save bindings to flash",
   "Stop route leaks: Block unwanted BGP announcements with AS-Path ACL",
-  "Automated Config Pushes Break Switches: Gate CI/CD Jobs"
+  "Automated Config Pushes Break Switches: Gate CI/CD Jobs",
+  "Source Routing Enabled – Disable Globally to Stop Path Hijacking"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14117,6 +14117,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJd2sb5yj7hifcyjUknzTQChXbtBHiAAI3IgAC-g7gUIb6Xh08FpSmPQQ",
    "message_id": 2423
+  },
+  "e0a0868e": {
+   "title": "Source Routing Enabled – Disable Globally to Stop Path Hijacking",
+   "description": "Leaving IP source routing on switches and routers lets attackers choose packet paths, leading to hijacks and data loss. Disable the feature globally and verify existing configs to keep your network safe.\n\n#Shorts #disableSourceRouting #NetworkSecurity #Cisco #Juniper #CyberDefense",
+   "tags": [
+    "disableSourceRouting",
+    "NetworkSecurity",
+    "Cisco",
+    "Juniper",
+    "CyberDefense",
+    "Shorts"
+   ],
+   "instagram_caption": "Still running IP source routing? That’s a backdoor for attackers. In Junos, use ‘set system services ip-source-routing disable’ to turn it off everywhere, then verify configs and related protocols. Did you already disable it in your production? Let me know in the comments! #NetworkSecurity #Cisco #Juniper #CyberDefense #disableSourceRouting",
+   "linkedin_caption": "Leaving IP source routing enabled on switches and routers allows attackers to choose packet paths, which can lead to path hijacking and data loss. Protect your network by disabling this feature globally and verifying your existing configs. Have you verified this setting in your network configs?\n\n——— Türkçe ———\n\nSwitch ve router'larda IP source routing özelliğini açık bırakmak, saldırganların paket yollarını seçmesine olanak tanıyarak path hijacking ve veri kaybına yol açabilir. Network güvenliği için bu özelliği globally disable edin ve mevcut configs kontrol edin. Network configs içinde bu ayarı doğruladınız mı?\n\n#NetworkSecurity #disableSourceRouting #CyberDefense",
+   "status": "yt_failed",
+   "hook": "Never leave IP source routing enabled on any device.",
+   "duration_seconds": 30.05,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 11-Dec-26 09:06:13 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Apl0aJS5WbM0BN_6fGbWXsL\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJemscLYoxg0EnPOFgcqZtFgb2Pt8rAAK-IgAC-g7gUDh5UVsWEzQrPQQ",
+   "message_id": 2426
   }
  }
 }
