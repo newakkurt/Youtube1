@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent critical log loss: boost logging buffer and syslog queue",
   "MAB devices stuck in wrong VLAN? Tune timers & set fail‑open",
   "Broadcast Storms Freeze VLANs: Set Storm-Control Shutdown",
   "MAB devices drop after boot – set proper reauth & idle timers",
@@ -100,7 +99,8 @@
   "DHCP Offers Dropped? Remove Snooping Rate Limits on Uplinks",
   "Routing CPU Spikes? Block Spoofed Packets with GTSM",
   "Missing Syslog During Outages? Enlarge Logging Buffer",
-  "Aggressive Storm-Control Drops Video: Baseline Traffic First"
+  "Aggressive Storm-Control Drops Video: Baseline Traffic First",
+  "Switch Drops Valid ARP: Align DAI Trust with Uplinks"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14267,6 +14267,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJjGsc8ku3T1cnPoNaP6feXUWoy0yuAAJ1IwAC29PpUJ5lefBKzya1PQQ",
    "message_id": 2444
+  },
+  "bdf15b4b": {
+   "title": "Switch Drops Valid ARP: Align DAI Trust with Uplinks",
+   "description": "Misconfigured DAI trust boundaries can drop legitimate traffic or let ARP poisoning bypass switch security. Here is how to properly align Dynamic ARP Inspection trust with your DHCP snooping uplinks.\n\n#Shorts #DynamicARPInspection #NetworkSecurity #CiscoSwitching #NetworkEngineering #CyberSecurity",
+   "tags": [
+    "DynamicARPInspection",
+    "NetworkSecurity",
+    "CiscoSwitching",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop trusting every switchport when you turn on Dynamic ARP Inspection! DAI inspects untrusted ports by validating ARP against the DHCP snooping binding database. Configure ip arp inspection trust only on snooping uplinks and verified static host interfaces—leave all client access ports untrusted to block ARP poisoning across the VLAN. Which of these have you hit in production? Tell me in the comments! #DynamicARPInspection #NetworkSecurity #CiscoSwitching #NetworkEngineering #CyberSecurity",
+   "linkedin_caption": "Misconfigured DAI trust boundaries can drop legit traffic or let ARP poisoning bypass switch security. Learn how to align Dynamic ARP Inspection trust with your DHCP snooping uplinks. Ready to align your DAI trust?\n\n——— Türkçe ———\n\nMisconfigured DAI trust boundaries can drop legit traffic or let ARP poisoning bypass switch security. Learn how to align Dynamic ARP Inspection trust with your DHCP snooping uplinks. DAI güveninizi ayarlamaya hazır mısınız?\n\n#DynamicARPInspection #NetworkSecurity #CiscoSwitching",
+   "status": "yt_failed",
+   "hook": "Stop trusting every switchport when you turn on Dynamic ARP Inspection.",
+   "duration_seconds": 25.1,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Saturday, 12-Dec-26 01:07:46 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ACJZalVu8rXCgefu1tCwu4u\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJlGsdDuWES2buYM1L-fBPkUJ34dfRAAKlIwAC29PpUKNsi6tqRZUgPQQ",
+   "message_id": 2452
   }
  }
 }
