@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Broadcast Storm Crash? Set Per‑Port Storm‑Control Trap/Shutdown",
   "Separate HA Heartbeat Links to Prevent Failover Failures",
   "Aggressive MAB timers push printers to wrong VLAN – adjust reauth",
   "DHCP Snooping Rate‑Limit: Stop DHCP Storms on Untrusted Ports",
@@ -100,7 +99,8 @@
   "Switch Drops Valid ARP: Align DAI Trust with Uplinks",
   "DHCP snooping empty? Static devices get dropped – add static bindings",
   "Rogue DHCP Floods Crush CPU: Rate-Limit Untrusted Ports",
-  "Spine CPU spikes? Set SNMP & Netmiko threshold alerts"
+  "Spine CPU spikes? Set SNMP & Netmiko threshold alerts",
+  "Fix DHCP Storms Crashing CPU: Untrusted Port Rate Limits"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14387,6 +14387,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJomsdf3s8LYXztKpApnjqqwABW8Wp6QACZDYAAtvT8VA1jVGL-XqeXT0E",
    "message_id": 2466
+  },
+  "a0012cbf": {
+   "title": "Fix DHCP Storms Crashing CPU: Untrusted Port Rate Limits",
+   "description": "Applying DHCP snooping rate limits on access ports blocks rogue storms and starvation attacks before they hit switch CPU. Keep uplinks unthrottled and align storm-control thresholds to guarantee legitimate leases pass through.\n\n#Shorts #DHCPSnooping #NetworkEngineering #CiscoCLI #NetworkSecurity #SysAdmin",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkEngineering",
+    "CiscoCLI",
+    "NetworkSecurity",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop your switch from crashing with a single DHCP flood. Never leave untrusted access ports open to unmetered DHCP traffic—set a rate limit of 15 on GigabitEthernet0/1 with ip dhcp snooping. Keep trusted uplinks unthrottled and baseline storm‑control thresholds so legitimate clients keep getting leases. Which of these scenarios have you encountered in production? Drop a comment below. #DHCPsnooping #NetworkSecurity #CiscoCLI #SysAdmin #NetworkEngineering",
+   "linkedin_caption": "Discover how applying DHCP snooping rate limits on access ports can fix DHCP storms crashing the CPU and protect against rogue storms before they hit the switch. Keep uplinks unthrottled, align storm‑control thresholds, and let legitimate leases flow. Engineers, your thoughts?\n\n——— Türkçe ———\n\nDHCP snooping rate limits'in access port'lara uygulanmasıyla DHCP storm'ların CPU'yu çökertmesini nasıl önleyebileceğinizi keşfedin. Uplink'leri throttle edilmeden bırakın, storm‑control thresholds'u hizalayın ve legit lease'lerin geçişini sağlayın. Mühendisler, görüşünüz nedir?\n\n#Shorts #DHCPSnooping #NetworkEngineering",
+   "status": "yt_failed",
+   "hook": "Never leave untrusted access ports open to unmetered DHCP traffic floods.",
+   "duration_seconds": 29.8,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Saturday, 12-Dec-26 14:21:32 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ATAYqyqypfhWYENBeAhlZQv\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJpmsdyO-4Wb0e6w-ICbSQuN1PeyGMAAIFNwAC29PxUIJF_YTnbb3ePQQ",
+   "message_id": 2470
   }
  }
 }
