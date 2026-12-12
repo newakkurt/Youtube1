@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "MAB devices stuck in wrong VLAN? Tune timers & set fail‑open",
   "Broadcast Storms Freeze VLANs: Set Storm-Control Shutdown",
   "MAB devices drop after boot – set proper reauth & idle timers",
   "Broadcast Storm Crash? Set Per‑Port Storm‑Control Trap/Shutdown",
@@ -100,7 +99,8 @@
   "Routing CPU Spikes? Block Spoofed Packets with GTSM",
   "Missing Syslog During Outages? Enlarge Logging Buffer",
   "Aggressive Storm-Control Drops Video: Baseline Traffic First",
-  "Switch Drops Valid ARP: Align DAI Trust with Uplinks"
+  "Switch Drops Valid ARP: Align DAI Trust with Uplinks",
+  "DHCP snooping empty? Static devices get dropped – add static bindings"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14297,6 +14297,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJlGsdDuWES2buYM1L-fBPkUJ34dfRAAKlIwAC29PpUKNsi6tqRZUgPQQ",
    "message_id": 2452
+  },
+  "15e0b658": {
+   "title": "DHCP snooping empty? Static devices get dropped – add static bindings",
+   "description": "When DHCP snooping’s binding table empties, IP Source Guard and Dynamic ARP Inspection can drop devices with static IPs such as printers, PLCs, and cameras. Prevent this by adding static‑binding entries in DHCP snooping as outlined in Cisco’s IP Source Guard documentation.\n\n#Shorts #StaticBindingFix #NetworkSecurity #Cisco #DHCPsnooping #IPSourceGuard",
+   "tags": [
+    "StaticBindingFix",
+    "NetworkSecurity",
+    "Cisco",
+    "DHCPsnooping",
+    "IPSourceGuard",
+    "Shorts"
+   ],
+   "instagram_caption": "DHCP snooping gone empty? Your printers, PLCs, and cameras can drop offline in an instant.\n\nIP Source Guard and Dynamic ARP Inspection pull their trust list from the DHCP binding table—if that list empties, even static‑IP devices get kicked out. The fix is simple: add static‑binding entries for every fixed‑IP device. Follow Cisco’s IP Source Guard guide to keep your network devices alive.\n\nHave you hit this in production? Save or share so you won’t miss it next time.\n\n#DHCPsnooping #StaticBindingFix #NetworkSecurity #Cisco #IPSourceGuard",
+   "linkedin_caption": "When the DHCP snooping binding table goes empty, IP Source Guard and Dynamic ARP Inspection can unintentionally drop devices that use static IPs—like printers, PLCs, and cameras. Learn how adding static‑binding entries in DHCP snooping, as described in Cisco’s IP Source Guard guide, keeps your network stable. How do you handle static devices in your environment?\n\n——— Türkçe ———\n\nDHCP snooping bağlama tablosu boşaldığında, IP Source Guard ve Dynamic ARP Inspection statik IP kullanan yazıcılar, PLC'ler ve kameralar gibi cihazları istemeden düşürebilir. Cisco’nun IP Source Guard belgelerinde açıklandığı gibi DHCP snooping’e static‑binding girdileri ekleyerek ağınızın kesintisiz çalışmasını sağlayabilirsiniz. Statik cihazları ortamınızda nasıl yönetiyorsunuz?\n\n#StaticBindingFix #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Never let an empty snooping table yank your printers offline!",
+   "duration_seconds": 22.49,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Saturday, 12-Dec-26 02:10:05 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A3RRV_PZbNxn587Coh-X7RL\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJmmsdHX8hR-02sc2QrAABnvJ-C082gQACxiMAAtvT6VB6obsPyPP6Zj0E",
+   "message_id": 2458
   }
  }
 }
