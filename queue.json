@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Secure DHCP Snooping Bindings: Save to Flash or TFTP Before Reload",
   "DHCP Snooping Starvation Attack: Limit Untrusted Ports to 15pps",
   "Prevent critical log loss: boost logging buffer and syslog queue",
   "MAB devices stuck in wrong VLAN? Tune timers & set fail‑open",
@@ -100,7 +99,8 @@
   "Automated Config Pushes Break Switches: Gate CI/CD Jobs",
   "Source Routing Enabled – Disable Globally to Stop Path Hijacking",
   "DHCP Offers Dropped? Remove Snooping Rate Limits on Uplinks",
-  "Routing CPU Spikes? Block Spoofed Packets with GTSM"
+  "Routing CPU Spikes? Block Spoofed Packets with GTSM",
+  "Missing Syslog During Outages? Enlarge Logging Buffer"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14207,6 +14207,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJgmsculAJDWi5TC0mxQtmiho4fr7EAAKuHAAC-g7oUEgqWKCTDzACPQQ",
    "message_id": 2434
+  },
+  "4e88e504": {
+   "title": "Missing Syslog During Outages? Enlarge Logging Buffer",
+   "description": "Default syslog buffers frequently discard vital log messages during major network events. Learn why expanding the local logging buffer and outbound queue size preserves essential incident telemetry.\n\n#Shorts #SyslogBuffer #NetworkEngineering #Syslog #Cisco #CyberSecurity",
+   "tags": [
+    "SyslogBuffer",
+    "NetworkEngineering",
+    "Syslog",
+    "Cisco",
+    "CyberSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Missing syslog during a network outage? The culprit is often the tiny default logging buffer. When a big event hits, log bursts overflow the queue and critical alerts get dropped before they even reach your collector.\n\nEnlarge your device’s local logging buffer and the outbound syslog queue depth to keep every forensic message intact. Tune your switches before the next outage wipes your incident data.\n\nWhich buffer issue have you hit in production? Drop a comment or save/share if you’re tightening your logs now!",
+   "linkedin_caption": "Missing syslog during outages? Default syslog buffers frequently discard vital log messages during major network events. Expanding the local logging buffer and outbound queue size preserves essential incident telemetry. Have you experienced missing syslog messages during an outage?\n\n——— Türkçe ———\n\nKesintiler sırasında syslog mesajları kayboluyor mu? Varsayılan syslog buffer'ları büyük ağ olaylarında hayati log mesajlarını sıklıkla göz ardı eder. Yerel logging buffer ve outbound queue boyutunu genişletmek kritik telemetriyi korur. Kesinti sırasında hiç eksik syslog mesajıyla karşılaştınız mı?\n\n#SyslogBuffer #NetworkEngineering #Syslog",
+   "status": "yt_failed",
+   "hook": "Default logging buffers drop your critical syslog alerts during severe network outages.",
+   "duration_seconds": 24.92,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 11-Dec-26 19:49:57 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AZ3bPKqTRgcU7V1tAiUR89G\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJiGscxGjDlZAKKBjCDVMyTKMJPnfUAAK0HAAC-g7oUMyHMZf3UFVJPQQ",
+   "message_id": 2440
   }
  }
 }
