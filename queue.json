@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Rogue DHCP Hijacks Subnets: Enable DHCP Snooping Trust",
   "Secure DHCP Snooping Bindings: Save to Flash or TFTP Before Reload",
   "DHCP Snooping Starvation Attack: Limit Untrusted Ports to 15pps",
   "Prevent critical log loss: boost logging buffer and syslog queue",
@@ -100,7 +99,8 @@
   "Stop route leaks: Block unwanted BGP announcements with AS-Path ACL",
   "Automated Config Pushes Break Switches: Gate CI/CD Jobs",
   "Source Routing Enabled – Disable Globally to Stop Path Hijacking",
-  "DHCP Offers Dropped? Remove Snooping Rate Limits on Uplinks"
+  "DHCP Offers Dropped? Remove Snooping Rate Limits on Uplinks",
+  "Routing CPU Spikes? Block Spoofed Packets with GTSM"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14177,6 +14177,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJfmsciqVnNUq2uzyAT-CU4I2dcgcSAAKfHAAC-g7oUKjyBpzAOBLaPQQ",
    "message_id": 2430
+  },
+  "531d3fb2": {
+   "title": "Routing CPU Spikes? Block Spoofed Packets with GTSM",
+   "description": "Protect your routers from control-plane denial of service by filtering spoofed routing traffic. Enforce GTSM TTL security on peer sessions to drop rogue packets in hardware.\n\n#Shorts #TTLSecurity #NetworkEngineering #CyberSecurity #BGP #RoutingProtocols",
+   "tags": [
+    "TTLSecurity",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "BGP",
+    "RoutingProtocols",
+    "Shorts"
+   ],
+   "instagram_caption": "Control‑plane CPU spikes? Block spoofed packets with GTSM! Open routing sessions let attackers exhaust your router’s CPU by sending spoofed BGP or OSPF traffic. GTSM forces a TTL of 255 on direct peers, so any multi‑hop packet is dropped in hardware before it can crash your device. Have you seen this in production? Drop a comment below or save for reference. #TTLSecurity #RoutingProtocols #NetworkEngineering #CyberSecurity #BGP",
+   "linkedin_caption": "Routing CPU spikes? Block spoofed packets with GTSM. Protect your routers from control‑plane denial of service by filtering spoofed routing traffic. Enforce GTSM TTL security on peer sessions to drop rogue packets in hardware. What do you think?\n\n——— Türkçe ———\n\nRouting CPU spikes? GTSM ile sahte paketleri engelleyin. Kontrol‑plane hizmet reddi saldırılarından router'larınızı korumak için sahte yönlendirme trafiğini filtreleyin. Peer oturumlarında GTSM TTL güvenliğini uygulayarak kötü amaçlı paketleri donanımda düşürün. Fikrinizi alırız?\n\n#Shorts #TTLSecurity #NetworkEngineering",
+   "status": "yt_failed",
+   "hook": "Leaving routing sessions open invites remote attackers to exhaust control-plane CPU.",
+   "duration_seconds": 29.36,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 11-Dec-26 19:06:53 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AV99aYGJ4VUyv3S19TVlmBi\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJgmsculAJDWi5TC0mxQtmiho4fr7EAAKuHAAC-g7oUEgqWKCTDzACPQQ",
+   "message_id": 2434
   }
  }
 }
