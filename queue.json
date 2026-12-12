@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Broadcast Storms Freeze VLANs: Set Storm-Control Shutdown",
   "MAB devices drop after boot – set proper reauth & idle timers",
   "Broadcast Storm Crash? Set Per‑Port Storm‑Control Trap/Shutdown",
   "Separate HA Heartbeat Links to Prevent Failover Failures",
@@ -100,7 +99,8 @@
   "Missing Syslog During Outages? Enlarge Logging Buffer",
   "Aggressive Storm-Control Drops Video: Baseline Traffic First",
   "Switch Drops Valid ARP: Align DAI Trust with Uplinks",
-  "DHCP snooping empty? Static devices get dropped – add static bindings"
+  "DHCP snooping empty? Static devices get dropped – add static bindings",
+  "Rogue DHCP Floods Crush CPU: Rate-Limit Untrusted Ports"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14327,6 +14327,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJmmsdHX8hR-02sc2QrAABnvJ-C082gQACxiMAAtvT6VB6obsPyPP6Zj0E",
    "message_id": 2458
+  },
+  "12d06703": {
+   "title": "Rogue DHCP Floods Crush CPU: Rate-Limit Untrusted Ports",
+   "description": "Uncontrolled DHCP packet storms can exhaust server pools and spike switch CPU utilization. Enforce snooping rate limits on access interfaces and configure auto-recovery to maintain uptime.\n\n#Shorts #DHCPSnooping #NetworkEngineering #Cisco #CyberSecurity #SysAdmin",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkEngineering",
+    "Cisco",
+    "CyberSecurity",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "One rogue device can melt your switch CPU with a DHCP flood. Set ip dhcp snooping limit rate 15 on untrusted access interfaces immediately to shut down flooding ports into err-disable without capping trusted uplinks. Enable errdisable recovery cause dhcp-rate-limit to restore access ports automatically. Which of these have you hit in production? Tell me in the comments. #DHCPSnooping #NetworkEngineering #Cisco #CyberSecurity #SysAdmin",
+   "linkedin_caption": "Uncontrolled DHCP packet storms can exhaust server pools and spike switch CPU utilization. Enforce snooping rate limits on untrusted access interfaces and configure auto-recovery to maintain uptime so rogue DHCP floods do not crush your CPU. How do you mitigate DHCP floods in your network?\n\n——— Türkçe ———\n\nKontrolsüz DHCP paket fırtınaları server pool'larını tüketebilir ve switch CPU kullanımını artırabilir. Rogue DHCP flood'ların CPU'yu çökertmesini önlemek için untrusted access interface'lerde snooping rate limit uygulayın ve auto-recovery yapılandırın. Ağınızda DHCP flood'ları nasıl engelliyorsunuz?\n\n#DHCPSnooping #NetworkEngineering #SysAdmin",
+   "status": "yt_failed",
+   "hook": "One rogue device can melt your switch CPU with a DHCP flood.",
+   "duration_seconds": 30.48,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Saturday, 12-Dec-26 04:09:35 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ArZQWPKpgSVVdASOXK6KyOk\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJnmsdOYj1cbTPDb1B8sU32EmwYg9YAALkIwAC29PpUFXaOp6dT_K0PQQ",
+   "message_id": 2462
   }
  }
 }
