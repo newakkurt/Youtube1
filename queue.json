@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DHCP Snooping Rate‑Limit: Stop DHCP Storms on Untrusted Ports",
   "Root Bridge Chosen Randomly? Set Lowest Priority Manually",
   "Stop DHCP Starvation: Rate‑Limit Untrusted Ports to 15 pps",
   "Printers fall into wrong VLAN – adjust MAB timers and define fail‑open",
@@ -100,7 +99,8 @@
   "Spine CPU spikes? Set SNMP & Netmiko threshold alerts",
   "Fix DHCP Storms Crashing CPU: Untrusted Port Rate Limits",
   "IPsec VPN Weak Ciphers: Replace 3DES with AES-256",
-  "Fiber Breaks Cause STP Loops: Enable Loop Guard"
+  "Fiber Breaks Cause STP Loops: Enable Loop Guard",
+  "Unused Office Ports: Blackhole VLAN & Shutdown to Stop Intruders"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14477,6 +14477,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJrmseC6Dn744w0aA7ISBe_nXtvMY1AAJhNwAC29PxUMgk32JqUsEnPQQ",
    "message_id": 2478
+  },
+  "e40f3132": {
+   "title": "Unused Office Ports: Blackhole VLAN & Shutdown to Stop Intruders",
+   "description": "Unused ports are a hidden gateway for physical attacks. Move them to a blackhole VLAN and shut them down to keep your network safe.\n\n#Shorts #BlackholeVLAN #NetworkSecurity #Cisco #CyberDefense #ITOps",
+   "tags": [
+    "BlackholeVLAN",
+    "NetworkSecurity",
+    "Cisco",
+    "CyberDefense",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Think unused ports are harmless? They’re open doors for attackers. Move every idle port to a dedicated blackhole VLAN (VLAN 999) and shut it down—no traffic leakage, no risk. Which of these have you hit in production? Tell me in the comments. #Shorts #BlackholeVLAN #NetworkSecurity #CyberDefense #ITOps",
+   "linkedin_caption": "Unused office ports can become a hidden gateway for physical attacks. By moving them to a blackhole VLAN and shutting them down, you protect your network from intruders. How are you securing idle ports in your environment?\n\n——— Türkçe ———\n\nKullanılmayan ofis portları, fiziksel saldırılar için gizli bir geçit haline gelebilir. Bu portları bir blackhole VLAN'a taşıyarak ve kapatarak, ağınızı intrüderlerden koruruz. Ortamınızda kullanılmayan portları nasıl güvenli hale getiriyorsunuz?\n\n#BlackholeVLAN #NetworkSecurity #CyberDefense",
+   "status": "yt_failed",
+   "hook": "Never leave unused ports active—they’re open doors for attackers.",
+   "duration_seconds": 20.24,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Saturday, 12-Dec-26 21:39:18 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ALWan7lF0EAYBLwrRy36xHs\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJtGseL4nqi6XTahKp7mikMu8EtRm0AAJsNwAC29PxUPrUgJtixRyQPQQ",
+   "message_id": 2484
   }
  }
 }
