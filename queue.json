@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop DHCP Storms: Rate‑Limit Untrusted Ports to 15pps",
   "Remove SNMPv2c community strings – enforce SNMPv3 authPriv with ACL",
   "Switch CPU overload from command bursts – throttle with semaphore",
   "IPsec Phase 1/2 still using DES? Upgrade to AES-256 & SHA-256",
@@ -100,7 +99,8 @@
   "WAN outage? Auto‑failover with IP SLA & Track",
   "Stop VLAN Hopping on Trunks: Change Native VLAN 1",
   "Trunk Loops Crash STP: Run UDLD Aggressive and Loop Guard",
-  "Native VLAN Mismatch Breaks STP: Align Dedicated Trunk IDs"
+  "Native VLAN Mismatch Breaks STP: Align Dedicated Trunk IDs",
+  "TFTP backups expose configs – switch to SFTP or SCP"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14627,6 +14627,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJymseirtcXXA7KDCMXooZM7_Ntio7AAIlIQAC29P5UCwquBKHqJLyPQQ",
    "message_id": 2506
+  },
+  "84f2f048": {
+   "title": "TFTP backups expose configs – switch to SFTP or SCP",
+   "description": "TFTP sends your device configurations in clear text, making them easy targets. Switch to encrypted SFTP or SCP commands for safe, reliable backups.\n\n#Shorts #SecureBackups #NetworkSecurity #Cisco #Backup #SysAdmin",
+   "tags": [
+    "SecureBackups",
+    "NetworkSecurity",
+    "Cisco",
+    "Backup",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop leaking your router configs in plain text! TFTP sends running‑config without encryption—easy target. Switch to SFTP or SCP: copy running-config scp://admin@10.0.0.5:/backups/router.cfg or start an SFTP session and put flash:config. Which tool do you rely on for backups? Save this tip for your next audit! #SecureBackups #NetworkSecurity #Cisco #SCP #SFTP",
+   "linkedin_caption": "TFTP backups expose your configurations in clear text, turning them into easy targets. Protect your network by switching to encrypted SFTP or SCP for reliable, secure backups. Are you still using TFTP for backups?\n\n——— Türkçe ———\n\nTFTP yedeklemeleri yapılandırmalarınızı açık metin olarak gönderir ve bunları kolay hedef haline getirir. Ağınızı korumak için güvenli SFTP veya SCP'ye geçerek güvenilir, şifreli yedeklemeler yapın. Hâlâ TFTP ile yedekleme yapıyor musunuz?\n\n#SecureBackups #NetworkSecurity #SysAdmin",
+   "status": "yt_failed",
+   "hook": "Did you know your router’s config backup could be stolen?",
+   "duration_seconds": 40.8,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Sunday, 13-Dec-26 09:07:52 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AwkaosT8SsVWjKWYeM1XG5i\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJzWse0OsYUqdFAxeewKS0SUTYRLXzAAKnIQAC29P5UAL9B4f1NskKPQQ",
+   "message_id": 2509
   }
  }
 }
