@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Printers fall into wrong VLAN – adjust MAB timers and define fail‑open",
   "No rollback plan? Config changes crash - enforce Change Management",
   "Stop DHCP Storms: Rate‑Limit Untrusted Ports to 15pps",
   "Remove SNMPv2c community strings – enforce SNMPv3 authPriv with ACL",
@@ -100,7 +99,8 @@
   "Fiber Breaks Cause STP Loops: Enable Loop Guard",
   "Unused Office Ports: Blackhole VLAN & Shutdown to Stop Intruders",
   "WAN outage? Auto‑failover with IP SLA & Track",
-  "Stop VLAN Hopping on Trunks: Change Native VLAN 1"
+  "Stop VLAN Hopping on Trunks: Change Native VLAN 1",
+  "Trunk Loops Crash STP: Run UDLD Aggressive and Loop Guard"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14567,6 +14567,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJwGseTVoLJqbDpp5ZDaeKmHqq9NTXAAKuNwAC29PxUAVAFXBvQAysPQQ",
    "message_id": 2496
+  },
+  "1dbc403b": {
+   "title": "Trunk Loops Crash STP: Run UDLD Aggressive and Loop Guard",
+   "description": "UDLD and Loop Guard provide complementary protection against catastrophic Spanning Tree loops on fiber and copper trunks. Learn how to configure both features and monitor switch performance during failover testing.\n\n#Shorts #CiscoSwitching #NetworkEngineering #SpanningTree #CiscoCLI #NetworkSecurity",
+   "tags": [
+    "CiscoSwitching",
+    "NetworkEngineering",
+    "SpanningTree",
+    "CiscoCLI",
+    "NetworkSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Think UDLD alone is enough? It only spots fiber breaks. Add Loop Guard on all non‑root trunk ports to catch lost BPDUs and stop silent unidirectional loops. Monitor CPU and link load while testing—both guards together keep the network safe. Have you run into silent trunk failures in production? Tell me in the comments. #UDLD #LoopGuard #STP #CiscoSwitching #NetworkEngineering",
+   "linkedin_caption": "Exploring how UDLD and Loop Guard protect against catastrophic STP loops on fiber and copper trunks. Discover configuration steps and real‑time monitoring during failover tests. How do you prevent network loops?\n\n——— Türkçe ———\n\nUDLD ve Loop Guard ile fiber ve bakır trunk'larda felaket STP döngülerine karşı nasıl koruma sağlandığını keşfedin. Yapılandırma adımlarını ve failover testleri sırasında gerçek‑zaman izlemeyi öğrenin. Döngüleri önlemek için yaklaşımınız nedir?\n\n#CiscoSwitching #NetworkEngineering #SpanningTree",
+   "status": "yt_failed",
+   "hook": "Never trust UDLD alone to stop STP bridging loops on trunks.",
+   "duration_seconds": 29.57,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Sunday, 13-Dec-26 01:06:38 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AypMBqPwjqWvKAvx7dWMru_\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJxGseYCJ0r1QGP0-vmLNRSkntqegLAAK5IAAC29P5UKQ6pWlf4wZmPQQ",
+   "message_id": 2500
   }
  }
 }
