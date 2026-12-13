@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "No rollback plan? Config changes crash - enforce Change Management",
   "Stop DHCP Storms: Rate‑Limit Untrusted Ports to 15pps",
   "Remove SNMPv2c community strings – enforce SNMPv3 authPriv with ACL",
   "Switch CPU overload from command bursts – throttle with semaphore",
@@ -100,7 +99,8 @@
   "Unused Office Ports: Blackhole VLAN & Shutdown to Stop Intruders",
   "WAN outage? Auto‑failover with IP SLA & Track",
   "Stop VLAN Hopping on Trunks: Change Native VLAN 1",
-  "Trunk Loops Crash STP: Run UDLD Aggressive and Loop Guard"
+  "Trunk Loops Crash STP: Run UDLD Aggressive and Loop Guard",
+  "Native VLAN Mismatch Breaks STP: Align Dedicated Trunk IDs"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14597,6 +14597,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJxGseYCJ0r1QGP0-vmLNRSkntqegLAAK5IAAC29P5UKQ6pWlf4wZmPQQ",
    "message_id": 2500
+  },
+  "927de815": {
+   "title": "Native VLAN Mismatch Breaks STP: Align Dedicated Trunk IDs",
+   "description": "Native VLAN mismatches cause constant STP warnings and expose your switches to VLAN hopping. Keep an unused native VLAN synced on both ends and park dead ports in a blackhole.\n\n#Shorts #NativeVLAN #NetworkEngineering #Cisco #CyberSecurity #Switching",
+   "tags": [
+    "NativeVLAN",
+    "NetworkEngineering",
+    "Cisco",
+    "CyberSecurity",
+    "Switching",
+    "Shorts"
+   ],
+   "instagram_caption": "Native VLAN mismatch? It’s a silent STP saboteur. Mismatched native IDs spam CDP and STP errors while risking double‑tagging attacks. Assign an unused native VLAN identically on both trunk ends and park any dead access ports in an isolated blackhole VLAN before shutting them down.\n\nHave you run into this in production? Drop a comment below.\n\n#Shorts #NativeVLAN #NetworkEngineering #Cisco #CyberSecurity",
+   "linkedin_caption": "Native VLAN mismatches break STP, cause constant STP warnings, and expose your switches to VLAN hopping. To secure your network, align dedicated trunk IDs by keeping an unused native VLAN synced on both ends, and park dead ports in a blackhole. Have you dealt with this mismatch issue before?\n\n——— Türkçe ———\n\nNative VLAN uyuşmazlıkları STP'yi bozar, sürekli STP uyarılarına yol açar ve switch'lerinizi VLAN hopping tehlikesine açık hale getirir. Her iki uçta kullanılmayan bir native VLAN'ı senkronize tutun, dedicated trunk ID'lerini hizalayın ve ölü port'ları blackhole'a çekin. Daha önce bu uyuşmazlık sorunuyla karşılaştınız mı?\n\n#NativeVLAN #STP #NetworkEngineering",
+   "status": "yt_failed",
+   "hook": "Never leave trunk native VLANs mismatched across your switch links.",
+   "duration_seconds": 22.18,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Sunday, 13-Dec-26 04:08:23 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AnTr9Lyi7cq4KECQ9a0yIpe\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJymseirtcXXA7KDCMXooZM7_Ntio7AAIlIQAC29P5UCwquBKHqJLyPQQ",
+   "message_id": 2506
   }
  }
 }
