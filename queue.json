@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop Config Pushes Outside Maintenance – Use Scheduled Windows",
   "Tune storm-control thresholds to stop VLAN lockouts",
   "Auto‑Remediation Breaking Exceptions? Enable Config‑Diff Alarms First",
   "Broadcast Storm Cripples VLAN? Use Storm‑Control Thresholds and Err‑Disable",
@@ -100,7 +99,8 @@
   "Starvation Attacks Deplete DHCP: Cap Untrusted Edge Rate Limits",
   "Logs Disappear in a Crisis? Expand Buffer & Syslog Queue",
   "Stop Smurf Amplification: Disable IP Directed Broadcast",
-  "Unplanned Outages on Core Switches: Require CAB Rollback Plans"
+  "Unplanned Outages on Core Switches: Require CAB Rollback Plans",
+  "MAB Bounces Slow Endpoints: Tune Inactivity Timers & Fail-Open"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14862,6 +14862,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJ6Gsfpvr3HQMSaPDJk2OjmRaz8dcDAAIpIwACRq4AAVFTcFgQz-hiRD0E",
    "message_id": 2536
+  },
+  "a0e614ed": {
+   "title": "MAB Bounces Slow Endpoints: Tune Inactivity Timers & Fail-Open",
+   "description": "Aggressive MAB and 802.1X timers can isolate slow-booting hardware like printers into unauthorized quarantine VLANs. Tune your inactivity timers and configure fail-open policies so RADIUS downtime never stops production.\n\n#Shorts #8021X #NetworkSecurity #NetworkEngineering #SysAdmin #Cisco",
+   "tags": [
+    "8021X",
+    "NetworkSecurity",
+    "NetworkEngineering",
+    "SysAdmin",
+    "Cisco",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop printers in quarantine every time they boot up. Aggressive MAB timers are the culprit – they push slow‑booting devices into unauthorized VLANs before they even finish initializing.\n\nGive those endpoints breathing room. Extend your 802.1X re‑auth and inactivity timers, and set up critical authentication or fail‑open VLANs so a RADIUS hiccup never halts your production line.\n\nWhat timer tweaks have you deployed to keep the factory running? Drop a comment or save for later.\n\n#NetworkSecurity #8021X #MAB #SysAdmin #Cisco",
+   "linkedin_caption": "MAB can inadvertently push slow‑booting devices like printers into quarantine VLANs, disrupting connectivity. By fine‑tuning inactivity timers and enabling fail‑open policies, you keep RADIUS downtime from halting production. Have you faced similar challenges?\n\n——— Türkçe ———\n\nSlow booting cihazlar (örneğin yazıcılar), MAB ve 802.1X zamanlayıcıları nedeniyle yetkisiz quarantine VLAN'larına düşebilir, bağlantıyı keser. inactivity timers'ini ayarlayarak ve fail‑open politikalarını etkinleştirerek RADIUS arızalarını üretimi durdurmadan yönetebilirsiniz. Benzer zorluklarla karşılaştınız mı?\n\n#Shorts #8021X #NetworkSecurity",
+   "status": "yt_failed",
+   "hook": "Aggressive MAB timers will isolate slow-booting printers into unauthorized quarantine VLANs.",
+   "duration_seconds": 26.79,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Monday, 14-Dec-26 01:05:43 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A-DbgzYHzCOgYk4uMnwfkBh\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJ7WsfsWkGNx1BxUvALTQkUDof8lOKAAJEIwACRq4AAVHHu3_z8m_yfz0E",
+   "message_id": 2541
   }
  }
 }
