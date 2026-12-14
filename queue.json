@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "IPsec Phase 1/2 still using DES? Upgrade to AES-256 & SHA-256",
   "Prevent Switch CPU DoS with CoPP Policing",
   "Slow‑boot MAB devices get dropped? Fix reauth & inactivity timers",
   "Stop rogue switch loops: enable PortFast, BPDU Guard, recovery",
@@ -100,7 +99,8 @@
   "Native VLAN Mismatch Breaks STP: Align Dedicated Trunk IDs",
   "TFTP backups expose configs – switch to SFTP or SCP",
   "DAI Drops Legitimate ARP? Trust Uplinks and Static Servers",
-  "Rogue Routes Poison Routing Tables: Enforce OSPF MD5 Authentication"
+  "Rogue Routes Poison Routing Tables: Enforce OSPF MD5 Authentication",
+  "Clients Miss DHCP Leases: Clear Rate Limits on Uplinks"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14717,6 +14717,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJ1WsfUbculFscfor8FPtFFo-b4ps7AAKFIwACRq74UOxHnp3ZXOHtPQQ",
    "message_id": 2517
+  },
+  "02d37260": {
+   "title": "Clients Miss DHCP Leases: Clear Rate Limits on Uplinks",
+   "description": "Applying DHCP snooping rate limits to trusted uplink interfaces drops legitimate server traffic and starves endpoints. Keep rate limits restricted to untrusted access ports to protect IP lease distribution.\n\n#Shorts #dhcpsnooping #networking #networkengineer #cisco #sysadmin",
+   "tags": [
+    "dhcpsnooping",
+    "networking",
+    "networkengineer",
+    "cisco",
+    "sysadmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever lost your DHCP server's leases because of misconfigured rate limits? Dropping packets on a trusted uplink trunk kills the entire subnet’s IP distribution. Keep DHCP snooping limits only on untrusted access ports; leave uplinks unthrottled. Which of these got you stuck in production? Share below! #dhcpsnooping #networkengineering #cisco #sysadmin #networking",
+   "linkedin_caption": "Applying DHCP snooping rate limits on trusted uplinks can drop legitimate server traffic and starve endpoints. Keep limits on untrusted access ports only to safeguard IP lease distribution. How do you manage this in your network?\n\n——— Türkçe ———\n\nTrusted uplink arayüzlerine DHCP snooping rate limit uygulamak, geçerli sunucu trafiğini düşürür ve uç noktaları açar. Sınırlamaları sadece güvensiz erişim portlarında tutarak IP lease dağıtımını koruyun. Çevrenizde bunu nasıl yönetiyorsunuz?\n\n#Shorts #dhcpsnooping #networking",
+   "status": "yt_failed",
+   "hook": "Never configure DHCP snooping rate limits on trusted uplink trunk ports.",
+   "duration_seconds": 26.45,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Sunday, 13-Dec-26 19:07:25 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AL5DqkdKuuB9318sotJ3xTw\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJ2WsfXXB7Y6hz229cU91I0_grpeadAAKIIwACRq74UOmARr2-vuBzPQQ",
+   "message_id": 2521
   }
  }
 }
