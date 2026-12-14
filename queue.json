@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Slow‑boot MAB devices get dropped? Fix reauth & inactivity timers",
   "Stop rogue switch loops: enable PortFast, BPDU Guard, recovery",
   "Aggressive storm-control kills IP camera streams – tune thresholds",
   "Stop Config Pushes Outside Maintenance – Use Scheduled Windows",
@@ -100,7 +99,8 @@
   "DAI Drops Legitimate ARP? Trust Uplinks and Static Servers",
   "Rogue Routes Poison Routing Tables: Enforce OSPF MD5 Authentication",
   "Clients Miss DHCP Leases: Clear Rate Limits on Uplinks",
-  "Starvation Attacks Deplete DHCP: Cap Untrusted Edge Rate Limits"
+  "Starvation Attacks Deplete DHCP: Cap Untrusted Edge Rate Limits",
+  "Logs Disappear in a Crisis? Expand Buffer & Syslog Queue"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14777,6 +14777,31 @@
    },
    "file_id": "BAACAgQAAxkDAAIJ3WsfeQ2veYbMSEYCOTVvL35VYreTAAL0IgACRq4AAVGwSUxWwrKALD0E",
    "message_id": 2525
+  },
+  "long_bbdedca2": {
+   "title": "Logs Disappear in a Crisis? Expand Buffer & Syslog Queue",
+   "description": "Critical syslog entries vanish when the network is under stress, making post‑mortem analysis impossible. We’ll explain why the logging buffer and remote queue fill up, and show the exact Cisco IOS commands to prevent data loss. Follow the step‑by‑step guide to keep every log intact, even during massive spikes.\n\nChapters:\n0:00 When Logs Vanish During an Outage\n0:25 Symptoms You’ll Notice\n0:43 Why the Buffer and Queue Fill Up\n1:06 Where the Problem Happens\n1:26 Correct Configuration – Increase Buffer & Queue\n1:39 Verify the Settings\n1:48 Common Mistakes to Avoid\n1:57 Three‑Point Recap\n2:02 Your Turn – Share Your Experience\n\n#LoggingBuffer #NetworkEngineering #Cisco #Syslog #NetworkSecurity",
+   "tags": [
+    "LoggingBuffer",
+    "NetworkEngineering",
+    "Cisco",
+    "Syslog",
+    "NetworkSecurity"
+   ],
+   "status": "yt_failed",
+   "format": "long",
+   "duration_seconds": 132.99,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "skipped",
+    "reason": "16:9 long-form video"
+   },
+   "linkedin": {
+    "status": "skipped",
+    "reason": "long-form distribution not enabled"
+   }
   }
  }
 }
