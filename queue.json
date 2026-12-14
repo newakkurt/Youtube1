@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent Switch CPU DoS with CoPP Policing",
   "Slow‑boot MAB devices get dropped? Fix reauth & inactivity timers",
   "Stop rogue switch loops: enable PortFast, BPDU Guard, recovery",
   "Aggressive storm-control kills IP camera streams – tune thresholds",
@@ -100,7 +99,8 @@
   "TFTP backups expose configs – switch to SFTP or SCP",
   "DAI Drops Legitimate ARP? Trust Uplinks and Static Servers",
   "Rogue Routes Poison Routing Tables: Enforce OSPF MD5 Authentication",
-  "Clients Miss DHCP Leases: Clear Rate Limits on Uplinks"
+  "Clients Miss DHCP Leases: Clear Rate Limits on Uplinks",
+  "Starvation Attacks Deplete DHCP: Cap Untrusted Edge Rate Limits"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14747,6 +14747,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJ2WsfXXB7Y6hz229cU91I0_grpeadAAKIIwACRq74UOmARr2-vuBzPQQ",
    "message_id": 2521
+  },
+  "d48c3978": {
+   "title": "Starvation Attacks Deplete DHCP: Cap Untrusted Edge Rate Limits",
+   "description": "Configure DHCP snooping rate limits on untrusted ports to prevent address pool exhaustion and CPU spikes. Discover how throttling edge ports protects your network while keeping trunk uplinks clear.\n\n#Shorts #DHCPSnooping #NetworkSecurity #CiscoNetworking #Switching #NetworkEngineering",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkSecurity",
+    "CiscoNetworking",
+    "Switching",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever see a DHCP storm drain your address pool and spike CPU? \n\nKeep untrusted edge ports safe by limiting DHCP requests – set a rate limit of 15 on those ports so any rogue or faulty client can’t flood the network. Trust your trunk uplinks to run unthrottled while edge ports stay capped. \n\nHave you hit this in production? Drop a comment below! \n\n#DHCPSnooping #NetworkSecurity #CiscoNetworking #Switching #NetworkEngineering",
+   "linkedin_caption": "Learn how to cap untrusted edge rate limits and prevent DHCP starvation. Configure DHCP snooping rate limits on untrusted ports. Discover how throttling edge ports protects your network while keeping trunk uplinks clear. How do you protect your network?\n\n——— Türkçe ———\n\nUntrusted edge rate limits'ı kısıtlayarak DHCP starvation'ı önlemeyi öğrenin. Untrusted ports üzerinde DHCP snooping rate limits'ı yapılandırın. Throttling edge ports'un ağınızı nasıl koruduğunu ve trunk uplinks'ı temiz tuttuğunu keşfedin. Ağınızı nasıl koruyorsunuz?\n\n#DHCPSnooping #NetworkSecurity #CiscoNetworking",
+   "status": "yt_failed",
+   "hook": "Never leave untrusted edge access ports without DHCP snooping rate limits.",
+   "duration_seconds": 27.89,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Sunday, 13-Dec-26 21:05:13 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AMvDwc_397YgZaQ9AAbVlIc\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJ3WsfeQ2veYbMSEYCOTVvL35VYreTAAL0IgACRq4AAVGwSUxWwrKALD0E",
+   "message_id": 2525
   }
  }
 }
