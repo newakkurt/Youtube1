@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Auto‑Remediation Breaking Exceptions? Enable Config‑Diff Alarms First",
   "Broadcast Storm Cripples VLAN? Use Storm‑Control Thresholds and Err‑Disable",
   "Disable IPv6 globally to shrink attack surface",
   "Rollback Plan Missing? Implement Change Management Process",
@@ -100,7 +99,8 @@
   "Stop Smurf Amplification: Disable IP Directed Broadcast",
   "Unplanned Outages on Core Switches: Require CAB Rollback Plans",
   "MAB Bounces Slow Endpoints: Tune Inactivity Timers & Fail-Open",
-  "Missing Event Order? Enable Syslog Millisecond Timestamps"
+  "Missing Event Order? Enable Syslog Millisecond Timestamps",
+  "Sticky MAC Disappears After Reload? Save Startup‑Config to Keep It"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14922,6 +14922,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJ8Wsf3M390r25LW6ypOblSVAW0RtnAAKzIwACRq4AAVGIduZ0p5tXzz0E",
    "message_id": 2545
+  },
+  "5708855c": {
+   "title": "Sticky MAC Disappears After Reload? Save Startup‑Config to Keep It",
+   "description": "When you rely on port-security's sticky MAC learning, a switch reload can wipe those addresses if the configuration isn’t saved. Use the show command to confirm the sticky entries, then copy the running config to startup-config (or write memory) to make them permanent.\n\n#Shorts #StickyMAC #NetworkEngineering #CiscoSwitches #PortSecurity #ITBestPractices",
+   "tags": [
+    "StickyMAC",
+    "NetworkEngineering",
+    "CiscoSwitches",
+    "PortSecurity",
+    "ITBestPractices",
+    "Shorts"
+   ],
+   "instagram_caption": "Sticky MACs disappearing after a switch reload? Don’t let them slip away. After enabling port‑security with sticky, run `show run | include mac-address sticky` to see what’s learned, then `copy running-config startup-config` (or `write memory`) to cement it. Verify before any reboot. Have you ever hit a sticky‑MAC wipe in production? Tell me below! #Shorts #StickyMAC #NetworkEngineering #CiscoSwitches #PortSecurity",
+   "linkedin_caption": "Sticky MACs vanish after a reload if the config isn’t saved. Use the show command to confirm sticky entries, then copy running config to startup‑config (or write memory) to keep them permanent. Do you see this in your network?\n\n——— Türkçe ———\n\nSticky MACs reload sonrası kayboluyor, eğer yapılandırma kaydedilmezse. Sticky girişleri doğrulamak için show command kullanın, ardından running config’i startup‑config’a (ya da write memory’e) kopyalayın, böylece kalıcı hale gelir. Bunu gördünüz mü?\n\n#StickyMAC #NetworkEngineering #CiscoSwitches",
+   "status": "yt_failed",
+   "hook": "Never let a sticky MAC vanish after a reboot.",
+   "duration_seconds": 22.74,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Monday, 14-Dec-26 09:05:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AHXMsHpu5cnU1kCEfiCnZ-d\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJ92sgIc7uYDzwgGN12xmTOSk6dMsbAAIKJAACRq4AAVHL8FUfCJqloT0E",
+   "message_id": 2551
   }
  }
 }
