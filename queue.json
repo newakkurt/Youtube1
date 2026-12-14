@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Aggressive storm-control kills IP camera streams – tune thresholds",
   "Stop Config Pushes Outside Maintenance – Use Scheduled Windows",
   "Tune storm-control thresholds to stop VLAN lockouts",
   "Auto‑Remediation Breaking Exceptions? Enable Config‑Diff Alarms First",
@@ -100,7 +99,8 @@
   "Clients Miss DHCP Leases: Clear Rate Limits on Uplinks",
   "Starvation Attacks Deplete DHCP: Cap Untrusted Edge Rate Limits",
   "Logs Disappear in a Crisis? Expand Buffer & Syslog Queue",
-  "Stop Smurf Amplification: Disable IP Directed Broadcast"
+  "Stop Smurf Amplification: Disable IP Directed Broadcast",
+  "Unplanned Outages on Core Switches: Require CAB Rollback Plans"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14832,6 +14832,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJ5GsflUOeqwSAtTFzWfIWt6J4eZmuAAIKIwACRq4AAVFt3JF_y-TO_D0E",
    "message_id": 2532
+  },
+  "aaf6b72a": {
+   "title": "Unplanned Outages on Core Switches: Require CAB Rollback Plans",
+   "description": "Prevent catastrophic outages by formalizing your network change management and rollback workflow. Learn how staging labs, version control, and pre-staged rollback scripts protect your core switches.\n\n#Shorts #ChangeManagement #NetworkEngineering #NetOps #SysAdmin #Cisco",
+   "tags": [
+    "ChangeManagement",
+    "NetworkEngineering",
+    "NetOps",
+    "SysAdmin",
+    "Cisco",
+    "Shorts"
+   ],
+   "instagram_caption": "Never deploy critical core switch changes without a peer‑reviewed rollback plan. Validate your diff in a staging lab, commit configs to version control, and document impact for CAB approval. Pre‑stage an exact rollback script and timed reload triggers so recovery is automated. Only push edits when backout procedures and approvals are fully locked. Which of these have you hit in production? #ChangeManagement #NetworkEngineering #NetOps #SysAdmin #Cisco",
+   "linkedin_caption": "Unplanned outages on core switches require CAB rollback plans. Prevent catastrophic outages by formalizing your network change management and rollback workflow. Staging labs, version control, and pre-staged rollback scripts protect your core switches. Does your team require rollback plans for core switch changes?\n\n——— Türkçe ———\n\nCore switch'lerdeki plansız kesintiler CAB rollback planları gerektirir. Network change management ve rollback workflow süreçlerini resmileştirerek büyük kesintileri önleyin. Staging lab'ler, version control ve pre-staged rollback script'leri core switch'lerinizi korur. Ekibiniz core switch değişiklikleri için rollback planları zorunlu tutuyor mu?\n\n#ChangeManagement #NetworkEngineering #NetOps",
+   "status": "yt_failed",
+   "hook": "Never deploy critical core switch changes without peer review and rollback scripts.",
+   "duration_seconds": 28.81,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Monday, 14-Dec-26 00:21:12 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AM0iRf8FoHvMTKnF3CzI4wj\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJ6Gsfpvr3HQMSaPDJk2OjmRaz8dcDAAIpIwACRq4AAVFTcFgQz-hiRD0E",
+   "message_id": 2536
   }
  }
 }
