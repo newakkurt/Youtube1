@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop rogue switch loops: enable PortFast, BPDU Guard, recovery",
   "Aggressive storm-control kills IP camera streams – tune thresholds",
   "Stop Config Pushes Outside Maintenance – Use Scheduled Windows",
   "Tune storm-control thresholds to stop VLAN lockouts",
@@ -100,7 +99,8 @@
   "Rogue Routes Poison Routing Tables: Enforce OSPF MD5 Authentication",
   "Clients Miss DHCP Leases: Clear Rate Limits on Uplinks",
   "Starvation Attacks Deplete DHCP: Cap Untrusted Edge Rate Limits",
-  "Logs Disappear in a Crisis? Expand Buffer & Syslog Queue"
+  "Logs Disappear in a Crisis? Expand Buffer & Syslog Queue",
+  "Stop Smurf Amplification: Disable IP Directed Broadcast"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14802,6 +14802,36 @@
     "status": "skipped",
     "reason": "long-form distribution not enabled"
    }
+  },
+  "da6a8c5c": {
+   "title": "Stop Smurf Amplification: Disable IP Directed Broadcast",
+   "description": "Leaving IP directed broadcast enabled lets attackers hijack your network for Smurf DDoS amplification. Shut it down globally and on all routed interfaces to protect your infrastructure.\n\n#Shorts #SmurfAttack #NetworkSecurity #Cisco #DDoS #NetworkEngineering",
+   "tags": [
+    "SmurfAttack",
+    "NetworkSecurity",
+    "Cisco",
+    "DDoS",
+    "NetworkEngineering",
+    "Shorts"
+   ],
+   "instagram_caption": "Your switch could become a smurf weapon in seconds! Leaving IP directed broadcast enabled lets attackers blast ICMP to your subnet’s broadcast address, turning every host into an amplifier that floods your network. The fix is simple: disable it globally and on every routed interface and SVI with \"no ip directed-broadcast.\" Have you encountered this in production? Drop a comment or save/share if this helped your team. #Shorts #SmurfAttack #NetworkSecurity #Cisco #DDoS",
+   "linkedin_caption": "Leaving IP directed broadcast enabled allows attackers to hijack your network for Smurf DDoS amplification. Shut it down globally and on all routed interfaces to protect your infrastructure. Have you disabled IP directed broadcast across your routed interfaces?\n\n——— Türkçe ———\n\nIP directed broadcast özelliğini açık bırakmak, saldırganların networkünüzü Smurf DDoS amplification için ele geçirmesine yol açar. Altyapınızı korumak için bunu global olarak ve tüm routed interface'lerde kapatın. Routed interface'lerinizde IP directed broadcast'i kapattınız mı?\n\n#NetworkSecurity #DDoS #SmurfAttack",
+   "status": "yt_failed",
+   "hook": "Never leave IP directed broadcast enabled on your routed switch interfaces.",
+   "duration_seconds": 25.74,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Sunday, 13-Dec-26 23:05:37 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AbCP4EwdGfEgYPHXVpaCmm9\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJ5GsflUOeqwSAtTFzWfIWt6J4eZmuAAIKIwACRq4AAVFt3JF_y-TO_D0E",
+   "message_id": 2532
   }
  }
 }
