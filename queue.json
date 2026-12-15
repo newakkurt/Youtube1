@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Storage VLAN Drops Traffic – Enable Jumbo Frames (MTU 9000) End‑to‑End",
   "Detect Config Drift, Alarm First, Then Remediate Safely",
   "Disable IP Directed Broadcast to Prevent Smurf DDoS",
   "Root Guard on Access Ports? Disable It – Enable Only on Trunk Links",
@@ -100,7 +99,8 @@
   "Sticky MAC Disappears After Reload? Save Startup‑Config to Keep It",
   "Exposed Firewall Admin Interface: Lock Down HTTPS and SSH",
   "Err‑disable storms? Enable PortFast + BPDU Guard with auto recovery",
-  "Set Err‑Disable Recovery Timer to Avoid Manual Port Restarts"
+  "Set Err‑Disable Recovery Timer to Avoid Manual Port Restarts",
+  "DoS‑Driven Switch CPU Lock? Stop It with CoPP Rate‑Limit"
  ],
  "items": {
   "dcdc2b1c": {
@@ -15042,6 +15042,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIKB2sg5p0YI7FNSElEeY-fA09aZtHQAAIyJAAC3KMIUfzE7MWUb5-iPQQ",
    "message_id": 2567
+  },
+  "243005b9": {
+   "title": "DoS‑Driven Switch CPU Lock? Stop It with CoPP Rate‑Limit",
+   "description": "A malicious flood of ICMP, SNMP, or other management packets can saturate a switch’s CPU and lock out management. Learn the exact IOS‑XE commands to create a Control Plane Policing policy that caps that traffic and keeps your device online.\n\n#Shorts #CoPPrate #NetworkSecurity #Cisco #SwitchHardening #DoSProtection",
+   "tags": [
+    "CoPPrate",
+    "NetworkSecurity",
+    "Cisco",
+    "SwitchHardening",
+    "DoSProtection",
+    "Shorts"
+   ],
+   "instagram_caption": "Is your switch’s CPU locking up during a DoS? Stop it in seconds with CoPP rate‑limit. Define a control‑plane class for ICMP and SNMP, police at 5 Mbps, drop excess packets, and keep the device online. Have you faced a CPU lock from ICMP or SNMP floods in production? Share your experience in the comments.\n#CoPPrate #NetworkSecurity #Cisco #SwitchHardening #DoSProtection",
+   "linkedin_caption": "DoS‑Driven Switch CPU Lock? Stop it with CoPP Rate‑Limit. A malicious flood of ICMP, SNMP, or other management packets can saturate a switch’s CPU and lock out management. Learn the exact IOS‑XE commands to create a Control Plane Policing policy that caps that traffic and keeps your device online. Have you implemented CoPP Rate‑Limit on your switches?\n\n——— Türkçe ———\n\nBir kötü niyetli ICMP, SNMP veya diğer yönetim paketleri darlığı, bir anahtarın CPU'sunu tüketime götürebilir ve yönetimi kilitleyebilir. IOS‑XE komutlarını öğrenin ve Control Plane Policing (CoPP) politikasını oluşturun; bu trafik sınırını kısıtlayarak cihazınızın çevrimi açık kalmasını sağlayın. Switch'lerinizde CoPP Rate‑Limit'i uyguladınız mı?\n\n#CoPPrate #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Stop a DoS‑driven CPU lock in seconds with CoPP rate‑limit.",
+   "duration_seconds": 20.42,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Tuesday, 15-Dec-26 00:08:47 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"APNATtXEZQBudQe52q2aPIf\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIKDWsg9ZESQ-_tp3IkHz5aXeqOODTtAAJcJAAC3KMIUaSqzVx2AvbYPQQ",
+   "message_id": 2573
   }
  }
 }
