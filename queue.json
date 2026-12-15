@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Disable IPv6 globally to shrink attack surface",
   "Rollback Plan Missing? Implement Change Management Process",
   "Storage VLAN Drops Traffic – Enable Jumbo Frames (MTU 9000) End‑to‑End",
   "Detect Config Drift, Alarm First, Then Remediate Safely",
@@ -100,7 +99,8 @@
   "MAB Bounces Slow Endpoints: Tune Inactivity Timers & Fail-Open",
   "Missing Event Order? Enable Syslog Millisecond Timestamps",
   "Sticky MAC Disappears After Reload? Save Startup‑Config to Keep It",
-  "Exposed Firewall Admin Interface: Lock Down HTTPS and SSH"
+  "Exposed Firewall Admin Interface: Lock Down HTTPS and SSH",
+  "Err‑disable storms? Enable PortFast + BPDU Guard with auto recovery"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14982,6 +14982,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJ-2sgn2Oanz83veRqlcn0acNTRs54AAKtIwACRq4IUTS6xbzU9Oz_PQQ",
    "message_id": 2555
+  },
+  "66ca7bd7": {
+   "title": "Err‑disable storms? Enable PortFast + BPDU Guard with auto recovery",
+   "description": "User ports are a common entry point for rogue switches that can create STP loops or hijack the root bridge. Enabling PortFast and BPDU Guard with a timed err‑disable recovery automatically shuts the port and brings it back without manual intervention.\n\n#Shorts #PortFastGuard #networksecurity #cisco #stp #errdisable",
+   "tags": [
+    "PortFastGuard",
+    "networksecurity",
+    "cisco",
+    "stp",
+    "errdisable",
+    "Shorts"
+   ],
+   "instagram_caption": "Never leave user ports without PortFast & BPDU Guard! \nEnable PortFast on every access port and turn on BPDU Guard with a 300‑second err‑disable recovery. That stops rogue switches and brings ports back automatically. \nWhich of these have you hit in production? Tell me in the comments. \n#Shorts #PortFastGuard #networksecurity #cisco #stp",
+   "linkedin_caption": "PortFast + BPDU Guard with auto‑recovery can stop err‑disable storms on user ports and keep your STP stable. By timing the recovery, the port is shut and reopened automatically. Got any thoughts?\n\n——— Türkçe ———\n\nPortFast + BPDU Guard ile otomatik kurtarma, kullanıcı portlarındaki err‑disable fırtınalarını durdurur ve STP’nizin stabil kalmasını sağlar. Zamanlanmış kurtarma sayesinde port kapanır ve otomatik yeniden açılır. Sizce ne?\n\n#PortFastGuard #networksecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Never leave user ports without PortFast and BPDU Guard.",
+   "duration_seconds": 20.77,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Monday, 14-Dec-26 19:05:16 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Akn0mp8qFQuDPERBbUPMrcC\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIKAWsgrnDi6VKtE4tk_PcqEWG8X8wmAAK0IwACRq4IURn8oYFBieXqPQQ",
+   "message_id": 2561
   }
  }
 }
