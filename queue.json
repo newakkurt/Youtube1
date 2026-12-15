@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Defective NIC Choking Your VLAN: Configure Storm-Control Action",
   "Switch Reload Drops Traffic? Persist DHCP Snooping Database",
   "Guest Wi‑Fi traffic sniffing? Enable client isolation now",
   "Config Drift Detected? Trigger an Alarm Before Auto‑Fix",
@@ -100,7 +99,8 @@
   "DoS‑Driven Switch CPU Lock? Stop It with CoPP Rate‑Limit",
   "Guest Wi-Fi Lateral Attacks: Turn On Client Isolation",
   "Isolate Switch Management: Move to Dedicated VRF",
-  "Broadcast storm from loop? Set storm‑control trap or shutdown"
+  "Broadcast storm from loop? Set storm‑control trap or shutdown",
+  "Printers Booted to Quarantine VLAN: Tune MAB Inactivity Timers"
  ],
  "items": {
   "dcdc2b1c": {
@@ -15162,6 +15162,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIKHWshLQnqNsmYn8BCFgABizXjnXbm0gACmyQAAtyjCFGCYkYP_KyRNT0E",
    "message_id": 2589
+  },
+  "34fbd7c6": {
+   "title": "Printers Booted to Quarantine VLAN: Tune MAB Inactivity Timers",
+   "description": "Aggressive MAB reauth and idle timers can repeatedly knock slow endpoints into isolated quarantine VLANs. Tune inactivity timeouts appropriately and configure critical VLAN fail-open rules with strict logging to protect uptime.\n\n#Shorts #FortiNAC #NetworkSecurity #8021X #NetworkEngineering #SysAdmin",
+   "tags": [
+    "FortiNAC",
+    "NetworkSecurity",
+    "8021X",
+    "NetworkEngineering",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Tried the 30‑second MAB timeout on a printer? You’re probably putting it in quarantine before it even finishes printing.\\n\\nSlow devices like network printers drop into quarantine VLANs when thirty‑second idle timeouts expire too quickly. Raise the inactivity timer to an hour and set a critical auth VLAN so production keeps running even if NAC hiccups. Balance fail‑open availability with strict audit logging so unauthenticated endpoints never halt operations silently.\\n\\nWhat timeout setting are you using for printers? #FortiNAC #NetworkSecurity #MAB #Printers #VLAN",
+   "linkedin_caption": "Learn how aggressive MAB reauth and idle timers can push printers into quarantine VLANs. Adjust inactivity timeouts and set fail‑open VLAN rules with strict logging to keep services running. What strategies do you use?\n\n——— Türkçe ———\n\nAğınızda agresif MAB reauth ve idle timers, yazıcıları izole quarantine VLAN'larına sürükleyebilir. İstifa zamanlayıcılarını ayarlayın ve kritik VLAN fail‑open kurallarını sıkı kayıtlarla yapılandırarak hizmet sürekliliğini koruyun. Hangi stratejileri kullanıyorsunuz?\n\n#FortiNAC #NetworkSecurity #SysAdmin",
+   "status": "yt_failed",
+   "hook": "Stop setting aggressive thirty-second inactivity timers on MAB ports.",
+   "duration_seconds": 35.13,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Tuesday, 15-Dec-26 06:39:22 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A_vIXFbZhxQgT7u1ClGlBPi\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIKIWshUR4wdOH7Y_C6SybFTaJp0IRgAALXJAAC3KMIUTyF4r5vCQABhD0E",
+   "message_id": 2593
   }
  }
 }
