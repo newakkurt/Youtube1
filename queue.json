@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Broadcast Storm Cripples VLAN? Use Storm‑Control Thresholds and Err‑Disable",
   "Disable IPv6 globally to shrink attack surface",
   "Rollback Plan Missing? Implement Change Management Process",
   "Storage VLAN Drops Traffic – Enable Jumbo Frames (MTU 9000) End‑to‑End",
@@ -100,7 +99,8 @@
   "Unplanned Outages on Core Switches: Require CAB Rollback Plans",
   "MAB Bounces Slow Endpoints: Tune Inactivity Timers & Fail-Open",
   "Missing Event Order? Enable Syslog Millisecond Timestamps",
-  "Sticky MAC Disappears After Reload? Save Startup‑Config to Keep It"
+  "Sticky MAC Disappears After Reload? Save Startup‑Config to Keep It",
+  "Exposed Firewall Admin Interface: Lock Down HTTPS and SSH"
  ],
  "items": {
   "dcdc2b1c": {
@@ -14952,6 +14952,36 @@
    },
    "file_id": "BAACAgQAAxkDAAIJ92sgIc7uYDzwgGN12xmTOSk6dMsbAAIKJAACRq4AAVHL8FUfCJqloT0E",
    "message_id": 2551
+  },
+  "43b86faf": {
+   "title": "Exposed Firewall Admin Interface: Lock Down HTTPS and SSH",
+   "description": "Leaving firewall administrative access open invites credential theft and control-plane takeover. Restrict management traffic to trusted IP subnets and strictly enforce HTTPS and SSH.\n\n#Shorts #firewallsecurity #networksecurity #cybersecurity #firewall #infosec",
+   "tags": [
+    "firewallsecurity",
+    "networksecurity",
+    "cybersecurity",
+    "firewall",
+    "infosec",
+    "Shorts"
+   ],
+   "instagram_caption": "Your firewall's admin panel is a gold‑mine if it's still listening on plain HTTP or Telnet. The first line of defense? Turn off those ports and keep only HTTPS and SSH. Define explicit access‑lists so only your admin subnets hit the interface, and lock the bastion IP ranges in place. Which of these hardening steps have you implemented in production? Drop a comment below or share your own lock‑down checklist. #firewallsecurity #networksecurity #cybersecurity #infosec #secureconfig",
+   "linkedin_caption": "Leaving your firewall administrative access open exposes you to credential theft and control-plane takeover. Always restrict management traffic to trusted IP subnets and strictly enforce HTTPS and SSH to lock down your interface. How do you secure management access in your network?\n\n——— Türkçe ———\n\nFirewall administrative access'ini açık bırakmak, credential theft ve control-plane takeover risklerine davetiye çıkarır. Management traffic'i trusted IP subnet'leri ile sınırlandırın, HTTPS ve SSH'ı kesin olarak zorunlu tutun. Ağınızda management access güvenliğini nasıl sağlıyorsunuz?\n\n#firewallsecurity #networksecurity #cybersecurity",
+   "status": "yt_failed",
+   "hook": "Never expose firewall management ports to untrusted subnets or public IPs.",
+   "duration_seconds": 27.98,
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Monday, 14-Dec-26 18:01:04 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ASWca-20gJyrg0VWPYB1gPh\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
+   },
+   "file_id": "BAACAgQAAxkDAAIJ-2sgn2Oanz83veRqlcn0acNTRs54AAKtIwACRq4IUTS6xbzU9Oz_PQQ",
+   "message_id": 2555
   }
  }
 }
