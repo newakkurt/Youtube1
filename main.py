@@ -401,6 +401,14 @@ def run_lead():
     run_lead_finder()
 
 
+def yt_check():
+    ok, msg = youtube.check_token()
+    print(msg)
+    tg.send(msg)
+    if not ok:
+        raise RuntimeError("YouTube OAuth/API erisim testi basarisiz.")
+
+
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "generate"
     state = load()
@@ -414,7 +422,7 @@ if __name__ == "__main__":
         "hosttest": lambda: __import__("instagram_publish").test_hosts(),
         "lead": run_lead,
         "li_status": lambda: post_linkedin_status(state),
-        "ytcheck": lambda: tg.send(youtube.check_token()[1]),
+        "ytcheck": lambda: yt_check(),
         "litest": lambda: li_test(state),
         "yt_subs": lambda: __import__("youtube_subscriptions").run(),
         "ig_follow": lambda: print("🛡️ Instagram otomatik takip kapalı: resmî Instagram API bu işlemi desteklemiyor."),
