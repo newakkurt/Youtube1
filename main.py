@@ -31,7 +31,7 @@ def content_quality_warnings(script, state, captions, duration_seconds):
     scenes = script.get("scenes") or []
     if len(scenes) < 3:
         warnings.append(f"Sahne sayısı düşük ({len(scenes)}).")
-    if not 25 <= duration_seconds <= 45:
+    if not 45 <= duration_seconds <= 180:
         warnings.append(f"Shorts süresi hedef dışı: {duration_seconds:.1f} sn.")
     for key, limit in (("instagram_caption", 2200), ("linkedin_caption", 3000)):
         value = str(captions.get(key, "")).strip()
@@ -175,7 +175,9 @@ def generate_one(state):
     import script_gen
     import video_maker
 
-    script = script_gen.generate(state["history"])
+    script = script_gen.generate(state["history"], state.get("netcmd_used", []))
+    if script.get("netcmd_slug"):
+        state["netcmd_used"] = (state.get("netcmd_used", []) + [script["netcmd_slug"]])[-200:]
     uid = uuid.uuid4().hex[:8]
     OUT.mkdir(exist_ok=True)
     path = video_maker.build(script, OUT / f"{uid}.mp4")
@@ -192,10 +194,11 @@ def generate_one(state):
     state["history"] = (state["history"] + [title])[-100:]
     item = {"title": title, "description": desc, "tags": tags, **platform_copies, "status": "pending",
             "hook": script["scenes"][0]["text"], "duration_seconds": duration_seconds,
+            "source": script.get("source", "field"), "netcmd_slug": script.get("netcmd_slug", ""),
             "youtube": {"status": "pending"}, "instagram": {"status": "pending"},
             "linkedin": {"status": "pending"}}
-    if not 25 <= duration_seconds <= 45:
-        tg.send(f"⚠️ Video süresi hedef aralığın dışında: {duration_seconds} sn (hedef 25–45 sn). Yayın akışı durdurulmadı.")
+    if not 45 <= duration_seconds <= 180:
+        tg.send(f"⚠️ Video süresi hedef aralığın dışında: {duration_seconds} sn (hedef 45–180 sn). Yayın akışı durdurulmadı.")
 
     if AUTO_APPROVE:
         vid = upload_youtube(path, title, desc, tags)
@@ -205,6 +208,16 @@ def generate_one(state):
             item.update(status="published", video_id=vid)
             item["youtube"] = {"status": "published", "video_id": vid}
             tg.send(f"✅ Yayınlandı: {title}\nhttps://youtube.com/shorts/{vid}")
+            question = script.get("community_question") or "Have you hit this in production? What fixed it for you?"
+            import engagement
+            import x_post
+            qid = engagement.ask_question(vid, question)
+            xid = x_post.announce_video(title, f"https://youtube.com/shorts/{vid}",
+                                        hook=script.get("hook") or script["scenes"][0]["text"],
+                                        question=question, source=script.get("source", "field"))
+            item["x_post"] = {"status": "published", "id": xid} if xid else {"status": "skipped"}
+            if qid:
+                item["community_comment_id"] = qid
         else:
             # Video kaybolmasın: Telegram'a koy, token düzelince ✅ ile sadece YouTube'a yüklenir
             file_id, mid = tg.send_video(path, f"⚠️ YouTube'a yüklenemedi\n{title}\n\n{desc}", uid)
@@ -243,8 +256,8 @@ def generate_long_one(state):
         "instagram": {"status": "skipped", "reason": "16:9 long-form video"},
         "linkedin": {"status": "skipped", "reason": "long-form distribution not enabled"}
     }
-    if not 300 <= duration_seconds <= 420:
-        tg.send(f"⚠️ Uzun video süresi hedef 5–7 dk dışında: {duration_seconds} sn. Yayın kararı devam ediyor.")
+    if not 420 <= duration_seconds <= 780:
+        tg.send(f"⚠️ Uzun video süresi hedef 7–13 dk dışında: {duration_seconds} sn. Yayın kararı devam ediyor.")
     vid = upload_youtube(path, title, desc, tags)
     if vid:
         item.update(status="published", video_id=vid)
@@ -322,7 +335,7 @@ def handle_message(state, msg):
         tg.send("Komutlar:\n/durum - kuyruk özeti\n/rapor - YouTube + Instagram + LinkedIn durum özeti\n/hatalar - kayıtlı platform hataları\n"
                 "/trend - güncel konu başlıkları\n/analiz - YouTube haftalık rapor\n"
                 "/ytcheck - YouTube OAuth bağlantısını yükleme yapmadan test et\n"
-                "/video - yeni Shorts üret\n/uzunvideo - 5-7 dakikalık video üret\n/iptal - bekleyenleri iptal et\n"
+                "/video - yeni Shorts üret\n/uzunvideo - 8-12 dakikalık video üret\n/yanitla - son YouTube yorumlarına yanıt yaz\n/iptal - bekleyenleri iptal et\n"
                 "/oneriler - hedef video ve yorum önerileri\n"
                 "Not: komutlar ~30 dk içinde cevaplanır.")
     elif cmd == "/durum":
@@ -345,6 +358,10 @@ def handle_message(state, msg):
     elif cmd == "/trend":
         import script_gen
         tg.send("🔥 Güncel başlıklar:\n" + "\n".join(f"- {h}" for h in script_gen.headlines(10)))
+    elif cmd in ("/yanitla", "/etkilesim"):
+        import engagement
+        n = engagement.reply_to_comments(5)
+        tg.send(f"💬 {n} yorum yanıtlandı.")
     elif cmd == "/analiz":
         tg.send(youtube.stats(7))
     elif cmd == "/ytcheck":
@@ -423,6 +440,7 @@ if __name__ == "__main__":
         "lead": run_lead,
         "li_status": lambda: post_linkedin_status(state),
         "ytcheck": lambda: yt_check(),
+        "engage": lambda: __import__("engagement").reply_to_comments(6),
         "litest": lambda: li_test(state),
         "yt_subs": lambda: __import__("youtube_subscriptions").run(),
         "ig_follow": lambda: print("🛡️ Instagram otomatik takip kapalı: resmî Instagram API bu işlemi desteklemiyor."),
