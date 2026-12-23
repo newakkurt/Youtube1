@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Config Drift Detected? Trigger an Alarm Before Auto‑Fix",
   "Uplink Dropping DHCP Leases? Remove Trusted Rate Limits",
   "Isolating Guest vs Quarantine VLANs: Fix Overlaps & 802.1X",
   "Never embed credentials in code – use env vars or vault",
@@ -100,7 +99,8 @@
   "Broadcast storm from loop? Set storm‑control trap or shutdown",
   "Printers Booted to Quarantine VLAN: Tune MAB Inactivity Timers",
   "Stop rogue routers on HSRP/VRRP with authentication",
-  "BPDU Filter Kills Loop Prevention: Use BPDU Guard on Access"
+  "BPDU Filter Kills Loop Prevention: Use BPDU Guard on Access",
+  "Open RJ45 Jack Intrusion: Blackhole VLAN and Shutdown"
  ],
  "items": {
   "dcdc2b1c": {
@@ -15252,6 +15252,42 @@
     "result": "LinkedIn ❌ [userinfo] HTTP 401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}\nLinkedIn token'inin bitm"
    },
    "video_id": "K7LGFYK9FOM"
+  },
+  "0d448d0e": {
+   "title": "Open RJ45 Jack Intrusion: Blackhole VLAN and Shutdown",
+   "description": "Unused Ethernet ports left active in empty offices provide an open invitation for physical network intrusion. Learn how parking unused switchports in an isolated blackhole VLAN with administrative shutdown stops unauthorized access instantly.\n\n#Shorts #NetworkHardening #NetworkEngineering #CyberSecurity #CiscoSwitch #SysAdmin",
+   "tags": [
+    "NetworkHardening",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "CiscoSwitch",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Think your empty conference room is safe? Think again.\n\nAn active patch panel port hands out DHCP leases to anyone who plugs in. The fix is simple: move every unused interface into a dead blackhole VLAN that has no routing, gateway, or SVI, and then administratively shut the port. Packets just vanish.\n\nHave you deployed blackhole VLANs in your network? Comment below.",
+   "linkedin_caption": "Unused active Ethernet ports in empty offices are an open invitation for physical network intrusion. Parking unused switchports in an isolated blackhole VLAN with administrative shutdown stops unauthorized access instantly. How do you secure your unused switchports?\n\n——— Türkçe ———\n\nBoş ofislerde aktif bırakılan kullanılmayan Ethernet portları, fiziksel ağ sızmaları için açık bir davetiyedir. Kullanılmayan switchport'ları izole bir blackhole VLAN'e alıp administrative shutdown uygulamak yetkisiz erişimi anında durdurur. Kullanılmayan switchport'larınızı nasıl güvenceye alıyorsunuz?\n\n#NetworkHardening #CyberSecurity #NetworkEngineering",
+   "status": "published",
+   "hook": "Never leave patch panel ports active on your default office access VLAN.",
+   "duration_seconds": 60.32,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "Vr7u-AbIJuY"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Wednesday, 23-Dec-26 11:36:33 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Al0MkxqSD3PYKADsHRGSMDn\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "Vr7u-AbIJuY",
+   "x_post": {
+    "status": "published",
+    "id": "6b2c22d4c060091c4483467b"
+   }
   }
  }
 }
