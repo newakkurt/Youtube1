@@ -17,6 +17,7 @@ SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
     "https://www.googleapis.com/auth/youtube.readonly",
     "https://www.googleapis.com/auth/yt-analytics.readonly",
+    "https://www.googleapis.com/auth/youtube",
 ]
 
 
@@ -155,3 +156,62 @@ def save_performance(hooks=None, days=90, n=20):
         rows.append(row)
     (ROOT / "performance.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
     return len(rows)
+
+
+def _yt():
+    return build("youtube", "v3", credentials=_creds(), cache_discovery=False)
+
+
+def _channel_id(yt=None):
+    yt = yt or _yt()
+    items = yt.channels().list(part="id,contentDetails", mine=True).execute().get("items") or []
+    if not items:
+        raise RuntimeError("YouTube kanali bulunamadi")
+    return items[0]["id"], items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+
+
+def add_comment(video_id, text):
+    """Videonun altina ust duzey yorum birakir (izleyiciyi konusturan soru)."""
+    res = _yt().commentThreads().insert(
+        part="snippet",
+        body={"snippet": {"videoId": video_id, "topLevelComment": {"snippet": {"textOriginal": text[:5000]}}}},
+    ).execute()
+    return res.get("id")
+
+
+def reply_comment(parent_comment_id, text):
+    """Bir izleyici yorumuna yanit yazar."""
+    res = _yt().comments().insert(
+        part="snippet",
+        body={"snippet": {"parentId": parent_comment_id, "textOriginal": text[:5000]}},
+    ).execute()
+    return res.get("id")
+
+
+def recent_comments(answered_ids=None, limit=12):
+    """Son videolardaki yanit bekleyen izleyici yorumlari."""
+    answered = set(answered_ids or [])
+    yt = _yt()
+    channel, uploads = _channel_id(yt)
+    pl = yt.playlistItems().list(part="snippet,contentDetails", playlistId=uploads, maxResults=6).execute().get("items") or []
+    out = []
+    for it in pl[:5]:
+        vid = (it.get("contentDetails") or {}).get("videoId") or (it.get("snippet") or {}).get("resourceId", {}).get("videoId")
+        title = (it.get("snippet") or {}).get("title", "")
+        if not vid:
+            continue
+        threads = yt.commentThreads().list(part="snippet", videoId=vid, maxResults=40, order="time", textFormat="plainText").execute().get("items") or []
+        for th in threads:
+            top = ((th.get("snippet") or {}).get("topLevelComment") or {}).get("snippet") or {}
+            cid = th.get("id")
+            text = (top.get("textOriginal") or top.get("textDisplay") or "").strip()
+            author_channel = ((top.get("authorChannelId") or {}).get("value") or "")
+            if not cid or not text or cid in answered or author_channel == channel:
+                continue
+            if int((th.get("snippet") or {}).get("totalReplyCount") or 0) > 0:
+                continue
+            out.append({"comment_id": cid, "video_id": vid, "video_title": title,
+                        "author": top.get("authorDisplayName", "Viewer"), "text": text[:500], "needs_reply": True})
+            if len(out) >= limit:
+                return out
+    return out
