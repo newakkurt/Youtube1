@@ -1,4 +1,4 @@
-"""YouTube etkilesimi: yeni yorumlara yanit verir, videolara soru yorumu birakir."""
+﻿"""YouTube etkilesimi: yeni yorumlara yanit verir, videolara soru yorumu birakir."""
 import json
 
 from config import ROOT
@@ -25,7 +25,10 @@ def ask_question(video_id, question):
         print(f"YOUTUBE_QUESTION_OK: comment={cid}", flush=True)
         return cid
     except Exception as exc:
-        print(f"YOUTUBE_QUESTION_SKIPPED: {type(exc).__name__}: {str(exc)[:180]}", flush=True)
+        body = getattr(exc, "content", b"")
+        if isinstance(body, bytes):
+            body = body.decode("utf-8", "replace")
+        print(f"YOUTUBE_QUESTION_SKIPPED: {type(exc).__name__}: {str(exc)[:180]} | {str(body)[:600]}", flush=True)
         return None
 
 
@@ -39,7 +42,10 @@ def reply_to_comments(limit=6):
     try:
         threads = youtube.recent_comments(answered, limit=limit * 3)
     except Exception as exc:
-        print(f"ENGAGE_FETCH_FAILED: {type(exc).__name__}: {str(exc)[:180]}", flush=True)
+        body = getattr(exc, "content", b"")
+        if isinstance(body, bytes):
+            body = body.decode("utf-8", "replace")
+        print(f"ENGAGE_FETCH_FAILED: {type(exc).__name__}: {str(exc)[:180]} | {str(body)[:600]}", flush=True)
         return 0
     count = 0
     for c in threads:
