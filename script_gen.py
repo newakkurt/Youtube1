@@ -8,6 +8,8 @@ import feedparser
 import requests
 from google import genai
 
+import netcmd_source
+import trends
 from config import *
 
 # ---------- Sağlayıcı ayarları ----------
@@ -38,9 +40,8 @@ _dead = set()
 
 # ---------- Haber başlıkları / not ----------
 def headlines(n=8):
-    q, loc = "network security OR cybersecurity OR networking when:2d", "hl=en-US&gl=US&ceid=US:en"
-    feed = feedparser.parse(f"https://news.google.com/rss/search?q={urllib.parse.quote(q)}&{loc}")
-    return [e.title for e in feed.entries[:n]]
+    """Cok kaynakli gundem: Google News (EN/TR), r/networking, Hacker News."""
+    return trends.headlines(n)
 
 
 _STOP = {"your", "with", "from", "that", "this", "network", "switch", "traffic", "silently", "hidden",
@@ -224,16 +225,16 @@ def _draft(note, facts, win, history, feedback):
         f"Verified facts (CISA Known Exploited Vulnerabilities). Any specific CVE, date or vendor you mention MUST come from here:\n{facts}\n"
         if facts else ""
     )
-    prompt = f"""You write 25-35 second YouTube Shorts voiceover scripts for a channel about: Network & Cybersecurity, aimed at network engineers.
+    prompt = f"""You write 55-85 second YouTube Shorts voiceover scripts for a channel about: Network & Cybersecurity, aimed at network engineers.
 All output language: English.
 Build the video around this real field note from the channel owner. It is the unique angle: keep its meaning, and do not invent personal anecdotes beyond it:
 "{note}"
 Trending context (use only if clearly relevant): {headlines()}
 {facts_block}{_win_block(win)}Do NOT repeat these earlier titles or their angle: {history[-30:]}
-Rules: fully original wording, no quotes from copyrighted sources, no false claims. Never invent statistics, CVE numbers, dates or product details; if unsure, speak in general terms. 4 scenes total, each 8-20 words, simple spoken language. Max 80 words in total.
+Rules: fully original wording, no quotes from copyrighted sources, no false claims. Never invent statistics, CVE numbers, dates or product details; if unsure, speak in general terms. 7 scenes total, each 14-24 words, simple spoken language. Total 100-160 words.
 Title formula: a real problem engineers hit + the fix, using a term they would search for (e.g. "err-disable", "DAI drops traffic", "dry-run"). Max 70 chars, honest, specific. Do NOT start with the same word as the last 5 titles.
-Scene 1 is the hook (max 12 words): a concrete mistake or rule ("Stop doing X", "Always do Y"), never a vague question.
-Scene 2-3: name the exact feature, setting or command. Scene 4: one-line rule to remember.
+Scene 1 is the hook (max 14 words): a concrete mistake or rule ("Stop doing X", "Always do Y"), never a vague question.
+Scenes 2-6: name the exact feature, setting or command, one idea per scene, and explain what goes wrong when it is missing. Scene 7: one-line rule to remember.
 Each scene has an on-screen "caption" (max 9 words): a sharp imperative rule or fact that contains the key term (VLAN, DAI, err-disable...). It is read on screen, so it must make sense without audio.
 Each scene "keyword" MUST be chosen ONLY from this list: {STOCK_KEYWORDS}
 {feedback}
@@ -251,16 +252,55 @@ Return ONLY JSON, no markdown:
     return data
 
 
-def generate(history):
-    note = pick_note()
-    facts = grounding()
-    win = winners()
+# ---------- Senaryo (NetCmd: Cisco / Huawei / Aruba karsilastirmasi) ----------
+def _draft_netcmd(cmd, facts, win, history, feedback):
+    facts_block = (
+        f"Verified facts (CISA Known Exploited Vulnerabilities). Any specific CVE, date or vendor you mention MUST come from here:\n{facts}\n"
+        if facts else ""
+    )
+    prompt = f"""You write 55-85 second YouTube Shorts voiceover scripts for a channel about: Network & Cybersecurity, aimed at network engineers.
+All output language: English.
+Build the video around this real command mapping from NetCmd (a Cisco / Huawei / Aruba command reference site):
+{netcmd_source.prompt_block(cmd)}
+Trending context (use only if clearly relevant): {headlines()}
+{facts_block}{_win_block(win)}Do NOT repeat these earlier titles or their angle: {history[-30:]}
+Rules: fully original wording. Never invent commands, options, statistics, CVE numbers or dates - use ONLY the commands above (you may mention the CLI mode shown). 7 scenes total, each 14-24 words, simple spoken language. Total 100-160 words.
+Title formula: "Cisco vs Huawei vs Aruba: <what the command does>" or a problem+fix variant using a term engineers search for. Max 70 chars, honest, specific. Do NOT start with the same word as the last 5 titles.
+Scene 1 is the hook (max 14 words): name the vendor confusion or why this command matters.
+Scene 2: what the command shows or changes, in one sentence. Scenes 3-5: the exact command on Cisco, then Huawei, then Aruba, each with its CLI mode.
+Scene 6: the gotcha from the Note (or a practical tip if the note is short). Scene 7: one-line rule to remember.
+Each scene has an on-screen "caption" (max 9 words) with the key command or rule; "keyword" MUST be chosen ONLY from this list: {STOCK_KEYWORDS}
+{feedback}
+Return ONLY JSON, no markdown:
+{{"title": "...",
+ "scenes": [{{"text": "spoken line", "caption": "on-screen rule", "keyword": "one item from the list"}}],
+ "local_tag": "one hashtag in English, no spaces",
+ "global_tags": ["4 broad English hashtags, no spaces"],
+ "description": "2 sentences"}}"""
+    data = json.loads(_ask(prompt, tier="strong"))
+    assert data["scenes"] and data["title"]
+    for s in data["scenes"]:
+        if s.get("keyword") not in STOCK_KEYWORDS:
+            s["keyword"] = random.choice(STOCK_KEYWORDS)
+    data["scenes"] = data["scenes"][:7]
+    return data
+
+
+def generate(history, netcmd_used=None):
     feedback = ""
     best = None  # (skor, taslak)
     last = None
+    cmd = None
+    try:
+        if os.environ.get("NETCMD_DISABLE", "") != "1" and random.random() < float(os.environ.get("NETCMD_CHANCE", "0.34")):
+            cmd = netcmd_source.pick_command(netcmd_used)
+    except Exception as e:
+        print("NetCmd secilemedi:", str(e)[:150])
+    facts = grounding()
+    win = winners()
     for attempt in range(3):
         try:
-            data = _draft(note, facts, win, history, feedback)
+            data = _draft_netcmd(cmd, facts, win, history, feedback) if cmd else _draft(pick_note(), facts, win, history, feedback)
         except Exception as e:
             last = e
             continue
@@ -275,23 +315,30 @@ def generate(history):
     if best is None:
         raise RuntimeError(f"Scenario generation failed: {last}")
     data = best[1]
-    data["scenes"].append({
-        "text": "Which of these have you hit in production? Tell me in the comments.",
-        "caption": "Hit this in production? Comment below.",
-        "keyword": "network switch cables",
-    })
+    data["source"] = "netcmd" if cmd else "field"
+    if cmd:
+        data["netcmd_slug"] = cmd["slug"]
+        data["community_question"] = "Cisco, Huawei or Aruba - which one runs your network? Tell me in the comments."
+        cta = {"text": "Cisco, Huawei or Aruba? Which one is in your network? Tell me in the comments.",
+               "caption": "Cisco, Huawei or Aruba? Comment below.", "keyword": "network switch cables"}
+    else:
+        data["community_question"] = "Have you hit this in production? What fixed it for you?"
+        cta = {"text": "Which of these have you hit in production? Tell me in the comments.",
+               "caption": "Hit this in production? Comment below.", "keyword": "network switch cables"}
+    data["scenes"].append(cta)
     return data
 
 
 # ---------- Senaryo (uzun format, 16:9) ----------
 def _draft_long(note, win, history, feedback):
-    prompt = f"""You write a 5-7 minute YouTube long-form voiceover script for a Network & Cybersecurity channel aimed at network engineers. All output language: English.
+    prompt = f"""You write an 8-12 minute YouTube long-form voiceover script for a Network & Cybersecurity channel aimed at network engineers. All output language: English.
 Build it around this real field note from the channel owner. Keep its meaning; do not invent personal anecdotes beyond it:
 "{note}"
+Trending context (use only if clearly relevant): {headlines()}
 {_win_block(win)}Do NOT repeat these earlier titles or their angle: {history[-30:]}
-Structure, exactly 9 scenes in this order:
-1 title (hook: the real problem engineers hit), 2 bullets (symptoms), 3 bullets (why it happens), 4 topology (where in the network it happens, highlight the problem node), 5 terminal (the correct configuration), 6 terminal (verification show commands + what to look for), 7 bullets (common mistakes), 8 bullets (3-point recap), 9 title (closing: ask viewers one concrete question to answer in the comments).
-Each scene: "text" = spoken narration of 55-85 words, simple spoken language. Total 500-750 words.
+Structure, exactly 16 scenes in this order:
+1 title (hook: the real problem engineers hit), 2 bullets (symptoms), 3 bullets (why it happens), 4 topology (where in the network it happens, highlight the problem node), 5 terminal (correct configuration part 1), 6 terminal (correct configuration part 2), 7 terminal (verification show commands + what to look for), 8 bullets (common mistakes), 9 bullets (best practices), 10 bullets (change management and safe rollout tips), 11 bullets (monitoring and alerting ideas), 12 bullets (a step-by-step troubleshooting scenario), 13 bullets (security hardening checklist), 14 bullets (myths and misconceptions), 15 bullets (3-point recap), 16 title (closing: ask viewers one concrete question to answer in the comments).
+Each scene: "text" = spoken narration of 70-100 words, simple spoken language. Total 1100-1500 words.
 Accuracy rules: use only real, standard CLI commands (Cisco IOS style unless the note says another vendor). Never invent statistics, CVE numbers, dates or product claims. If unsure about a command or output, keep it general. Terminal "lines" are 4-10 short lines (max 70 chars each), commands shown with a prompt like "Switch(config-if)# ...".
 Title formula: a real problem + the fix, a term engineers search for, max 70 chars, honest.
 Visual fields per scene: "heading" (max 60 chars), plus "bullets" (3-5 short items) for bullets, "lines" for terminal, "nodes" (3-5 names), "highlight" (index of the problem node) and "note" (one sentence) for topology.
@@ -312,7 +359,7 @@ Return ONLY JSON, no markdown:
                 or (k == "topology" and not s.get("nodes")):
             continue
         good.append(s)
-    assert data.get("title") and len(good) >= 7, "long script too short or malformed"
+    assert data.get("title") and len(good) >= 12, "long script too short or malformed"
     data["scenes"] = good
     return data
 
@@ -436,3 +483,19 @@ def advice(stats_text):
         f"actionable suggestions in English (what to repeat, what to change, posting tips):\n{stats_text}"
     )
     return _ask(prompt, as_json=False, tier="strong")
+
+
+def comment_reply(comment_text, video_title=""):
+    """Izleyici yorumuna kisa, yardimci ve etkilesimli yanit uretir."""
+    prompt = f"""You are the creator of a YouTube channel about Network & Cybersecurity for network engineers.
+Reply to this viewer comment. Rules: English, friendly and helpful, max 45 words, specific to what they asked.
+Never invent statistics, CVE numbers, dates or product claims. Do not give unsafe advice (no disabling security controls without a safer alternative). If the comment is spam or abusive, answer with one neutral polite sentence. When natural, end with a short follow-up question.
+Video title: {video_title}
+Viewer comment: {str(comment_text)[:800]}
+Return ONLY JSON: {{"reply": "..."}}"""
+    try:
+        data = json.loads(_ask(prompt, tier="fast"))
+        return str(data.get("reply", "")).strip()[:600]
+    except Exception as e:
+        print("comment_reply failed:", str(e)[:150])
+        return ""
