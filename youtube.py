@@ -1,4 +1,4 @@
-import os
+﻿import os
 import json
 from datetime import date, timedelta
 from pathlib import Path
@@ -32,6 +32,7 @@ def check_token():
         from google.auth.transport.requests import Request
         creds = _creds()
         creds.refresh(Request())
+        print("YT_GRANTED_SCOPES:", getattr(creds, "granted_scopes", None), "| SCOPES:", getattr(creds, "scopes", None), flush=True)
         yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
         result = yt.channels().list(part="id,snippet", mine=True).execute()
         channels = result.get("items") or []
