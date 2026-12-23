@@ -7,12 +7,14 @@ on:
     - cron: "37 18 * * *"
     - cron: "0 16 * * 0" # Pazar 19:00 Türkiye: uzun video
     - cron: "0 19 * * 0" # Pazar 22:00 Türkiye: haftalık rapor
+    - cron: "9,39 * * * *" # Telegram komut işleyici (process)
+    - cron: "0 9,15,19 * * *" # YouTube yorumlarına otomatik yanıt (engage)
 
   workflow_dispatch:
     inputs:
       mode:
         type: choice
-        options: [generate, long, process, report, lead, igtest, hosttest, li_status, litest, ytcheck, yt_subs]
+        options: [generate, long, process, engage, report, lead, igtest, hosttest, li_status, litest, ytcheck, yt_subs]
         default: generate
 
 concurrency:
@@ -26,7 +28,7 @@ permissions:
 jobs:
   run-bot:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     env:
       TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN || secrets.TELEGRAM_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -34,6 +36,8 @@ jobs:
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      NETCMD_DIR: netcmd
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -49,6 +53,15 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
+
+      - name: NetCmd içerik kaynağı (public repo)
+        uses: actions/checkout@v4
+        with:
+          repository: newakkurt/NetCmd-Site
+          path: netcmd
+          sparse-checkout: |
+            data/commands.json
+            data/i18n.json
 
       - name: Set up Python
         uses: actions/setup-python@v7
@@ -77,13 +90,17 @@ jobs:
             M="long"
           elif [ "${{ github.event.schedule }}" = "0 19 * * 0" ]; then
             M="report"
+          elif [ "${{ github.event.schedule }}" = "9,39 * * * *" ]; then
+            M="process"
+          elif [ "${{ github.event.schedule }}" = "0 9,15,19 * * *" ]; then
+            M="engage"
           else
             M="generate"
           fi
           echo "mode=$M" >> $GITHUB_OUTPUT
 
       - name: YouTube secrets kontrolü
-        if: steps.mode.outputs.mode == 'generate' || steps.mode.outputs.mode == 'long' || steps.mode.outputs.mode == 'report' || steps.mode.outputs.mode == 'ytcheck'
+        if: steps.mode.outputs.mode == 'generate' || steps.mode.outputs.mode == 'long' || steps.mode.outputs.mode == 'report' || steps.mode.outputs.mode == 'ytcheck' || steps.mode.outputs.mode == 'engage'
         shell: bash
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -107,7 +124,7 @@ jobs:
           echo "YouTube secret adları mevcut; gizli değerler yazdırılmadı."
 
       - name: Python sözdizimi kontrolü
-        run: python -m py_compile main.py youtube.py video_maker.py
+        run: python -m py_compile main.py youtube.py video_maker.py script_gen.py trends.py netcmd_source.py x_post.py engagement.py
 
       - name: Çalıştır
         shell: bash
@@ -125,6 +142,7 @@ jobs:
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"
           git add queue.json
+          if [ -f engagement_state.json ]; then git add engagement_state.json; fi
           if [ -f yt_subscription_state.json ]; then git add yt_subscription_state.json; fi
           if [ -f performance.json ]; then git add performance.json; fi
           git diff --cached --quiet || (git commit -m "state" && git pull --rebase && git push)
