@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Isolating Guest vs Quarantine VLANs: Fix Overlaps & 802.1X",
   "Never embed credentials in code – use env vars or vault",
   "Automation Breaking VLANs? Enforce Strict VLAN Naming",
   "Spine CPU spikes? Set SNMP & Netmiko threshold alerts now",
@@ -100,7 +99,8 @@
   "Stop rogue routers on HSRP/VRRP with authentication",
   "BPDU Filter Kills Loop Prevention: Use BPDU Guard on Access",
   "Open RJ45 Jack Intrusion: Blackhole VLAN and Shutdown",
-  "Config Drift Breaking Compliance: Catch It with Ansible Diffs"
+  "Config Drift Breaking Compliance: Catch It with Ansible Diffs",
+  "Idle RJ45 Jacks? Move Them to a Blackhole VLAN and Shut Down"
  ],
  "items": {
   "dcdc2b1c": {
@@ -15323,6 +15323,42 @@
    "x_post": {
     "status": "published",
     "id": "6b2c2a283bd26f9f13f5c43e"
+   }
+  },
+  "6c492acf": {
+   "title": "Idle RJ45 Jacks? Move Them to a Blackhole VLAN and Shut Down",
+   "description": "Secure your office network by moving every idle RJ45 jack into a dedicated blackhole VLAN and shutting it down. This quick guide shows the exact commands and why each step matters.\n\n#Shorts #BlackholeVLAN #NetworkSecurity #Cisco #CyberDefense #ITOps",
+   "tags": [
+    "BlackholeVLAN",
+    "NetworkSecurity",
+    "Cisco",
+    "CyberDefense",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Don’t leave a stray RJ45 jack powered—every idle port is a potential physical backdoor. First, audit the switch with show interface status to flag every ‘notconnect’ port. Move those unused jacks to a dedicated VLAN 999 (labelled BLACKHOLE), assign them with switchport access vlan 999, and immediately shut them down with shutdown. Enable err‑disable recovery so any future connection is auto‑shut again.\n\nWhich of these steps have you applied in your environment? Let me know in the comments!\n\n#BlackholeVLAN #NetworkSecurity #Cisco #CyberDefense #ITOps",
+   "linkedin_caption": "Secure your office network by moving every idle RJ45 jack into a dedicated blackhole VLAN and shutting it down. This quick guide shows the exact commands and explains why each step matters for network security. Do you secure idle RJ45 jacks this way?\n\n——— Türkçe ———\n\nBoştaki her RJ45 jack'i özel bir blackhole VLAN içine taşıyıp shut down ederek ofis network güvenliğinizi sağlayın. Bu hızlı rehber, ilgili komutları ve her adımın neden önemli olduğunu gösteriyor. Boştaki RJ45 jack'leri bu şekilde mi güvene alıyorsunuz?\n\n#BlackholeVLAN #NetworkSecurity #Cisco",
+   "status": "published",
+   "hook": "Never leave a stray RJ45 jack powered—any idle port invites a physical intruder.",
+   "duration_seconds": 60.64,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "P-1NFpYHzYk"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Wednesday, 23-Dec-26 15:35:47 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AL-08exYjZD7GntKXdyt7kE\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "P-1NFpYHzYk",
+   "x_post": {
+    "status": "published",
+    "id": "6b2c5ae5a67e7d5caa59f7d9"
    }
   }
  }
