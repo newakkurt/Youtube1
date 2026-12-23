@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Uplink Dropping DHCP Leases? Remove Trusted Rate Limits",
   "Isolating Guest vs Quarantine VLANs: Fix Overlaps & 802.1X",
   "Never embed credentials in code – use env vars or vault",
   "Automation Breaking VLANs? Enforce Strict VLAN Naming",
@@ -100,7 +99,8 @@
   "Printers Booted to Quarantine VLAN: Tune MAB Inactivity Timers",
   "Stop rogue routers on HSRP/VRRP with authentication",
   "BPDU Filter Kills Loop Prevention: Use BPDU Guard on Access",
-  "Open RJ45 Jack Intrusion: Blackhole VLAN and Shutdown"
+  "Open RJ45 Jack Intrusion: Blackhole VLAN and Shutdown",
+  "Config Drift Breaking Compliance: Catch It with Ansible Diffs"
  ],
  "items": {
   "dcdc2b1c": {
@@ -15287,6 +15287,42 @@
    "x_post": {
     "status": "published",
     "id": "6b2c22d4c060091c4483467b"
+   }
+  },
+  "c0fcb3b5": {
+   "title": "Config Drift Breaking Compliance: Catch It with Ansible Diffs",
+   "description": "Silent config drift occurs when undocumented manual CLI edits deviate from your network baseline. Learn how to use Ansible diffs and Netmiko to continuously detect and remediate golden config discrepancies.\n\n#Shorts #NetworkAutomation #Ansible #Netmiko #NetworkSecurity #SysAdmin",
+   "tags": [
+    "NetworkAutomation",
+    "Ansible",
+    "Netmiko",
+    "NetworkSecurity",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop silent CLI edits from blowing compliance. \n\nWhen engineers tweak a switch for an outage and forget to capture the change, the device silently drifts from its golden baseline. Define Jinja2 templates with Ansible or rConfig to lock down NTP, AAA, and syslog, then schedule Netmiko or Ansible cisco.ios.ios_config in check mode to spot rogue lines before an auditor or attacker does. \n\nWhich drift scenarios have you faced in production? Drop a comment, save, and share with your team. \n\n#NetworkAutomation #Ansible #Netmiko #NetworkSecurity #SysAdmin",
+   "linkedin_caption": "Silent config drift happens when undocumented manual CLI edits deviate from your baseline, breaking compliance. Learn how to use Ansible diffs and Netmiko to continuously detect and remediate golden config discrepancies. How do you detect config drift in your network?\n\n——— Türkçe ———\n\nSessiz config drift, belgelenmemiş manuel CLI düzenlemelerinin network baseline'ınızdan sapmasıyla oluşur ve compliance'ı bozar. Ansible diffs ve Netmiko ile golden config uyuşmazlıklarını sürekli tespit edip gidermeyi öğrenin. Network'ünüzde config drift'i nasıl tespit ediyorsunuz?\n\n#NetworkAutomation #Ansible #Netmiko",
+   "status": "published",
+   "hook": "Stop letting unrecorded manual CLI changes silently break production switch compliance.",
+   "duration_seconds": 68.78,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "n9zxFd2qyaQ"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Wednesday, 23-Dec-26 12:07:51 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AsrFtMCUjraShSCDg5E0wdV\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "n9zxFd2qyaQ",
+   "x_post": {
+    "status": "published",
+    "id": "6b2c2a283bd26f9f13f5c43e"
    }
   }
  }
