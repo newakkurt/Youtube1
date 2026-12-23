@@ -1,0 +1,54 @@
+name: LinkedIn Daily Nature Post
+
+on:
+  schedule:
+    - cron: "0 7 * * *" # Istanbul 10:00
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Kimlik ve icerik kontrolu yap; paylasim olusturma"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: linkedin-daily-post
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout LinkedIn bot code (paylasim-botu)
+        uses: actions/checkout@v4
+        with:
+          repository: newakkurt/paylasim-botu
+          path: bot
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip requests
+      - name: Check LinkedIn credentials
+        env:
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_AUTHOR_URN: ${{ secrets.LINKEDIN_AUTHOR_URN }}
+          LEGACY_PERSON_ID: ${{ secrets.LINKEDIN_PERSON_ID }}
+        run: |
+          if [ -z "$LINKEDIN_ACCESS_TOKEN" ]; then
+            echo "::error::LINKEDIN_ACCESS_TOKEN is missing; LinkedIn publishing cannot run."
+            exit 1
+          fi
+          if [ -z "$LINKEDIN_AUTHOR_URN" ] && [ -n "$LEGACY_PERSON_ID" ]; then
+            echo "LINKEDIN_AUTHOR_URN=urn:li:person:${LEGACY_PERSON_ID}" >> "$GITHUB_ENV"
+          fi
+      - name: Publish LinkedIn post
+        working-directory: bot
+        run: python linkedin_bot.py
+        env:
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_VERSION: "202610"
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
