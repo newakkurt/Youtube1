@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent VLAN blackout: Set storm‑control broadcast level & shutdown",
   "SSL VPN Inactivity Risks: Enforce Strict Idle Timeouts",
   "Ansible Cascading Outages: Replace ignore_errors",
   "SSH Brute-Force Floods: Restrict Line VTY Allocation",
@@ -100,7 +99,8 @@
   "Cisco vs Huawei vs Aruba: Quick Interface Status Snapshot",
   "Cisco vs Huawei vs Aruba: Display the MAC Address Table",
   "Cisco vs Huawei vs Aruba: Configure Unified NTP Server",
-  "How to Spot CPU Spikes: Cisco vs Huawei vs Aruba"
+  "How to Spot CPU Spikes: Cisco vs Huawei vs Aruba",
+  "Cisco vs Huawei vs Aruba: Set Spanning Tree Mode"
  ],
  "items": {
   "dcdc2b1c": {
@@ -15608,6 +15608,42 @@
    },
    "file_id": "BAACAgQAAxkDAAIKTWstV7T9xHCHN4ZOeISPlMU4i8W4AAJwKAACcwlpUVQzHElqgBYFPQQ",
    "message_id": 2637
+  },
+  "f7149be9": {
+   "title": "Cisco vs Huawei vs Aruba: Set Spanning Tree Mode",
+   "description": "Learn how to configure the Spanning Tree mode across Cisco, Huawei, and Aruba switches to prevent loops. Discover key multi-vendor gotchas between Rapid PVST+ and RSTP to keep your uplinks stable.\n\n#Shorts #spanningtree #networkengineering #cisco #huawei #aruba",
+   "tags": [
+    "spanningtree",
+    "networkengineering",
+    "cisco",
+    "huawei",
+    "aruba",
+    "Shorts"
+   ],
+   "instagram_caption": "Your uplinks are crashing? A Spanning Tree mismatch could be the culprit. Set the right STP mode on Cisco (rapid PVST+), Huawei (RSTP) and Aruba (rapid PVST+) to lock convergence speed and loop prevention on every VLAN. Remember, PVST+ BPDUs don’t interoperate smoothly with RSTP – standardize on MSTP across your switches and always verify root bridge election and BPDU forwarding on trunk links. Which vendor does your network run? Drop a comment and save for later! #spanningtree #networkengineering #cisco #huawei #aruba",
+   "linkedin_caption": "Explore how to set Spanning Tree Mode on Cisco, Huawei, and Aruba switches to prevent loops. Uncover critical multi‑vendor pitfalls between Rapid PVST+ and RSTP that keep uplinks stable. Who’s mastering cross‑vendor STP?\n\n——— Türkçe ———\n\nCisco, Huawei ve Aruba anahtarlarında Spanning Tree Mode’u nasıl ayarlayacağınızı öğrenin, döngüleri önleyin. Rapid PVST+ ve RSTP arasındaki kritik çok‑satıcı tuzakları keşfedin, yük bağlantılarınızı istikrarlı tutun. Hangi mühendis çapraz‑satıcı STP’i ustaca kullanıyor?\n\n#spanningtree #networkengineering #cisco",
+   "status": "published",
+   "hook": "Multi-vendor networks keep dropping—could a Spanning Tree mismatch be crashing your uplinks?",
+   "duration_seconds": 64.6,
+   "source": "netcmd",
+   "netcmd_slug": "stp-modu",
+   "youtube": {
+    "status": "published",
+    "video_id": "CJKajalx6cM"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 24-Dec-26 12:07:30 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AV85-3h_bgDoJBDltJ3gztd\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "CJKajalx6cM",
+   "x_post": {
+    "status": "published",
+    "id": "6b2d7b92799bc4be8f383bc4"
+   }
   }
  },
  "netcmd_used": [
@@ -15616,6 +15652,7 @@
   "arayuz-durumu",
   "mac-adres-tablosu",
   "ntp-sunucusu",
-  "cpu-kullanimi"
+  "cpu-kullanimi",
+  "stp-modu"
  ]
 }
