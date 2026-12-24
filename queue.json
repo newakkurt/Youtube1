@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Switch Web GUI Attack Risks: Disable HTTP Server and Enforce SSH",
   "VTY Brute-Force Risk: Restrict Unused Lines and Block Logins",
   "Avoid CPU overload: Limit Syslog to critical levels",
   "Fix Root Bridge Election: Manually Set STP Priority Low",
@@ -100,7 +99,8 @@
   "Idle RJ45 Jacks? Move Them to a Blackhole VLAN and Shut Down",
   "Cisco vs Huawei vs Aruba: Show VLAN List Across Platforms",
   "Trunk Ports Flapping? Enable UDLD & Loop Guard Together",
-  "Cisco vs Huawei vs Aruba: Enable DHCP Snooping to Stop Rogue DHCP"
+  "Cisco vs Huawei vs Aruba: Enable DHCP Snooping to Stop Rogue DHCP",
+  "Cisco vs Huawei vs Aruba: Quick Interface Status Snapshot"
  ],
  "items": {
   "dcdc2b1c": {
@@ -15468,10 +15468,47 @@
     "status": "published",
     "id": "6b2ce21219ced2050aa4cca0"
    }
+  },
+  "223306b8": {
+   "title": "Cisco vs Huawei vs Aruba: Quick Interface Status Snapshot",
+   "description": "Learn how to pull a concise interface status across Cisco, Huawei, and Aruba devices. This short guide highlights command syntax and key output differences.\n\n#Shorts #interfacestatus #network #cisco #huawei #aruba",
+   "tags": [
+    "interfacestatus",
+    "network",
+    "cisco",
+    "huawei",
+    "aruba",
+    "Shorts"
+   ],
+   "instagram_caption": "Confused by different interface status commands? One view, three vendors, same answer in your toolkit.\n\nPull every port’s link state, VLAN, speed, and duplex in a single table. On Cisco: show interfaces status; on Huawei: display interface brief; on Aruba: show interface brief.\n\nCisco adds VLAN, duplex and speed columns, while Huawei only shows PHY/Protocol state—don’t assume identical details. Always verify which columns your platform reports before troubleshooting any link issue on the network.\n\nCisco, Huawei or Aruba? Which one is in your network? Tell me in the comments.\n\n#network #cisco #huawei #aruba #interfacestatus",
+   "linkedin_caption": "Get a quick view of interface status on Cisco, Huawei, and Aruba devices. This guide shows how to pull a concise status and spot key output differences. Which command do you use?\n\n——— Türkçe ———\n\nCisco, Huawei ve Aruba cihazlarında ara yüz durumunu hızlıca görün. Bu rehber, özet bir durum çekmenin nasıl yapılacağını ve ana çıktı farklarını gösterir. Hangi komutu kullanıyorsunuz?\n\n#Shorts #interfacestatus #network",
+   "status": "published",
+   "hook": "Confused by different interface status commands? One view, three vendors, same answer in your toolkit.",
+   "duration_seconds": 59.17,
+   "source": "netcmd",
+   "netcmd_slug": "arayuz-durumu",
+   "youtube": {
+    "status": "published",
+    "video_id": "e0FOkebjlsI"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 24-Dec-26 04:10:31 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AedmG_EtY-cZOBJ-cm2cymC\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "e0FOkebjlsI",
+   "x_post": {
+    "status": "published",
+    "id": "6b2d0bc92880381f19555a40"
+   }
   }
  },
  "netcmd_used": [
   "vlan-listeleme",
-  "dhcp-snooping"
+  "dhcp-snooping",
+  "arayuz-durumu"
  ]
 }
