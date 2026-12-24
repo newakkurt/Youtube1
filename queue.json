@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "SSL VPN Inactivity Risks: Enforce Strict Idle Timeouts",
   "Ansible Cascading Outages: Replace ignore_errors",
   "SSH Brute-Force Floods: Restrict Line VTY Allocation",
   "Native VLAN mismatch causes VLAN hopping – fix with unused VLAN",
@@ -100,7 +99,8 @@
   "Cisco vs Huawei vs Aruba: Display the MAC Address Table",
   "Cisco vs Huawei vs Aruba: Configure Unified NTP Server",
   "How to Spot CPU Spikes: Cisco vs Huawei vs Aruba",
-  "Cisco vs Huawei vs Aruba: Set Spanning Tree Mode"
+  "Cisco vs Huawei vs Aruba: Set Spanning Tree Mode",
+  "DHCP Snooping Drops Valid Offers: Uncap Trusted Uplinks"
  ],
  "items": {
   "dcdc2b1c": {
@@ -15643,6 +15643,42 @@
    "x_post": {
     "status": "published",
     "id": "6b2d7b92799bc4be8f383bc4"
+   }
+  },
+  "8010ae35": {
+   "title": "DHCP Snooping Drops Valid Offers: Uncap Trusted Uplinks",
+   "description": "Applying DHCP snooping rate limits to trusted uplink ports chokes legitimate server responses and breaks network-wide address leasing. Discover why rate limiting belongs only on untrusted access interfaces to protect enterprise connectivity.\n\n#Shorts #DHCPSnooping #NetworkEngineering #Cisco #NetworkSecurity #SysAdmin",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkEngineering",
+    "Cisco",
+    "NetworkSecurity",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Got a Monday where no one can get an IP? It could be your DHCP snooping caps.\n\nIf you rate‑limit trusted uplink trunk ports, the switch mistakes legitimate DHCP offers and ACKs for malicious traffic and drops them. The result? Entire subnets fail to renew addresses, throwing the whole access layer into chaos.\n\nKeep uplinks purely trusted with ip dhcp snooping trust, and apply rate limits only on untrusted edge access interfaces. Verify the trunk has no caps so legitimate traffic flows freely.\n\nHave you seen this in production? Comment below or save to avoid future outages.\n\n#Shorts #DHCPSnooping #NetworkEngineering #Cisco #NetworkSecurity",
+   "linkedin_caption": "DHCP Snooping Drops Valid Offers: Uncap Trusted Uplinks – When rate limits are placed on trusted uplink ports, legitimate server replies are throttled, causing address leasing failures across the network. Learn why throttling should stay on untrusted access links to keep enterprise connectivity intact. How would you handle this?\n\n——— Türkçe ———\n\nDHCP Snooping Drops Valid Offers: Uncap Trusted Uplinks – Güvenilir uplink portlarında oran sınırlamaları uygulandığında, geçerli sunucu yanıtları yavaşlar ve ağ genelinde adres tahsisi aksar. Oran sınırlamanın yalnızca güvensiz erişim arayüzlerinde kalması, kurumsal bağlantıyı korur. Bu konuda ne düşünüyorsunuz?\n\n#DHCPSnooping #NetworkEngineering #Cisco",
+   "status": "published",
+   "hook": "Never apply DHCP snooping rate limits to your trusted uplink switch ports.",
+   "duration_seconds": 53.85,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "c5V-gF-9y1U"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 24-Dec-26 15:27:16 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AQFoKhi5fbEvHYb-e3XTPYn\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "c5V-gF-9y1U",
+   "x_post": {
+    "status": "published",
+    "id": "6b2daa647d6a8c0c229fcbed"
    }
   }
  },
