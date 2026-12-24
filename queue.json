@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Automation Breaking VLANs? Enforce Strict VLAN Naming",
   "Spine CPU spikes? Set SNMP & Netmiko threshold alerts now",
   "Switch Web GUI Attack Risks: Disable HTTP Server and Enforce SSH",
   "VTY Brute-Force Risk: Restrict Unused Lines and Block Logins",
@@ -100,7 +99,8 @@
   "Open RJ45 Jack Intrusion: Blackhole VLAN and Shutdown",
   "Config Drift Breaking Compliance: Catch It with Ansible Diffs",
   "Idle RJ45 Jacks? Move Them to a Blackhole VLAN and Shut Down",
-  "Cisco vs Huawei vs Aruba: Show VLAN List Across Platforms"
+  "Cisco vs Huawei vs Aruba: Show VLAN List Across Platforms",
+  "Trunk Ports Flapping? Enable UDLD & Loop Guard Together"
  ],
  "items": {
   "dcdc2b1c": {
@@ -15395,6 +15395,42 @@
    "x_post": {
     "status": "published",
     "id": "6b2c8caeb187c1e57c94b226"
+   }
+  },
+  "c9bdafeb": {
+   "title": "Trunk Ports Flapping? Enable UDLD & Loop Guard Together",
+   "description": "Learn why UDLD and Loop Guard must be used together on fiber and copper trunks. This quick guide shows the exact commands and checks to keep your STP topology safe.\n\n#Shorts #UDLDLoopGuard #NetworkEngineering #Cisco #STP #DataCenter",
+   "tags": [
+    "UDLDLoopGuard",
+    "NetworkEngineering",
+    "Cisco",
+    "STP",
+    "DataCenter",
+    "Shorts"
+   ],
+   "instagram_caption": "Trunk ports flapping? Don’t miss the key combo!\n\nA trunk without UDLD and Loop Guard is a recipe for trouble. UDLD spots unidirectional links on every fiber interface and can drop a bad port instantly when set to aggressive mode. Loop Guard sits on the trunk to keep STP safe if BPDUs stop—any missing BPDU will err‑disable the port.\n\nRun routine checks to spot gaps: make sure UDLD is on all fiber and copper trunks, and Loop Guard is active. Pairing these two safeguards keeps your topology sound.\n\nHave you hit either of these in production? Drop a comment.\n\n#UDLDLoopGuard #NetworkEngineering #Cisco #STP #DataCenter",
+   "linkedin_caption": "Trunk Ports Flapping? Enable UDLD & Loop Guard Together. Learn why UDLD and Loop Guard must be used together on fiber and copper trunks to keep your STP topology safe. Quick guide with exact commands and checks. Are you applying both protocols?\n\n——— Türkçe ———\n\nTrunk Ports Flapping mı? UDLD & Loop Guard'i birlikte etkinleştir. Fiber ve bakır trunk'larda UDLD ve Loop Guard'in birlikte kullanılması gerekliliğini öğrenin, STP topolojinizin güvenliğini sağlayın. Hızlı rehber, doğru komutlar ve kontroller içeriyor. Her iki protokolü de uyguluyor musunuz?\n\n#UDLDLoopGuard #NetworkEngineering #Cisco",
+   "status": "published",
+   "hook": "Never deploy a trunk without UDLD and Loop Guard.",
+   "duration_seconds": 49.43,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "QX5hk0f6TG4"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Wednesday, 23-Dec-26 23:07:55 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ADAQ4I6DlHH_wHwweS70iJ_\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "QX5hk0f6TG4",
+   "x_post": {
+    "status": "published",
+    "id": "6b2cc4da2880381f193e18a0"
    }
   }
  },
