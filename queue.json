@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Never embed credentials in code – use env vars or vault",
   "Automation Breaking VLANs? Enforce Strict VLAN Naming",
   "Spine CPU spikes? Set SNMP & Netmiko threshold alerts now",
   "Switch Web GUI Attack Risks: Disable HTTP Server and Enforce SSH",
@@ -100,7 +99,8 @@
   "BPDU Filter Kills Loop Prevention: Use BPDU Guard on Access",
   "Open RJ45 Jack Intrusion: Blackhole VLAN and Shutdown",
   "Config Drift Breaking Compliance: Catch It with Ansible Diffs",
-  "Idle RJ45 Jacks? Move Them to a Blackhole VLAN and Shut Down"
+  "Idle RJ45 Jacks? Move Them to a Blackhole VLAN and Shut Down",
+  "Cisco vs Huawei vs Aruba: Show VLAN List Across Platforms"
  ],
  "items": {
   "dcdc2b1c": {
@@ -15360,6 +15360,45 @@
     "status": "published",
     "id": "6b2c5ae5a67e7d5caa59f7d9"
    }
+  },
+  "51d24b65": {
+   "title": "Cisco vs Huawei vs Aruba: Show VLAN List Across Platforms",
+   "description": "Learn the exact commands to display VLAN information on Cisco, Huawei, and Aruba switches. Avoid common mode‑mixup pitfalls with our quick tip.\n\n#Shorts #VLANShowcase #NetworkEngineering #Cisco #Huawei #Aruba",
+   "tags": [
+    "VLANShowcase",
+    "NetworkEngineering",
+    "Cisco",
+    "Huawei",
+    "Aruba",
+    "Shorts"
+   ],
+   "instagram_caption": "Still hunting for the right VLAN command? One line clears the mystery: on Cisco IOS, show vlan brief; on Huawei, display vlan; on Aruba OS, show vlan. Remember, Huawei lets you run display vlan from system‑view directly—no ‘do’ prefix like Cisco's EXEC mode. Always verify the CLI mode before typing a VLAN query to avoid syntax errors. Which switch is in your network? Drop a comment! #VLAN #Cisco #Huawei #Aruba #NetworkEngineering",
+   "linkedin_caption": "Discover how to list VLANs on Cisco, Huawei, and Aruba switches in one video. We’ll guide you past mode‑mixup pitfalls with a quick tip. Ready to streamline your network view? How do you avoid mode mix‑up on switches? #Shorts #VLANShowcase #NetworkEngineering\n\n——— Türkçe ———\n\nCisco, Huawei ve Aruba switches’te VLAN listesi nasıl gösterilir, tek bir videoda öğrenin. Mod karışıklığı tuzaklarını hızlı bir ipucu ile aşmanıza rehberlik ediyoruz. Ağ görünümünüzü hızlandırmaya hazır mısınız? Switch’lerde mode karışıklığını nasıl önlersiniz? #Shorts #VLANShowcase #NetworkEngineering\n\n#Shorts #VLANShowcase #NetworkEngineering",
+   "status": "published",
+   "hook": "Confused which command lists VLANs on different switches? One line clears the mystery.",
+   "duration_seconds": 57.53,
+   "source": "netcmd",
+   "netcmd_slug": "vlan-listeleme",
+   "youtube": {
+    "status": "published",
+    "video_id": "EWdWWOL8KLc"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Wednesday, 23-Dec-26 19:08:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AevoX4mt8Fxmn6lFQc-MoM7\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "EWdWWOL8KLc",
+   "x_post": {
+    "status": "published",
+    "id": "6b2c8caeb187c1e57c94b226"
+   }
   }
- }
+ },
+ "netcmd_used": [
+  "vlan-listeleme"
+ ]
 }
