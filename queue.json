@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop exposing IPv6: Disable IPv6 commands and routing on switches",
   "DHCP Pool Exhaustion? Cap Untrusted Ports at 15 PPS",
   "Stop VLAN 1 Native – Use Unused VLAN & Blackhole Ports",
   "Syslog Floods Spike Switch CPU: Cap Logging Trap Levels",
@@ -100,7 +99,8 @@
   "Cisco vs Huawei vs Aruba: Pull Software Version & Uptime",
   "DAI err‑disable blocks traffic – trust only uplink and server ports",
   "Rotate SNMP passwords automatically and retire old communities",
-  "DHCP Storm Freezing Switch CPU: Cap Untrusted Port Rates"
+  "DHCP Storm Freezing Switch CPU: Cap Untrusted Port Rates",
+  "DHCP Snooping Untrusted Ports: Rate‑Limit to Stop IP Pool Starvation"
  ],
  "items": {
   "dcdc2b1c": {
@@ -15823,6 +15823,42 @@
    "x_post": {
     "status": "published",
     "id": "6b2e5d2d2b0a871074cc487b"
+   }
+  },
+  "31d7a3cb": {
+   "title": "DHCP Snooping Untrusted Ports: Rate‑Limit to Stop IP Pool Starvation",
+   "description": "Untrusted ports can drain your DHCP pool in seconds if not rate‑limited. Learn the exact commands to protect your network from starvation attacks.\n\n#Shorts #DHCPRateLimit #NetworkSecurity #DHCP #Cisco #DataCenter",
+   "tags": [
+    "DHCPRateLimit",
+    "NetworkSecurity",
+    "DHCP",
+    "Cisco",
+    "DataCenter",
+    "Shorts"
+   ],
+   "instagram_caption": "Did you know a rogue DHCP on an untrusted port can drain your entire IP pool in seconds? Never leave those ports un‑rate‑limited. Configure DHCP Snooping globally, designate trusted uplinks, and apply the 15 packets‑per‑second limit on every untrusted edge interface: `ip dhcp snooping limit rate 15`. Without it, a single misbehaving device can exhaust the pool, starving legitimate hosts.\n\nEnable binding table aging and verify the health of your network with `show ip dhcp snooping binding` to spot anomalies early. Rate‑limit untrusted ports—it's the simplest, most effective safeguard against DHCP starvation.\n\nWhich of these steps have you hit in production? #DHCPRateLimit #NetworkSecurity #Cisco #DataCenter #UntrustedPorts",
+   "linkedin_caption": "DHCP Snooping Untrusted Ports: Rate‑Limit to Stop IP Pool Starvation. Untrusted ports can drain your DHCP pool in seconds if not rate‑limited. Learn the exact commands to protect your network from starvation attacks. Have questions? Let's connect! #DHCPRateLimit #NetworkSecurity #Cisco\n\n——— Türkçe ———\n\nDHCP Snooping Untrusted Ports: Rate‑Limit to Stop IP Pool Starvation. İntrusted portlar, limitlenmediği takdirde DHCP havuzunuzu saniyeler içinde tükenirebilir. Exact commands öğrenin, ağınızı starvation saldırılarından koruyun. Sorularınız var mı? Bağlanalım! #DHCPRateLimit #NetworkSecurity #Cisco\n\n#DHCPRateLimit #NetworkSecurity #Cisco",
+   "status": "published",
+   "hook": "Never leave untrusted ports without DHCP Snooping rate‑limit; they can drain the IP pool.",
+   "duration_seconds": 67.12,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "I2IeaMs4HMY"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 25-Dec-26 06:00:41 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Aj3Y5lDcROb-Z5aYerpBbPa\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "I2IeaMs4HMY",
+   "x_post": {
+    "status": "published",
+    "id": "6b2e771c3b7750b7ea922434"
    }
   }
  },
