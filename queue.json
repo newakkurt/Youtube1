@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DHCP Pool Exhaustion? Cap Untrusted Ports at 15 PPS",
   "Stop VLAN 1 Native – Use Unused VLAN & Blackhole Ports",
   "Syslog Floods Spike Switch CPU: Cap Logging Trap Levels",
   "Reboot Clears DHCP Bindings? Save the Database to Flash",
@@ -100,7 +99,8 @@
   "DAI err‑disable blocks traffic – trust only uplink and server ports",
   "Rotate SNMP passwords automatically and retire old communities",
   "DHCP Storm Freezing Switch CPU: Cap Untrusted Port Rates",
-  "DHCP Snooping Untrusted Ports: Rate‑Limit to Stop IP Pool Starvation"
+  "DHCP Snooping Untrusted Ports: Rate‑Limit to Stop IP Pool Starvation",
+  "Flash Wear from DHCP Snooping: Set Database Path & Delay"
  ],
  "items": {
   "dcdc2b1c": {
@@ -15859,6 +15859,42 @@
    "x_post": {
     "status": "published",
     "id": "6b2e771c3b7750b7ea922434"
+   }
+  },
+  "20cc8243": {
+   "title": "Flash Wear from DHCP Snooping: Set Database Path & Delay",
+   "description": "Unthrottled DHCP snooping database updates can thrash switch flash memory and spike your CPU during lease churn. Isolate the binding file path and increase the write timeout to keep your hardware stable.\n\n#Shorts #DHCPSnooping #NetworkEngineering #CiscoSwitch #NetworkSecurity #SysAdmin",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkEngineering",
+    "CiscoSwitch",
+    "NetworkSecurity",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop the flash wear – keep your switch happy.\nUnthrottled DHCP snooping updates can thrash switch flash memory and spike your CPU during lease churn. Instead, create an isolated directory on local flash, point the database agent URL there, and increase the write delay timeout to batch binding updates.\nBatching saves storage lifespan and CPU stability.\nWhich of these have you hit in production?\n#DHCPSnooping #NetworkEngineering #CiscoSwitch #NetworkSecurity #SysAdmin",
+   "linkedin_caption": "Flash Wear from DHCP Snooping: Set Database Path & Delay—unthrottled updates can thrash flash and spike CPU during lease churn. Isolate the binding file path and increase the write timeout to keep hardware stable. What do you think?\n\n——— Türkçe ———\n\nFlash Wear from DHCP Snooping: Set Database Path & Delay—unthrottled updates can thrash flash and spike CPU during lease churn. Isolate the binding file path and increase the write timeout to keep hardware stable. Ne düşünüyorsunuz?\n\n#NetworkEngineering #CiscoSwitch #NetworkSecurity",
+   "status": "published",
+   "hook": "Never dump your switch DHCP snooping database straight to root flash without write limits.",
+   "duration_seconds": 58.75,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "6SBqUcC7G6Q"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 25-Dec-26 09:13:05 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A1pIWdW6sAZknXhVAcz2IVg\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "6SBqUcC7G6Q",
+   "x_post": {
+    "status": "published",
+    "id": "6b2ea4329150bd720a53c21f"
    }
   }
  },
