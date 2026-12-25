@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Syslog Floods Spike Switch CPU: Cap Logging Trap Levels",
   "Reboot Clears DHCP Bindings? Save the Database to Flash",
   "RADIUS Outage Halts Ports? Configure Critical VLAN",
   "Flash I/O Spikes: Tune DHCP Snooping Database Timeout",
@@ -100,7 +99,8 @@
   "DHCP Storm Freezing Switch CPU: Cap Untrusted Port Rates",
   "DHCP Snooping Untrusted Ports: Rate‑Limit to Stop IP Pool Starvation",
   "Flash Wear from DHCP Snooping: Set Database Path & Delay",
-  "Prevent BGP Table Overload: Set Maximum Prefix Limits on Edge Devices"
+  "Prevent BGP Table Overload: Set Maximum Prefix Limits on Edge Devices",
+  "Cisco vs Huawei vs Aruba: Build LACP Port‑Channel for Redundant Bandwidth"
  ],
  "items": {
   "dcdc2b1c": {
@@ -15932,6 +15932,42 @@
     "status": "published",
     "id": "6b2eaa366a8dfd2bf7ddcfd8"
    }
+  },
+  "97726312": {
+   "title": "Cisco vs Huawei vs Aruba: Build LACP Port‑Channel for Redundant Bandwidth",
+   "description": "Learn the exact commands to configure an LACP port channel on Cisco, Huawei, and Aruba devices, and how to verify it. Follow the quick tip to avoid Huawei’s ordering pitfall.\n\n#Shorts #LACPBasics #NetworkEngineering #Cisco #Huawei #Aruba",
+   "tags": [
+    "LACPBasics",
+    "NetworkEngineering",
+    "Cisco",
+    "Huawei",
+    "Aruba",
+    "Shorts"
+   ],
+   "instagram_caption": "Struggling to pick the right LACP syntax across vendors? Quick cheat: create a LAG and bond ports for higher bandwidth and redundancy.\n\nOn Cisco: interface range GigabitEthernet1/0/47-48; channel-group 1 mode active. Verify with show etherchannel summary. On Huawei: system view, interface Eth-Trunk1; mode lacp; trunkport GigabitEthernet0/0/47 GigabitEthernet0/0/48. Verify with display lacp interfaces. On Aruba: global+interface, interface lag 1; lacp mode active; interface 1/1/47; lag 1. Verify with show lag 1 summary. Remember, on Huawei the Eth‑Trunk must be created before adding member ports.\n\nWhich vendor is in your network? Drop a comment, save for later, or share if this helped! #LACPBasics #NetworkEngineering #Cisco #Huawei",
+   "linkedin_caption": "Learn how to build an LACP port channel on Cisco, Huawei, and Aruba devices for redundant bandwidth. Discover the exact configuration commands, verification steps, and a quick tip to avoid Huawei's ordering pitfall. Which vendor do you prefer configuring?\n\n——— Türkçe ———\n\nRedundant bandwidth için Cisco, Huawei ve Aruba cihazlarında LACP port channel yapılandırmayı öğrenin. Doğrulama adımlarını, yapılandırma komutlarını ve Huawei'deki sıralama tuzağından kaçınma ipucunu keşfedin. Hangi üreticiyi yapılandırmayı tercih edersiniz?\n\n#LACPBasics #NetworkEngineering #Cisco",
+   "status": "published",
+   "hook": "Stuck choosing LACP syntax across Cisco, Huawei, and Aruba? Here’s the quick cheat.",
+   "duration_seconds": 66.66,
+   "source": "netcmd",
+   "netcmd_slug": "lacp-port-kanali",
+   "youtube": {
+    "status": "published",
+    "video_id": "Oh1Ndpyf5H0"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 25-Dec-26 12:00:24 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AJwYR2hbwUC0MaNO273h5qQ\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "Oh1Ndpyf5H0",
+   "x_post": {
+    "status": "published",
+    "id": "6b2ecb6fb240e18b87a40e79"
+   }
   }
  },
  "netcmd_used": [
@@ -15942,6 +15978,7 @@
   "ntp-sunucusu",
   "cpu-kullanimi",
   "stp-modu",
-  "versiyon-bilgisi"
+  "versiyon-bilgisi",
+  "lacp-port-kanali"
  ]
 }
