@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Primary TACACS+ Crash? Enable Local Fallback",
   "Stop exposing IPv6: Disable IPv6 commands and routing on switches",
   "DHCP Pool Exhaustion? Cap Untrusted Ports at 15 PPS",
   "Stop VLAN 1 Native – Use Unused VLAN & Blackhole Ports",
@@ -100,7 +99,8 @@
   "DHCP Snooping Drops Valid Offers: Uncap Trusted Uplinks",
   "Cisco vs Huawei vs Aruba: Pull Software Version & Uptime",
   "DAI err‑disable blocks traffic – trust only uplink and server ports",
-  "Rotate SNMP passwords automatically and retire old communities"
+  "Rotate SNMP passwords automatically and retire old communities",
+  "DHCP Storm Freezing Switch CPU: Cap Untrusted Port Rates"
  ],
  "items": {
   "dcdc2b1c": {
@@ -15787,6 +15787,42 @@
    "x_post": {
     "status": "published",
     "id": "6b2e3335b153ef714d190da1"
+   }
+  },
+  "6b792a40": {
+   "title": "DHCP Storm Freezing Switch CPU: Cap Untrusted Port Rates",
+   "description": "Protect your switch CPU and address pools from rogue starvation storms by rate-limiting DHCP snooping on untrusted interfaces. Discover how a simple 15 pps cap prevents network outages without dropping uplink traffic.\n\n#Shorts #DHCPSnooping #NetworkSecurity #Cisco #CCNA #Switching",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkSecurity",
+    "Cisco",
+    "CCNA",
+    "Switching",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever seen your switch CPU max out because of a DHCP storm? If you’re running DHCP snooping, you must cap packet rates on untrusted access ports. A broken or malicious endpoint can send thousands of discovery packets straight at the switch CPU, blowing your DHCP scope in seconds. Set `ip dhcp snooping limit rate 15` on each untrusted interface—15 packets per second. If a client exceeds this, the port is err‑disabled, protecting the control plane while keeping your trusted uplinks free. Which of these have you hit in production? #DHCPSnooping #NetworkSecurity #Cisco #CCNA #Switching",
+   "linkedin_caption": "Learn how a 15 pps cap on DHCP snooping for untrusted ports shields your switch CPU and address pools from rogue starvation storms, keeping uplink traffic intact while averting outages. How do you safeguard your network against DHCP storms?\n\n——— Türkçe ———\n\n15 pps kapasiteli DHCP snooping’i untrusted portlarda sınırlayarak switch CPU’nuzu ve adres havuzlarınızı rogue starvasyon fırtınalarından koruyun, uplink trafiğini etkilemeden kesintileri önleyin. DHCP fırtınalarına karşı ağınızı nasıl koruyorsunuz?\n\n#DHCPSnooping #NetworkSecurity #Cisco",
+   "status": "published",
+   "hook": "Never deploy DHCP snooping without setting packet rate limits on untrusted access ports.",
+   "duration_seconds": 63.3,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "A0hskAVDG_o"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 25-Dec-26 04:10:01 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AJkMrs21zi0UFA_f-4OKt-e\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "A0hskAVDG_o",
+   "x_post": {
+    "status": "published",
+    "id": "6b2e5d2d2b0a871074cc487b"
    }
   }
  },
