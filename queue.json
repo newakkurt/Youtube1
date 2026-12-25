@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "SSH Brute-Force Floods: Restrict Line VTY Allocation",
   "Native VLAN mismatch causes VLAN hopping – fix with unused VLAN",
   "Primary TACACS+ Crash? Enable Local Fallback",
   "Stop exposing IPv6: Disable IPv6 commands and routing on switches",
@@ -100,7 +99,8 @@
   "How to Spot CPU Spikes: Cisco vs Huawei vs Aruba",
   "Cisco vs Huawei vs Aruba: Set Spanning Tree Mode",
   "DHCP Snooping Drops Valid Offers: Uncap Trusted Uplinks",
-  "Cisco vs Huawei vs Aruba: Pull Software Version & Uptime"
+  "Cisco vs Huawei vs Aruba: Pull Software Version & Uptime",
+  "DAI err‑disable blocks traffic – trust only uplink and server ports"
  ],
  "items": {
   "dcdc2b1c": {
@@ -15715,6 +15715,42 @@
    "x_post": {
     "status": "published",
     "id": "6b2ddecf1190b2fe846cba2a"
+   }
+  },
+  "31afea0a": {
+   "title": "DAI err‑disable blocks traffic – trust only uplink and server ports",
+   "description": "Enabling Dynamic ARP Inspection without proper trusted ports causes legit ARP traffic to be dropped and interfaces to shut down. This short shows exactly which ports to trust and how to verify the configuration.\n\n#Shorts #DAItrust #NetworkSecurity #Cisco #CyberOps #ITInfra",
+   "tags": [
+    "DAItrust",
+    "NetworkSecurity",
+    "Cisco",
+    "CyberOps",
+    "ITInfra",
+    "Shorts"
+   ],
+   "instagram_caption": "Did your VLAN go dark after you flipped the DAI switch? ⚡️\n\nDAI will shut down any port that doesn’t know it’s trusted. First, enable DHCP snooping on your uplinks and run ip dhcp snooping trust on every uplink that carries client traffic. For servers that have static ARP entries, mark those ports with ip arp inspection trust so legitimate ARP replies aren’t dropped.\n\nIf a port isn’t trusted, DAI flags spoofed ARP packets and places the interface into err‑disable, causing intermittent connectivity across the VLAN. Run show ip arp inspection to confirm only your uplink and server interfaces appear under trusted ports.\n\nHave you audited your trusted ports yet? Save this for your next VLAN rollout.\n\n#DAI #NetworkSecurity #Cisco #CyberOps #ITInfra",
+   "linkedin_caption": "The video ‘DAI err‑disable blocks traffic – trust only uplink and server ports’ explains why enabling Dynamic ARP Inspection without proper trusted ports drops legit ARP traffic and shuts interfaces. It shows exactly which ports to trust and how to verify the configuration. Do you face similar challenges?\n\n——— Türkçe ———\n\nVideo ‘DAI err‑disable blocks traffic – trust only uplink and server ports’, Dynamic ARP Inspection’in uygun güvenilir portlar olmadan etkinleştirilmesi nedeniyle gerçek ARP trafiğinin düşürüldüğünü ve arabirimlerin kapanmasını açıklar. Hangi portların güvenilir olduğuna ve konfigürasyonun nasıl doğrulanacağına dair net gösterim içerir. Benzer zorluklarla karşılaşıyor musunuz?\n\n#DAItrust #NetworkSecurity #Cisco",
+   "status": "published",
+   "hook": "Never enable DAI on a VLAN without first marking trusted uplinks and server ports.",
+   "duration_seconds": 50.0,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "5HCjpN_0WnA"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 24-Dec-26 23:08:59 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AlzAjV37nY6HoGEUD904Q9l\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "5HCjpN_0WnA",
+   "x_post": {
+    "status": "published",
+    "id": "6b2e169cb153ef714d0ffe6b"
    }
   }
  },
