@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Reboot Clears DHCP Bindings? Save the Database to Flash",
   "RADIUS Outage Halts Ports? Configure Critical VLAN",
   "Flash I/O Spikes: Tune DHCP Snooping Database Timeout",
   "Mini Switch Attack? Enable PortFast & BPDU Guard to Stop Err‑Disable",
@@ -100,7 +99,8 @@
   "DHCP Snooping Untrusted Ports: Rate‑Limit to Stop IP Pool Starvation",
   "Flash Wear from DHCP Snooping: Set Database Path & Delay",
   "Prevent BGP Table Overload: Set Maximum Prefix Limits on Edge Devices",
-  "Cisco vs Huawei vs Aruba: Build LACP Port‑Channel for Redundant Bandwidth"
+  "Cisco vs Huawei vs Aruba: Build LACP Port‑Channel for Redundant Bandwidth",
+  "Avoid CPU Spikes: Tune Syslog Log Levels to Critical Only"
  ],
  "items": {
   "dcdc2b1c": {
@@ -15967,6 +15967,42 @@
    "x_post": {
     "status": "published",
     "id": "6b2ecb6fb240e18b87a40e79"
+   }
+  },
+  "603e9e91": {
+   "title": "Avoid CPU Spikes: Tune Syslog Log Levels to Critical Only",
+   "description": "Learn why sending every Debug message can cripple your network devices and how to properly filter syslog levels. Follow these quick steps to protect CPU performance and keep your log server healthy.\n\n#Shorts #SyslogTuning #NetworkEngineering #Cybersecurity #Syslog #ITOps",
+   "tags": [
+    "SyslogTuning",
+    "NetworkEngineering",
+    "Cybersecurity",
+    "Syslog",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Debug logs draining your router’s CPU? Time to prune them.\n\nDefault debug overloads both CPU and storage, so switch to sending only 'critical' and 'error' levels. On the syslog server, filter out debug messages before they hit disk, apply a rate‑limit on the interface, and set a CPU alert so you’re warned of any spikes. Review and adjust after each firmware upgrade, since new features can revert to verbose debugging.\n\nWhich of these have you hit in production? Tell me below.\n\n#SyslogTuning #NetworkEngineering #Cybersecurity #ITOps #RouterManagement",
+   "linkedin_caption": "Sending every Debug message can cripple network devices and overload CPUs. Tune your syslog to Critical only to keep devices responsive and log servers healthy. Follow these quick steps to protect CPU performance. Have you tuned your syslog levels? #SyslogTuning #NetworkEngineering #Cybersecurity\n\n——— Türkçe ———\n\nHer Debug mesajının gönderilmesi ağ cihazlarını çökertebilir ve CPU'ları aşırı yükleyebilir. Syslog'u sadece Critical seviyesine ayarlayarak cihazların yanıt vermesini ve log sunucusunun sağlıklı kalmasını sağlayın. CPU performansını korumak için bu adımları takip edin. Syslog seviyelerini ayarladınız mı? #SyslogTuning #NetworkEngineering #Cybersecurity\n\n#SyslogTuning #NetworkEngineering #Cybersecurity",
+   "status": "published",
+   "hook": "Never let Debug logs flood your router; it will max out the CPU.",
+   "duration_seconds": 61.31,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "JndHon9h3Og"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 25-Dec-26 15:17:34 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AgkLpmFYMAdx7jNsSND0YhV\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "JndHon9h3Og",
+   "x_post": {
+    "status": "published",
+    "id": "6b2ef9a220526577bb8a7bfd"
    }
   }
  },
