@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop VLAN 1 Native – Use Unused VLAN & Blackhole Ports",
   "Syslog Floods Spike Switch CPU: Cap Logging Trap Levels",
   "Reboot Clears DHCP Bindings? Save the Database to Flash",
   "RADIUS Outage Halts Ports? Configure Critical VLAN",
@@ -100,7 +99,8 @@
   "Rotate SNMP passwords automatically and retire old communities",
   "DHCP Storm Freezing Switch CPU: Cap Untrusted Port Rates",
   "DHCP Snooping Untrusted Ports: Rate‑Limit to Stop IP Pool Starvation",
-  "Flash Wear from DHCP Snooping: Set Database Path & Delay"
+  "Flash Wear from DHCP Snooping: Set Database Path & Delay",
+  "Prevent BGP Table Overload: Set Maximum Prefix Limits on Edge Devices"
  ],
  "items": {
   "dcdc2b1c": {
@@ -15895,6 +15895,42 @@
    "x_post": {
     "status": "published",
     "id": "6b2ea4329150bd720a53c21f"
+   }
+  },
+  "8cf8a597": {
+   "title": "Prevent BGP Table Overload: Set Maximum Prefix Limits on Edge Devices",
+   "description": "Learn how to protect your edge routers from BGP route floods by setting maximum‑prefix limits. Quick CLI examples for Cisco and Juniper keep your network stable.\n\n#Shorts #BGPmaxprefix #NetworkEngineering #BGP #Cybersecurity #Routing",
+   "tags": [
+    "BGPmaxprefix",
+    "NetworkEngineering",
+    "BGP",
+    "Cybersecurity",
+    "Routing",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever seen an upstream flood your router with the entire Internet table? That’s BGP overload. Stop it with a max‑prefix limit. On Cisco IOS, run ‘neighbor x.x.x.x maximum-prefix 20000 warning‑only’. On Juniper, use ‘set protocols bgp group external neighbor x.x.x.x import‑limit 15000’. These cap the routes and keep CPU, RAM, and BGP tables from choking. Verify with ‘show ip bgp summary’ or ‘show bgp neighbor x.x.x.x routes’. Have you hit a prefix cap in production? Drop a comment or save & share. #BGPmaxprefix #NetworkEngineering #Cybersecurity #Routing #BGP",
+   "linkedin_caption": "In today's dynamic networks, BGP table overload can cripple edge devices. This short video shows how to set maximum‑prefix limits to defend against route floods. Quick Cisco and Juniper CLI examples illustrate the setup. How do you handle BGP prefix limits?\n\n——— Türkçe ———\n\nGünümüzün dinamik ağlarında, BGP tablosu aşırı yükü kenar cihazlarını felç edebilir. Bu kısa videoda, BGP route flood'lara karşı maksimum‑prefix limitleri nasıl ayarlanır gösteriliyor. Cisco ve Juniper için hızlı CLI örnekleri ağınızı stabil tutar. BGP prefix limitlerini nasıl yönetiyorsunuz?\n\n#BGPmaxprefix #NetworkEngineering #Cybersecurity",
+   "status": "published",
+   "hook": "Never let an upstream flood your router with the entire Internet table.",
+   "duration_seconds": 78.2,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "t3JtufRuwGE"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 25-Dec-26 09:38:46 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AIYfxqo6MHpG9XDgUFavQ-l\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "t3JtufRuwGE",
+   "x_post": {
+    "status": "published",
+    "id": "6b2eaa366a8dfd2bf7ddcfd8"
    }
   }
  },
