@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "RADIUS Outage Halts Ports? Configure Critical VLAN",
   "Flash I/O Spikes: Tune DHCP Snooping Database Timeout",
   "Mini Switch Attack? Enable PortFast & BPDU Guard to Stop Err‑Disable",
   "Unused Switch Ports? Blackhole VLAN + Shutdown to Block Intruders",
@@ -100,7 +99,8 @@
   "Flash Wear from DHCP Snooping: Set Database Path & Delay",
   "Prevent BGP Table Overload: Set Maximum Prefix Limits on Edge Devices",
   "Cisco vs Huawei vs Aruba: Build LACP Port‑Channel for Redundant Bandwidth",
-  "Avoid CPU Spikes: Tune Syslog Log Levels to Critical Only"
+  "Avoid CPU Spikes: Tune Syslog Log Levels to Critical Only",
+  "Cisco vs Huawei vs Aruba: View System Log Entries Quickly"
  ],
  "items": {
   "dcdc2b1c": {
@@ -16004,6 +16004,42 @@
     "status": "published",
     "id": "6b2ef9a220526577bb8a7bfd"
    }
+  },
+  "36e9efc7": {
+   "title": "Cisco vs Huawei vs Aruba: View System Log Entries Quickly",
+   "description": "Learn how to pull system log entries on Cisco, Huawei, and Aruba devices using the correct commands. Avoid common pitfalls like Huawei's limited logbuffer and ensure you run the right CLI mode for each platform.\n\n#Shorts #LogViewing #NetworkEngineering #Cisco #Huawei #Aruba",
+   "tags": [
+    "LogViewing",
+    "NetworkEngineering",
+    "Cisco",
+    "Huawei",
+    "Aruba",
+    "Shorts"
+   ],
+   "instagram_caption": "Think all vendors log the same way? Many engineers miss subtle syntax differences that delay troubleshooting. On Cisco (Privileged EXEC) use show logging to see the active buffer with timestamps and severity. Huawei’s display logbuffer only reads the current buffer, so expand it or check persistent logs to avoid missing alerts. Aruba’s show logging works on both ArubaOS‑Switch and ArubaOS‑Edge, presenting the same info. Rule of thumb: verify CLI mode and platform before pulling logs and document the output for future audits. Which platform do you use in your network? #Cisco #Huawei #Aruba #NetworkEngineering #LogViewing",
+   "linkedin_caption": "Discover how to quickly pull system log entries on Cisco, Huawei, and Aruba devices. Avoid Huawei's limited logbuffer and run the right CLI mode for each platform. Master efficient log viewing in one video. What's your go-to command for quick log access?\n\n——— Türkçe ———\n\nCisco, Huawei ve Aruba cihazlarında sistem log girişlerini hızlıca çekmeyi öğrenin. Huawei'in sınırlı logbuffer'ından kaçının ve her platform için doğru CLI modunu çalıştırın. Tek bir videoda etkili log görüntüleme becerisine hakim olun. Hızlı log erişimi için tercih ettiğiniz komut nedir?\n\n#Shorts #LogViewing #NetworkEngineering",
+   "status": "published",
+   "hook": "Think all vendors log the same way? Most engineers miss that subtle syntax difference, causing troubleshooting delays.",
+   "duration_seconds": 71.58,
+   "source": "netcmd",
+   "netcmd_slug": "log-goruntuleme",
+   "youtube": {
+    "status": "published",
+    "video_id": "RHPO2M1a2Ok"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 25-Dec-26 19:11:18 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A3-9SKYzl8Rc3KtEhnu2ouq\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "RHPO2M1a2Ok",
+   "x_post": {
+    "status": "published",
+    "id": "6b2f30656a8dfd2bf70b1fd9"
+   }
   }
  },
  "netcmd_used": [
@@ -16015,6 +16051,7 @@
   "cpu-kullanimi",
   "stp-modu",
   "versiyon-bilgisi",
-  "lacp-port-kanali"
+  "lacp-port-kanali",
+  "log-goruntuleme"
  ]
 }
