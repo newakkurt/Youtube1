@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Golden Config Drift? Auto‑Compare Live Settings with Ansible",
   "MAB Drops Slow Devices: Fix Reauth & Inactivity Timers",
   "DAI Drops Server Traffic? Trust Uplinks and ARP ACLs",
   "Remove SNMPv2c Community Strings – Enable SNMPv3 authPriv",
@@ -100,7 +99,8 @@
   "Enable PortFast & BPDU Guard to Stop Access Port Loops",
   "Cisco vs Huawei vs Aruba: Shut Down or Enable an Interface",
   "View Active Switch Config: Cisco vs Huawei vs Aruba",
-  "Rogue DHCP Server Hijacks Subnets: Trust Switch Uplinks"
+  "Rogue DHCP Server Hijacks Subnets: Trust Switch Uplinks",
+  "Block Rogue DHCP Offers: Trust Only Uplink Ports"
  ],
  "items": {
   "dcdc2b1c": {
@@ -16183,6 +16183,42 @@
    "x_post": {
     "status": "published",
     "id": "6b2ff1afb240e18b87064386"
+   }
+  },
+  "567a84c9": {
+   "title": "Block Rogue DHCP Offers: Trust Only Uplink Ports",
+   "description": "Secure your DHCP server port by trusting only authorized uplink interfaces with DHCP Snooping. Follow these steps to block rogue DHCP offers and keep your network safe.\n\n#Shorts #DHCPTrust #NetworkSecurity #Cisco #DHCP #SwitchConfig",
+   "tags": [
+    "DHCPTrust",
+    "NetworkSecurity",
+    "Cisco",
+    "DHCP",
+    "SwitchConfig",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop rogue DHCP offers before they hijack your network. Enable DHCP snooping, trust only the uplink ports to your DHCP server, and keep every other port untrusted. Add a rate limit on the untrusted ports and regularly run ‘show ip dhcp snooping binding’ to verify legitimate leases. Which of these steps are you already applying? Let me know in the comments! #DHCPTrust #NetworkSecurity #Cisco #DHCP #SwitchConfig",
+   "linkedin_caption": "Secure your DHCP server port and keep your network safe by trusting only authorized uplink interfaces with DHCP Snooping. Follow these steps to block rogue DHCP offers and protect your switch environment. Do you trust only uplink ports in your network?\n\n——— Türkçe ———\n\nDHCP Snooping ile yalnızca yetkili uplink interfacelerini trust ederek DHCP server portunuzu güvenceye alın ve ağınızı güvende tutun. Rogue DHCP offer mesajlarını engellemek için bu adımları takip edin. Ağınızda yalnızca uplink portları mı trust ediyorsunuz?\n\n#NetworkSecurity #DHCPTrust #SwitchConfig",
+   "status": "published",
+   "hook": "Never let rogue ports broadcast DHCP offers—trust only uplink ports.",
+   "duration_seconds": 68.02,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "cXE3ECOE3Ho"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Saturday, 26-Dec-26 09:15:57 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A1QqYM4o6o5OHdhUofOnCij\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "cXE3ECOE3Ho",
+   "x_post": {
+    "status": "published",
+    "id": "6b2ff6609150bd720ac7232a"
    }
   }
  },
