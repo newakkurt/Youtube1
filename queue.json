@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DHCP Snooping Rate‑Limit on Untrusted Ports Stops Storms",
   "Golden Config Drift? Auto‑Compare Live Settings with Ansible",
   "MAB Drops Slow Devices: Fix Reauth & Inactivity Timers",
   "DAI Drops Server Traffic? Trust Uplinks and ARP ACLs",
@@ -100,7 +99,8 @@
   "Cisco vs Huawei vs Aruba: View System Log Entries Quickly",
   "Enable PortFast & BPDU Guard to Stop Access Port Loops",
   "Cisco vs Huawei vs Aruba: Shut Down or Enable an Interface",
-  "View Active Switch Config: Cisco vs Huawei vs Aruba"
+  "View Active Switch Config: Cisco vs Huawei vs Aruba",
+  "Rogue DHCP Server Hijacks Subnets: Trust Switch Uplinks"
  ],
  "items": {
   "dcdc2b1c": {
@@ -16147,6 +16147,42 @@
    "x_post": {
     "status": "published",
     "id": "6b2fbfd22b0a87107444e860"
+   }
+  },
+  "accdd634": {
+   "title": "Rogue DHCP Server Hijacks Subnets: Trust Switch Uplinks",
+   "description": "Rogue DHCP servers can instantly hijack default gateways and redirect sensitive network traffic. Learn how to secure your access layer by enforcing DHCP snooping trust strictly on authorized switch uplinks.\n\n#Shorts #DHCPSnooping #NetworkSecurity #CiscoSwitching #NetworkEngineering #CyberSecurity",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkSecurity",
+    "CiscoSwitching",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Is a rogue router silently hijacking your network before you notice? Untrusted access ports that forward DHCP Offer or Ack packets let a rogue device hand out bad default gateways and rogue DNS, redirecting traffic straight into a man‑in‑the‑middle trap.\n\nGlobally enable DHCP snooping on all access VLANs and set every access port as untrusted. Then configure the ip dhcp snooping trust command only on your legitimate uplink trunks. This makes untrusted client ports discard any malicious DHCP Offer or Ack packets, keeping rogue scopes out of the network.\n\nHave you locked down your uplinks with DHCP snooping trust yet? #DHCPSnooping #NetworkSecurity #CiscoSwitching #NetworkEngineering #CyberSecurity",
+   "linkedin_caption": "Rogue DHCP can hijack subnets, redirect traffic, and compromise default gateways. Secure the access layer by strictly enforcing DHCP snooping on authorized switch uplinks. Are you prepared to defend your network?\n\n——— Türkçe ———\n\nRogue DHCP sunucuları alt ağları ele geçirerek trafiği yönlendirir ve varsayılan ağ geçitlerini tehlikeye atar. Erişim katmanını, yetkili switch uplinks'lerde DHCP snooping'u sıkı bir şekilde uygulayarak güvence altına al. Ağını savunmaya hazır mısın?\n\n#DHCPSnooping #NetworkSecurity #CiscoSwitching",
+   "status": "published",
+   "hook": "Never let untrusted access ports forward DHCP Offer or Ack packets downstream.",
+   "duration_seconds": 68.01,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "1EvzeiNQmrA"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Saturday, 26-Dec-26 08:55:58 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AjFnwxuDEd-bz2PROeaZF4v\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "1EvzeiNQmrA",
+   "x_post": {
+    "status": "published",
+    "id": "6b2ff1afb240e18b87064386"
    }
   }
  },
