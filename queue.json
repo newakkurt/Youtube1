@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Flash I/O Spikes: Tune DHCP Snooping Database Timeout",
   "Mini Switch Attack? Enable PortFast & BPDU Guard to Stop Err‑Disable",
   "Unused Switch Ports? Blackhole VLAN + Shutdown to Block Intruders",
   "DHCP Snooping Rate‑Limit on Untrusted Ports Stops Storms",
@@ -100,7 +99,8 @@
   "Prevent BGP Table Overload: Set Maximum Prefix Limits on Edge Devices",
   "Cisco vs Huawei vs Aruba: Build LACP Port‑Channel for Redundant Bandwidth",
   "Avoid CPU Spikes: Tune Syslog Log Levels to Critical Only",
-  "Cisco vs Huawei vs Aruba: View System Log Entries Quickly"
+  "Cisco vs Huawei vs Aruba: View System Log Entries Quickly",
+  "Enable PortFast & BPDU Guard to Stop Access Port Loops"
  ],
  "items": {
   "dcdc2b1c": {
@@ -16039,6 +16039,42 @@
    "x_post": {
     "status": "published",
     "id": "6b2f30656a8dfd2bf70b1fd9"
+   }
+  },
+  "1ef69fd0": {
+   "title": "Enable PortFast & BPDU Guard to Stop Access Port Loops",
+   "description": "Learn why every access port needs PortFast and BPDU Guard, and how to auto‑recover from err‑disable events. Follow the exact commands to lock down loops and keep your network resilient.\n\n#Shorts #PortFastGuard #networksecurity #cisco #switches #errdisable",
+   "tags": [
+    "PortFastGuard",
+    "networksecurity",
+    "cisco",
+    "switches",
+    "errdisable",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever seen a rogue switch hijack your root bridge? Protect every user port with PortFast to skip the waiting state and BPDU Guard to auto‑disable any port that receives a BPDU. Set an errdisable recovery interval so the port comes back up in minutes—no manual reboot needed.\n\nHave you already enabled errdisable recovery on all your access ports? Drop a comment or share this to keep your network loop‑free!",
+   "linkedin_caption": "Discover why every access port should have PortFast and BPDU Guard enabled, and see how to let the switch auto‑recover from err‑disable events. This quick guide shows the exact steps to lock down loops and keep your network resilient. What’s your go‑to method for preventing access‑port loops?\n\n——— Türkçe ———\n\nHer erişim portunun PortFast ve BPDU Guard ile yapılandırılması gerektiğinin sebeplerini öğrenin ve switch'in err‑disable durumundan otomatik olarak nasıl kurtulacağını görün. Bu kısa rehber, döngüleri engellemek ve ağınızın dayanıklılığını korumak için gerekli adımları sunuyor. Erişim‑port döngülerini önlemek için sizin tercih ettiğiniz yöntem nedir?\n\n#PortFastGuard #networksecurity #cisco",
+   "status": "published",
+   "hook": "Never leave a user port without PortFast and BPDU Guard enabled to prevent spanning‑tree attacks.",
+   "duration_seconds": 70.77,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "jI0IBgwkC5Y"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 25-Dec-26 23:12:03 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AWbUwUFYLLiqxzsLZJqrdax\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "jI0IBgwkC5Y",
+   "x_post": {
+    "status": "published",
+    "id": "6b2f68d46a8dfd2bf71bc89e"
    }
   }
  },
