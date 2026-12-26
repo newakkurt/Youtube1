@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Mini Switch Attack? Enable PortFast & BPDU Guard to Stop Err‑Disable",
   "Unused Switch Ports? Blackhole VLAN + Shutdown to Block Intruders",
   "DHCP Snooping Rate‑Limit on Untrusted Ports Stops Storms",
   "Golden Config Drift? Auto‑Compare Live Settings with Ansible",
@@ -100,7 +99,8 @@
   "Cisco vs Huawei vs Aruba: Build LACP Port‑Channel for Redundant Bandwidth",
   "Avoid CPU Spikes: Tune Syslog Log Levels to Critical Only",
   "Cisco vs Huawei vs Aruba: View System Log Entries Quickly",
-  "Enable PortFast & BPDU Guard to Stop Access Port Loops"
+  "Enable PortFast & BPDU Guard to Stop Access Port Loops",
+  "Cisco vs Huawei vs Aruba: Shut Down or Enable an Interface"
  ],
  "items": {
   "dcdc2b1c": {
@@ -16076,6 +16076,42 @@
     "status": "published",
     "id": "6b2f68d46a8dfd2bf71bc89e"
    }
+  },
+  "1dbb8638": {
+   "title": "Cisco vs Huawei vs Aruba: Shut Down or Enable an Interface",
+   "description": "Learn the exact shutdown and no‑shutdown commands for Cisco, Huawei, and Aruba switches. Avoid common syntax pitfalls and keep your ports operating correctly.\n\n#Shorts #interfacecontrol #networking #Cisco #Huawei #Aruba",
+   "tags": [
+    "interfacecontrol",
+    "networking",
+    "Cisco",
+    "Huawei",
+    "Aruba",
+    "Shorts"
+   ],
+   "instagram_caption": "Stuck in a switch syntax loop? One word can shut down your traffic. \n\nOn Cisco and Aruba, the classic \"shutdown\" turns a port off and “no shutdown” brings it back up. Huawei does the same with \"shutdown\" and “undo shutdown” – the “undo” keyword replaces Cisco’s “no,” so using the wrong syntax will silently fail. \n\nRule of thumb: always match the vendor’s exact shutdown command before hitting save on live interfaces. Which vendor’s syntax do you rely on every day? #NetworkEngineering #SwitchCommands #Cisco #Huawei #Aruba",
+   "linkedin_caption": "Learn the exact shutdown and no-shutdown commands for Cisco, Huawei, and Aruba switches. Discover how to shut down or enable an interface, avoid common syntax pitfalls, and keep your ports operating correctly. Which vendor syntax do you prefer?\n\n——— Türkçe ———\n\nCisco, Huawei ve Aruba switch'ler için shutdown ve no-shutdown komutlarını öğrenin. Bir interface'i shut down veya enable etmeyi keşfedin, yaygın syntax hatalarını önleyin ve portlarınızın doğru çalışmasını sağlayın. Hangi vendor syntax'ını tercih ediyorsunuz?\n\n#networking #cisco #huawei",
+   "status": "published",
+   "hook": "Confused by different shutdown syntax across switches? One wrong word can disable traffic.",
+   "duration_seconds": 70.7,
+   "source": "netcmd",
+   "netcmd_slug": "arayuz-kapatma-acma",
+   "youtube": {
+    "status": "published",
+    "video_id": "3XDP3Z8OlBM"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Saturday, 26-Dec-26 04:13:56 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A1YDcNu-VHjbvId_hJia5N4\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "3XDP3Z8OlBM",
+   "x_post": {
+    "status": "published",
+    "id": "6b2faf9b73b72b98a419b96e"
+   }
   }
  },
  "netcmd_used": [
@@ -16088,6 +16124,7 @@
   "stp-modu",
   "versiyon-bilgisi",
   "lacp-port-kanali",
-  "log-goruntuleme"
+  "log-goruntuleme",
+  "arayuz-kapatma-acma"
  ]
 }
