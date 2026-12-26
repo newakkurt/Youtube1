@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Unused Switch Ports? Blackhole VLAN + Shutdown to Block Intruders",
   "DHCP Snooping Rate‑Limit on Untrusted Ports Stops Storms",
   "Golden Config Drift? Auto‑Compare Live Settings with Ansible",
   "MAB Drops Slow Devices: Fix Reauth & Inactivity Timers",
@@ -100,7 +99,8 @@
   "Avoid CPU Spikes: Tune Syslog Log Levels to Critical Only",
   "Cisco vs Huawei vs Aruba: View System Log Entries Quickly",
   "Enable PortFast & BPDU Guard to Stop Access Port Loops",
-  "Cisco vs Huawei vs Aruba: Shut Down or Enable an Interface"
+  "Cisco vs Huawei vs Aruba: Shut Down or Enable an Interface",
+  "View Active Switch Config: Cisco vs Huawei vs Aruba"
  ],
  "items": {
   "dcdc2b1c": {
@@ -16112,6 +16112,42 @@
     "status": "published",
     "id": "6b2faf9b73b72b98a419b96e"
    }
+  },
+  "03824d39": {
+   "title": "View Active Switch Config: Cisco vs Huawei vs Aruba",
+   "description": "Learn the exact commands to view the running configuration across Cisco, Huawei, and Aruba switches. Avoid common syntax mix-ups and distinguish active memory from saved configurations.\n\n#Shorts #NetworkEngineering #Cisco #Huawei #Aruba #NetworkSecurity",
+   "tags": [
+    "NetworkEngineering",
+    "Cisco",
+    "Huawei",
+    "Aruba",
+    "NetworkSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Running‑config confusion on the fly? Let’s clear it up.\n\nOn Cisco, just run \"show running‑config\" in privileged EXEC mode. Huawei pulls the live state with \"display current‑configuration\" from User view, and you can see what survives reboots with \"display saved‑configuration.\" Aruba mirrors Cisco’s command—\"show running‑config\" works in Operator or Manager mode.\n\nBefore you commit changes, double‑check the active config to avoid downtime.\n\nWhich vendor’s switch runs in your network? Drop a comment below.\n\n#NetworkEngineering #Cisco #Huawei #Aruba #NetworkSecurity",
+   "linkedin_caption": "Explore how to view the running configuration on Cisco, Huawei, and Aruba switches. Learn the exact commands, avoid syntax mix‑ups, and tell active memory from saved configurations. Got a config challenge?\n\n——— Türkçe ———\n\nÇalışan konfigürasyonu Cisco, Huawei ve Aruba switch’lerinde nasıl görüntüleyeceğinizi keşfedin. Exact commands’ı öğrenin, syntax mix‑ups’ten kaçının ve active memory ile saved configurations’u ayırt edin. Konfigürasyonla ilgili bir sorun mu var?\n\n#NetworkEngineering #Cisco #Aruba",
+   "status": "published",
+   "hook": "Checking active switch configurations across multi-vendor networks can quickly trigger CLI syntax confusion.",
+   "duration_seconds": 63.79,
+   "source": "netcmd",
+   "netcmd_slug": "calisan-konfigurasyon",
+   "youtube": {
+    "status": "published",
+    "video_id": "Eg_M5rRPyfM"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Saturday, 26-Dec-26 05:23:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A59bZo-uePL6TSTyg00MH49\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "Eg_M5rRPyfM",
+   "x_post": {
+    "status": "published",
+    "id": "6b2fbfd22b0a87107444e860"
+   }
   }
  },
  "netcmd_used": [
@@ -16125,6 +16161,7 @@
   "versiyon-bilgisi",
   "lacp-port-kanali",
   "log-goruntuleme",
-  "arayuz-kapatma-acma"
+  "arayuz-kapatma-acma",
+  "calisan-konfigurasyon"
  ]
 }
