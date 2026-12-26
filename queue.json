@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DAI Drops Server Traffic? Trust Uplinks and ARP ACLs",
   "Remove SNMPv2c Community Strings – Enable SNMPv3 authPriv",
   "HA heartbeat failing? Isolate it on dedicated ports",
   "Stop DAI traffic loss: Trust only uplinks & static ARP servers",
@@ -100,7 +99,8 @@
   "View Active Switch Config: Cisco vs Huawei vs Aruba",
   "Rogue DHCP Server Hijacks Subnets: Trust Switch Uplinks",
   "Block Rogue DHCP Offers: Trust Only Uplink Ports",
-  "Desk Switches Trip Err-Disable: Automate BPDU Guard Recovery"
+  "Desk Switches Trip Err-Disable: Automate BPDU Guard Recovery",
+  "VLAN Setup Syntax: Cisco vs Huawei vs Aruba"
  ],
  "items": {
   "dcdc2b1c": {
@@ -16256,6 +16256,42 @@
     "status": "published",
     "id": "6b300e1f3b7750b7ea1d8885"
    }
+  },
+  "77a381ea": {
+   "title": "VLAN Setup Syntax: Cisco vs Huawei vs Aruba",
+   "description": "Learn how to create and name VLANs across Cisco, Huawei, and Aruba switch platforms. Master multi-vendor CLI differences and Huawei batch creation tricks.\n\n#Shorts #VLANConfiguration #NetworkEngineering #CiscoCLI #HuaweiSwitch #ArubaOS",
+   "tags": [
+    "VLANConfiguration",
+    "NetworkEngineering",
+    "CiscoCLI",
+    "HuaweiSwitch",
+    "ArubaOS",
+    "Shorts"
+   ],
+   "instagram_caption": "Tired of VLAN naming mishaps on a multi‑vendor network?\\n\\nOn Cisco, enter global configuration mode, type vlan 10, and label it with name USERS. Huawei uses system view – vlan 10 and description USERS – while Aruba follows the same pattern as Cisco. Need to spin up several VLANs on Huawei? Just run vlan batch 10 20 30. Remember: use description on Huawei and name on Cisco and Aruba.\\n\\nWhich platform does your network run? Drop a comment or save for your next configuration!\\n#VLANConfiguration #NetworkEngineering #CiscoCLI #HuaweiSwitch #ArubaOS",
+   "linkedin_caption": "Learn how to create and name VLANs across Cisco, Huawei, and Aruba switch platforms. In this video, we explore multi-vendor CLI differences and examine Huawei batch creation tricks for VLAN setup syntax. Which vendor CLI do you prefer?\n\n——— Türkçe ———\n\nCisco, Huawei ve Aruba switch platformlarında VLAN oluşturmayı ve adlandırmayı öğrenin. Bu videoda, VLAN setup syntax için multi-vendor CLI farklılıklarını ve Huawei batch creation yöntemlerini inceliyoruz. Hangi vendor CLI'ını tercih ediyorsunuz?\n\n#VLANConfiguration #NetworkEngineering #CiscoCLI",
+   "status": "published",
+   "hook": "Vendor naming quirks can break your VLAN segmentation across multi-vendor networks.",
+   "duration_seconds": 66.21,
+   "source": "netcmd",
+   "netcmd_slug": "vlan-olusturma",
+   "youtube": {
+    "status": "published",
+    "video_id": "-O2vHzuRZxA"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Saturday, 26-Dec-26 14:34:09 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AGeOiJ4ZvV95ukw0SWeAWPM\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "-O2vHzuRZxA",
+   "x_post": {
+    "status": "published",
+    "id": "6b3040f137f76de5f0a88c4d"
+   }
   }
  },
  "netcmd_used": [
@@ -16270,6 +16306,7 @@
   "lacp-port-kanali",
   "log-goruntuleme",
   "arayuz-kapatma-acma",
-  "calisan-konfigurasyon"
+  "calisan-konfigurasyon",
+  "vlan-olusturma"
  ]
 }
