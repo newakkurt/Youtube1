@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "MAB Drops Slow Devices: Fix Reauth & Inactivity Timers",
   "DAI Drops Server Traffic? Trust Uplinks and ARP ACLs",
   "Remove SNMPv2c Community Strings – Enable SNMPv3 authPriv",
   "HA heartbeat failing? Isolate it on dedicated ports",
@@ -100,7 +99,8 @@
   "Cisco vs Huawei vs Aruba: Shut Down or Enable an Interface",
   "View Active Switch Config: Cisco vs Huawei vs Aruba",
   "Rogue DHCP Server Hijacks Subnets: Trust Switch Uplinks",
-  "Block Rogue DHCP Offers: Trust Only Uplink Ports"
+  "Block Rogue DHCP Offers: Trust Only Uplink Ports",
+  "Desk Switches Trip Err-Disable: Automate BPDU Guard Recovery"
  ],
  "items": {
   "dcdc2b1c": {
@@ -16219,6 +16219,42 @@
    "x_post": {
     "status": "published",
     "id": "6b2ff6609150bd720ac7232a"
+   }
+  },
+  "856462d8": {
+   "title": "Desk Switches Trip Err-Disable: Automate BPDU Guard Recovery",
+   "description": "Learn how enabling BPDU Guard prevents rogue switch loops and root bridge takeovers on access ports. Discover why automating err-disable recovery saves network engineers from endless manual port bounces.\n\n#Shorts #BPDUGuard #NetworkEngineering #SpanningTree #CiscoSwitching #NetworkSecurity",
+   "tags": [
+    "BPDUGuard",
+    "NetworkEngineering",
+    "SpanningTree",
+    "CiscoSwitching",
+    "NetworkSecurity",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever dealt with a rogue mini switch that throws your network into chaos? BPDU Guard + automatic err‑disable recovery timers cut the loop instantly and auto‑reset ports after 300 seconds—no manual shutdowns needed. Protect your root bridge and keep edge ports safe without the endless ping‑pong. Have you enabled automated err‑disable recovery in your production network? Drop a comment. #BPDUGuard #NetworkEngineering #CiscoSwitching #SpanningTree #NetworkSecurity",
+   "linkedin_caption": "Desk Switches Trip Err-Disable: Automate BPDU Guard Recovery. Enabling BPDU Guard stops rogue switch loops and root bridge takeovers on access ports, while automating err‑disable recovery frees network engineers from endless manual port bounces. What would you do next?\n\n——— Türkçe ———\n\nDesk Switches Trip Err-Disable: Automate BPDU Guard Recovery. BPDU Guard etkinleştirildiğinde sahte switch döngülerini ve root bridge ele geçirmelerini engeller, err‑disable kurtarma otomasyonu ağ mühendislerini sonsuz manuel port sıfırlamadan kurtarır. Bir sonraki adımınız ne olurdu?\n\n#BPDUGuard #NetworkEngineering #SpanningTree",
+   "status": "published",
+   "hook": "Always pair BPDU Guard with automatic err-disable recovery timers on your access switches.",
+   "duration_seconds": 65.08,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "p-nGXvujKtY"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Saturday, 26-Dec-26 10:57:16 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AgRAQTIqmxCYu48zznPD6PL\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "p-nGXvujKtY",
+   "x_post": {
+    "status": "published",
+    "id": "6b300e1f3b7750b7ea1d8885"
    }
   }
  },
