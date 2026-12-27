@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "HA heartbeat failing? Isolate it on dedicated ports",
   "Stop DAI traffic loss: Trust only uplinks & static ARP servers",
   "DAI err-disable? Trust only DHCP‑snooping uplinks & static ARP servers",
   "Config Drift Detected? Alert First, Auto‑Remediate Later",
@@ -100,7 +99,8 @@
   "Block Rogue DHCP Offers: Trust Only Uplink Ports",
   "Desk Switches Trip Err-Disable: Automate BPDU Guard Recovery",
   "VLAN Setup Syntax: Cisco vs Huawei vs Aruba",
-  "Replace weak encryption in IPsec VPNs – enforce AES-256"
+  "Replace weak encryption in IPsec VPNs – enforce AES-256",
+  "Cisco vs Huawei vs Aruba: Show LLDP Neighbors for Topology Mapping"
  ],
  "items": {
   "dcdc2b1c": {
@@ -16328,6 +16328,42 @@
     "status": "published",
     "id": "6b3082a96a8dfd2bf7823796"
    }
+  },
+  "a690dac3": {
+   "title": "Cisco vs Huawei vs Aruba: Show LLDP Neighbors for Topology Mapping",
+   "description": "Learn the exact LLDP neighbor commands for Cisco, Huawei, and Aruba and why they matter for topology discovery. Use the outputs to confirm patch panel connections and prevent mis‑wired links.\n\n#Shorts #LLDPDiscovery #NetworkEngineering #Cisco #Huawei #Aruba",
+   "tags": [
+    "LLDPDiscovery",
+    "NetworkEngineering",
+    "Cisco",
+    "Huawei",
+    "Aruba",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever lost track of which device is on which port?🔍 One quick command on each vendor pulls the full adjacency list: Cisco – show lldp neighbors, Huawei – display lldp neighbor brief, Aruba – show lldp neighbors. Use the output to double‑check patch panel wiring before moving any cable – a mis‑plugged link shows up instantly. Which of these commands do you run first when re‑configuring your topology? Save this for your next change set or share it with the team! #LLDP #NetworkMapping #Cisco #Huawei #Aruba",
+   "linkedin_caption": "Discover how to display LLDP neighbors on Cisco, Huawei and Aruba devices to map your network topology. Use the outputs to verify patch panel connections and avoid mis‑wired links. How do you verify your topology?\n\n——— Türkçe ———\n\nLLDP komşularını Cisco, Huawei ve Aruba cihazlarında göstererek ağ topolojinizi haritalayın. Çıktıları kullanarak patch panel bağlantılarını doğrulayın ve hatalı kablolamaları önleyin. Topolojinizi nasıl doğrularsınız?\n\n#LLDPDiscovery #NetworkEngineering #Cisco",
+   "status": "published",
+   "hook": "Confused which LLDP command works on Cisco, Huawei, or Aruba? This one clears the doubt fast.",
+   "duration_seconds": 58.09,
+   "source": "netcmd",
+   "netcmd_slug": "lldp-komsulari",
+   "youtube": {
+    "status": "published",
+    "video_id": "UVgNB8Ef4uk"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Saturday, 26-Dec-26 23:11:00 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ANUZNaXDRVSmZLw1qVAE_wt\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "UVgNB8Ef4uk",
+   "x_post": {
+    "status": "published",
+    "id": "6b30ba13c0bef71c691a3a8a"
+   }
   }
  },
  "netcmd_used": [
@@ -16343,6 +16379,7 @@
   "log-goruntuleme",
   "arayuz-kapatma-acma",
   "calisan-konfigurasyon",
-  "vlan-olusturma"
+  "vlan-olusturma",
+  "lldp-komsulari"
  ]
 }
