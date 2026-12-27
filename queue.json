@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DAI err-disable? Trust only DHCP‑snooping uplinks & static ARP servers",
   "Config Drift Detected? Alert First, Auto‑Remediate Later",
   "Never let DAI drop traffic – trust DHCP‑snooping uplinks & static ARP",
   "Time Sync Chaos? Fix Log Correlation with NTP Sync",
@@ -100,7 +99,8 @@
   "VLAN Setup Syntax: Cisco vs Huawei vs Aruba",
   "Replace weak encryption in IPsec VPNs – enforce AES-256",
   "Cisco vs Huawei vs Aruba: Show LLDP Neighbors for Topology Mapping",
-  "Switch Reload Drops Clients: Save DHCP Snooping Database"
+  "Switch Reload Drops Clients: Save DHCP Snooping Database",
+  "Missing ms timestamps cause log chaos – enable them now"
  ],
  "items": {
   "dcdc2b1c": {
@@ -16399,6 +16399,42 @@
    "x_post": {
     "status": "published",
     "id": "6b30d6d6bdeb1936449fd82f"
+   }
+  },
+  "4d4cfc92": {
+   "title": "Missing ms timestamps cause log chaos – enable them now",
+   "description": "Learn why millisecond precision in syslog is critical for accurate event sequencing. Follow the exact steps to enable, verify, and leverage precise timestamps across your network.\n\n#Shorts #msTimestamp #NetworkEngineering #Syslog #CyberSecurity #Troubleshooting",
+   "tags": [
+    "msTimestamp",
+    "NetworkEngineering",
+    "Syslog",
+    "CyberSecurity",
+    "Troubleshooting",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop ignoring syslog timestamps—without milliseconds you can’t trust event order. Enable millisecond precision on every source with the ‘timestamp precision milliseconds’ command. Verify with ‘show logging | include timestamp’ and look for ‘ms’ after each entry. Feed these tagged logs into your SIEM so correlation engines line up events across devices. Which of these have you hit in production? #NetworkEngineering #Syslog #CyberSecurity #Troubleshooting #msTimestamp",
+   "linkedin_caption": "Missing ms timestamps cause log chaos. Millisecond precision in syslog is critical for accurate event sequencing. Learn the exact steps to enable, verify, and leverage precise timestamps across your network. Have you enabled millisecond timestamps across your network?\n\n——— Türkçe ———\n\nEksik ms timestamp'ler log kaosuna yol açar. Syslog'da milisaniye hassasiyeti, doğru olay sıralaması için kritiktir. Network genelinde hassas timestamp'leri enable etmek, doğrulamak ve kullanmak için adımları takip edin. Network'ünüzde milisaniye timestamp'leri aktif ettiniz mi?\n\n#Syslog #NetworkEngineering #Troubleshooting",
+   "status": "published",
+   "hook": "Stop ignoring syslog timestamps—without milliseconds you can’t trust event order in production across all systems.",
+   "duration_seconds": 59.91,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "6uCa0xL_u5M"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Sunday, 27-Dec-26 04:12:21 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AUOOB-FqWJ7ma2jyZPuFXMe\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "6uCa0xL_u5M",
+   "x_post": {
+    "status": "published",
+    "id": "6b3100b4bdeb193644aff52f"
    }
   }
  },
