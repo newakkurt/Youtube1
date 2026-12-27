@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Remove SNMPv2c Community Strings – Enable SNMPv3 authPriv",
   "HA heartbeat failing? Isolate it on dedicated ports",
   "Stop DAI traffic loss: Trust only uplinks & static ARP servers",
   "DAI err-disable? Trust only DHCP‑snooping uplinks & static ARP servers",
@@ -100,7 +99,8 @@
   "Rogue DHCP Server Hijacks Subnets: Trust Switch Uplinks",
   "Block Rogue DHCP Offers: Trust Only Uplink Ports",
   "Desk Switches Trip Err-Disable: Automate BPDU Guard Recovery",
-  "VLAN Setup Syntax: Cisco vs Huawei vs Aruba"
+  "VLAN Setup Syntax: Cisco vs Huawei vs Aruba",
+  "Replace weak encryption in IPsec VPNs – enforce AES-256"
  ],
  "items": {
   "dcdc2b1c": {
@@ -16291,6 +16291,42 @@
    "x_post": {
     "status": "published",
     "id": "6b3040f137f76de5f0a88c4d"
+   }
+  },
+  "335c0ec5": {
+   "title": "Replace weak encryption in IPsec VPNs – enforce AES-256",
+   "description": "Weak ciphers like DES and MD5 leave IPsec tunnels vulnerable. This short shows how to switch to AES-256 and SHA-256/384, and automates the change safely with Ansible.\n\n#Shorts #IPsecHardening #NetworkSecurity #Cybersecurity #VPN #Encryption",
+   "tags": [
+    "IPsecHardening",
+    "NetworkSecurity",
+    "Cybersecurity",
+    "VPN",
+    "Encryption",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop using DES in your IPsec tunnels—weak encryption invites instant breaches. In Phase 1 IKE replace DES/3DES and MD5 with AES‑256 and SHA‑256 to secure the handshake. For Phase 2 IPsec SA, enforce AES‑256 and SHA‑384; otherwise data streams stay exposed. Use Ansible to push the new crypto profile with any_errors_fatal true so any host failure aborts deployment, and wrap the changes in a block with a rescue section to roll back if the change fails. Enforce AES‑256 and SHA‑256/384 on both phases for every VPN in your network. Which of these have you hit in production? Tell me in the comments. #IPsecHardening #NetworkSecurity #Cybersecurity #VPN #Encryption",
+   "linkedin_caption": "Replacing weak encryption in IPsec VPNs is essential – enforce AES-256 and SHA-256/384 while automating the switch safely with Ansible. This short demonstrates how to move away from DES and MD5, strengthening your IPsec tunnels. What encryption standards do you prioritize in your VPN deployments?\n\n——— Türkçe ———\n\nIPsec VPN'lerde zayıf şifreleme yerine AES-256 ve SHA-256/384'ü zorunlu kılmak, DES ve MD5'ten uzaklaşarak tünelleri güçlendirir. Bu kısa video, Ansible ile bu değişikliği güvenli ve otomatik olarak nasıl yapabileceğinizi gösterir. VPN kurulumlarınızda hangi şifreleme standartlarını önceliklendirirsiniz?\n\n#IPsecHardening #Cybersecurity #VPN",
+   "status": "published",
+   "hook": "Stop using DES in your IPsec tunnels—weak encryption invites instant breaches and compliance failures.",
+   "duration_seconds": 67.55,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "uptVDU6-aeU"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Saturday, 26-Dec-26 19:14:32 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Au9t-PHhXlUHUMUORV5Cp5h\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "uptVDU6-aeU",
+   "x_post": {
+    "status": "published",
+    "id": "6b3082a96a8dfd2bf7823796"
    }
   }
  },
