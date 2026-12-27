@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop DAI traffic loss: Trust only uplinks & static ARP servers",
   "DAI err-disable? Trust only DHCP‑snooping uplinks & static ARP servers",
   "Config Drift Detected? Alert First, Auto‑Remediate Later",
   "Never let DAI drop traffic – trust DHCP‑snooping uplinks & static ARP",
@@ -100,7 +99,8 @@
   "Desk Switches Trip Err-Disable: Automate BPDU Guard Recovery",
   "VLAN Setup Syntax: Cisco vs Huawei vs Aruba",
   "Replace weak encryption in IPsec VPNs – enforce AES-256",
-  "Cisco vs Huawei vs Aruba: Show LLDP Neighbors for Topology Mapping"
+  "Cisco vs Huawei vs Aruba: Show LLDP Neighbors for Topology Mapping",
+  "Switch Reload Drops Clients: Save DHCP Snooping Database"
  ],
  "items": {
   "dcdc2b1c": {
@@ -16363,6 +16363,42 @@
    "x_post": {
     "status": "published",
     "id": "6b30ba13c0bef71c691a3a8a"
+   }
+  },
+  "b3fbb959": {
+   "title": "Switch Reload Drops Clients: Save DHCP Snooping Database",
+   "description": "Switch reboots wipe out volatile DHCP snooping tables, triggering DAI and IP Source Guard drops across the subnet. Learn how to write bindings to flash and protect static devices like printers and PLCs.\n\n#Shorts #DHCPSnooping #NetworkEngineering #Cisco #NetworkSecurity #SysAdmin",
+   "tags": [
+    "DHCPSnooping",
+    "NetworkEngineering",
+    "Cisco",
+    "NetworkSecurity",
+    "SysAdmin",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever see your switch wipe out DHCP snooping on reboot? That’s why you must lock the database to flash or a TFTP server before any reload. When the switch comes back up, the volatile table is gone, and DAI/IP Source Guard will immediately drop legit traffic while clients wait for a lease renewal. Keep static devices like printers, cameras, and PLCs safe by defining manual bindings and persisting the snooping DB to local flash.\n\nHow often do you run into this in your network? Drop a comment below.\n\n#DHCPSnooping #NetworkEngineering #Cisco #NetworkSecurity #SysAdmin",
+   "linkedin_caption": "Switch reload drops clients by wiping DHCP snooping tables, triggering DAI and IP Source Guard drops across the subnet. Learn to write bindings to flash and protect static devices like printers and PLCs. Got insights?\n\n——— Türkçe ———\n\nSwitch reload, DHCP snooping tables'ı silerek, DAI ve IP Source Guard düşmelerine yol açıyor. Static cihazları (printer ve PLC) flash'e yazarak korumayı öğrenin. Sizin görüşleriniz?\n\n#DHCPSnooping #NetworkEngineering #Cisco",
+   "status": "published",
+   "hook": "Never reboot an access switch without configuring a persistent DHCP snooping database location.",
+   "duration_seconds": 62.81,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "Tv2S4VHFTYI"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Sunday, 27-Dec-26 01:13:40 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AvDCvycP0Td0yxmllFD8laf\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "Tv2S4VHFTYI",
+   "x_post": {
+    "status": "published",
+    "id": "6b30d6d6bdeb1936449fd82f"
    }
   }
  },
