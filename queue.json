@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Firewall Split-Brain Chaos: Wire HA Heartbeats Point-to-Point",
   "Avoid Unexpected PSU & Fan Outages – Enable SNMP EnvMon Traps",
   "Double-Tagging VLAN Hopping: Set Native VLAN to an Unused ID",
   "Enforce MFA on VPN – Stop Password‑Only Phishing Risk",
@@ -100,7 +99,8 @@
   "Stop Native VLAN Mismatch on Trunks – Use Unused Blackhole VLAN",
   "Prevent DAI err‑disable by trusting only uplinks and server ports",
   "Cisco vs Huawei vs Aruba: Configure an Access Port",
-  "Backbone CPU/Memory Spikes? Build SNMP & Netmiko Threshold Alerts"
+  "Backbone CPU/Memory Spikes? Build SNMP & Netmiko Threshold Alerts",
+  "How to display the routing table on Cisco, Huawei, and Aruba"
  ],
  "items": {
   "dcdc2b1c": {
@@ -16580,6 +16580,42 @@
     "status": "published",
     "id": "6b3195c465381f754b684d02"
    }
+  },
+  "54848559": {
+   "title": "How to display the routing table on Cisco, Huawei, and Aruba",
+   "description": "Learn the exact commands to view the routing table on Cisco, Huawei, and Aruba devices. Avoid common syntax errors and keep your network troubleshooting fast.\n\n#Shorts #routingtable #networking #cybersecurity #routing #ITops",
+   "tags": [
+    "routingtable",
+    "networking",
+    "cybersecurity",
+    "routing",
+    "ITops",
+    "Shorts"
+   ],
+   "instagram_caption": "Why does the same routing table command look different on Cisco, Huawei, and Aruba? Let’s clear the confusion. On a Cisco router, drop into Privileged EXEC and type: show ip route. On Huawei gear, stay in the user view and enter: display ip routing-table. On Aruba switches, access Operator or Manager mode and issue: show ip route. Remember: Huawei’s table name is routing-table—not just route—so misspelling it returns an error. Quick rule: always use the exact vendor‑specific syntax to avoid downtime.\nWhich command is in your network? Save this reel for quick reference! #routingtable #networking #cybersecurity #routing #ITops",
+   "linkedin_caption": "Unlock the routing table on Cisco, Huawei, and Aruba without syntax pitfalls. Quick, precise, and essential for fast troubleshooting. Are you mastering these commands?\n\n——— Türkçe ———\n\nCisco, Huawei ve Aruba'da yönlendirme tablosunu hatasız ve hızlı görmek için gereken adımları öğrenin. Hızlı sorun giderme için kritik. Bu komutları kullanıyor musunuz?\n\n#routingtable #networking #cybersecurity",
+   "status": "published",
+   "hook": "Ever wonder why the same routing table command looks different on Cisco, Huawei, and Aruba? Let’s clear the confusion.",
+   "duration_seconds": 56.53,
+   "source": "netcmd",
+   "netcmd_slug": "routing-tablosu",
+   "youtube": {
+    "status": "published",
+    "video_id": "GmqjLNeRNQc"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Sunday, 27-Dec-26 19:11:34 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AtnaZs3jPdY_9S-YTUfH_KB\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "GmqjLNeRNQc",
+   "x_post": {
+    "status": "published",
+    "id": "6b31d37531208f43e1d1cc48"
+   }
   }
  },
  "netcmd_used": [
@@ -16597,6 +16633,7 @@
   "calisan-konfigurasyon",
   "vlan-olusturma",
   "lldp-komsulari",
-  "access-port"
+  "access-port",
+  "routing-tablosu"
  ]
 }
