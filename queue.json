@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Enforce MFA on VPN – Stop Password‑Only Phishing Risk",
   "Stop config drift: Use Git for network backups",
   "Default VLAN 1 on Trunks? Block VLAN Hopping with a Dummy ID",
   "DHCP Snooping Rate‑Limit Missing? Prevent IP Pool Exhaustion",
@@ -100,7 +99,8 @@
   "Backbone CPU/Memory Spikes? Build SNMP & Netmiko Threshold Alerts",
   "How to display the routing table on Cisco, Huawei, and Aruba",
   "Isolate Management Plane: Use Separate VLAN, ACL, Disable Telnet",
-  "Stop Using Weak Ciphers in IPsec VPN – Switch to AES-256"
+  "Stop Using Weak Ciphers in IPsec VPN – Switch to AES-256",
+  "Check SFP Optical Power: Cisco vs Huawei vs Aruba"
  ],
  "items": {
   "dcdc2b1c": {
@@ -16688,6 +16688,42 @@
     "status": "published",
     "id": "6b322844292e10551fc99b7f"
    }
+  },
+  "436a2a42": {
+   "title": "Check SFP Optical Power: Cisco vs Huawei vs Aruba",
+   "description": "Learn how to inspect SFP transceiver optical levels and DOM diagnostics across Cisco, Huawei, and Aruba switches. Compare live decibel milliwatt readings against vendor datasheets to troubleshoot fiber links quickly.\n\n#Shorts #FiberOptics #Cisco #NetworkEngineering #SysAdmin #NetworkAutomation",
+   "tags": [
+    "FiberOptics",
+    "Cisco",
+    "NetworkEngineering",
+    "SysAdmin",
+    "NetworkAutomation",
+    "Shorts"
+   ],
+   "instagram_caption": "Tired of silent packet loss on flapping fiber? Check the optical power before you pull a patch cable. In Cisco’s Privileged EXEC mode use show interfaces transceiver detail to see live DOM readings. Huawei users run display transceiver interface GigabitEthernet 0/0/1, while Aruba operators run show interface transceiver GigabitEthernet 0/1. Don’t rely on generic thresholds—compare the live dBm values to the vendor’s datasheet ranges first. Which vendor’s switch is in your network? #FiberOptics #NetworkEngineering #Cisco #Huawei #Aruba",
+   "linkedin_caption": "Explore how to check SFP optical power across Cisco, Huawei, and Aruba switches. Compare live decibel‑milliwatt readings with vendor datasheets to troubleshoot fiber links fast. Do you prefer a particular method for checking SFP power?\n\n——— Türkçe ———\n\nCisco, Huawei ve Aruba anahtarlarında SFP optik gücünü kontrol etmeyi öğrenin. Canlı desibel‑milliwatt ölçümlerini satıcı veri sayfalarıyla karşılaştırarak fiber bağlantılarını hızlıca sorun gidermeyi öğrenin. SFP gücünü kontrol ederken hangi yöntemi tercih ediyorsunuz?\n\n#FiberOptics #Cisco #NetworkEngineering",
+   "status": "published",
+   "hook": "Flapping fiber links cause silent packet loss when optical power drifts out of specification.",
+   "duration_seconds": 75.27,
+   "source": "netcmd",
+   "netcmd_slug": "transceiver-bilgisi",
+   "youtube": {
+    "status": "published",
+    "video_id": "rlDx_oHtkdM"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Monday, 28-Dec-26 04:33:54 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AyKeRE1mbGFUlK7kjMEETmF\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "rlDx_oHtkdM",
+   "x_post": {
+    "status": "published",
+    "id": "6b32574f20fdbc280006fae9"
+   }
   }
  },
  "netcmd_used": [
@@ -16706,6 +16742,7 @@
   "vlan-olusturma",
   "lldp-komsulari",
   "access-port",
-  "routing-tablosu"
+  "routing-tablosu",
+  "transceiver-bilgisi"
  ]
 }
