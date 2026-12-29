@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Any‑Any Inter‑VLAN Rule? Replace with Least‑Privilege Port Policy",
   "SNMP community strings expose topology – restrict with ACL",
   "Auto-Remediate Overwriting Hotfixes? Run Audit Alerts First",
   "Prevent SNMP Topology Leaks: Apply ACL to Community String",
@@ -100,7 +99,8 @@
   "Prevent VLAN Hopping: Align Native VLANs and Blackhole Unused Ports",
   "Compliance audit blocks TFTP backups – Secure them with SFTP or SCP",
   "Cisco vs Huawei vs Aruba: Enable IP Source Guard per Port",
-  "DHCP Snooping Table Vanishes After Reload – Save It to Flash or TFTP"
+  "DHCP Snooping Table Vanishes After Reload – Save It to Flash or TFTP",
+  "Unlabeled Switch Ports Delay Repairs – Use Cisco Descriptions & Labels"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17119,6 +17119,42 @@
    "x_post": {
     "status": "published",
     "id": "6b33e99a929979eff7579b16"
+   }
+  },
+  "62a5907e": {
+   "title": "Unlabeled Switch Ports Delay Repairs – Use Cisco Descriptions & Labels",
+   "description": "Proper patch panel and port labeling cuts troubleshooting time from minutes to seconds. Combine clear labels with Cisco IOS interface descriptions, CDP, and LLDP for fast, reliable fault resolution.\n\n#Shorts #labelfirst #NetworkEngineering #Cisco #DataCenter #BestPractices",
+   "tags": [
+    "labelfirst",
+    "NetworkEngineering",
+    "Cisco",
+    "DataCenter",
+    "BestPractices",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop the endless cable‑chaos loop – label everything first.\n\nNever skip patch panel and switch port labeling – it adds minutes, not hours, to fault recovery. Assign a unique, durable tag to each cable and write the same ID on the corresponding patch panel port. Configure an interface description in Cisco IOS: `interface Gi1/0/5 description Patch-A12`; now the label matches the config. Enable CDP on every uplink with `cdp enable`; missing CDP forces you to trace cables physically during outages. Turn on LLDP (`lldp run`) for cross‑vendor visibility.\n\nExport the running‑config (`show run | redirect tftp://…`) to a spreadsheet; without it, label drift goes unnoticed. Rule of thumb: label first, update configs second—your documentation saves seconds when the network screams. \n\nWhich step do you find hardest in production? Save for your next audit and share with your team!\n\n#labelfirst #NetworkEngineering #Cisco #DataCenter #BestPractices",
+   "linkedin_caption": "Unlabeled Switch Ports Delay Repairs – Use Cisco Descriptions & Labels. Proper patch panel and port labeling cuts troubleshooting time from minutes to seconds. Combine clear labels with Cisco IOS interface descriptions, CDP, and LLDP for fast, reliable fault resolution. Have you streamlined your port labeling?\n\n——— Türkçe ———\n\nEtiketlenmemiş Switch Portları onarım sürelerini uzatıyor – Cisco Descriptions & Labels kullanın. Doğru patch panel ve port etiketleme, sorun giderme süresini dakikalardan saniyelere düşürür. Açık etiketleri Cisco IOS interface descriptions, CDP ve LLDP ile birleştirerek hızlı, güvenilir hat çözümü elde edin. Port etiketlemenizi nasıl optimize ediyorsunuz?\n\n#labelfirst #NetworkEngineering #Cisco",
+   "status": "published",
+   "hook": "Never skip patch panel and switch port labeling – it adds minutes, not hours, to fault recovery.",
+   "duration_seconds": 79.36,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "lems88MmxVw"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Tuesday, 29-Dec-26 10:28:29 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AvCHYhKy67q6pbOaztpwOf7\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "lems88MmxVw",
+   "x_post": {
+    "status": "published",
+    "id": "6b33fbe1816c717eb73e3e4c"
    }
   }
  },
