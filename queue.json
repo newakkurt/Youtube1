@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "SNMP community strings expose topology – restrict with ACL",
   "Auto-Remediate Overwriting Hotfixes? Run Audit Alerts First",
   "Prevent SNMP Topology Leaks: Apply ACL to Community String",
   "Config Drift Alert First, Auto‑Fix Later – Prevent Unexpected Outages",
@@ -100,7 +99,8 @@
   "Compliance audit blocks TFTP backups – Secure them with SFTP or SCP",
   "Cisco vs Huawei vs Aruba: Enable IP Source Guard per Port",
   "DHCP Snooping Table Vanishes After Reload – Save It to Flash or TFTP",
-  "Unlabeled Switch Ports Delay Repairs – Use Cisco Descriptions & Labels"
+  "Unlabeled Switch Ports Delay Repairs – Use Cisco Descriptions & Labels",
+  "ignore_errors: yes triggers silent outages – enforce task checks"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17156,6 +17156,38 @@
     "status": "published",
     "id": "6b33fbe1816c717eb73e3e4c"
    }
+  },
+  "8023184f": {
+   "title": "ignore_errors: yes triggers silent outages – enforce task checks",
+   "description": "Discover why using ignore_errors: yes in Ansible can silently break your network and how to add validation steps to stop outages. Learn practical block‑rescue patterns to keep configurations safe.\n\n#Shorts #AnsibleNetwork #NetworkAutomation #Ansible #Cybersecurity #DevOps",
+   "tags": [
+    "AnsibleNetwork",
+    "NetworkAutomation",
+    "Ansible",
+    "Cybersecurity",
+    "DevOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever let a silent outage slip through because of `ignore_errors: yes`? \n\nUsing that flag in Ansible playbooks bypasses failure handling, so a mis‑typed ACL can be applied without a log and the rest of the playbook proceeds as if everything succeeded. Add a register and assert after each critical command, or wrap risky sections in a block with rescue to roll back and alert the team. \n\nHave you caught a silent ACL typo in production? Share your experience in the comments or save this for your next automation review!",
+   "linkedin_caption": "Ignore_errors: yes silently triggers outages. Learn how to enforce task checks, block‑rescue patterns to safeguard your network. This short video shows the hidden risks and practical solutions to keep your configurations safe. What safeguards will you add to your playbooks?\n\n——— Türkçe ———\n\nignore_errors: yes sessiz arızalara yol açar. Görev kontrolleri ve block‑rescue desenleriyle ağınızı koruma yöntemlerini öğrenin. Bu kısa video, gizli riskleri ve yapılandırmalarınızı güvenli tutmanın pratik çözümlerini gösteriyor. Hangi önlemleri playbook'larınıza ekleyeceksiniz?\n\n#Shorts #AnsibleNetwork #Cybersecurity",
+   "status": "yt_failed",
+   "hook": "Never use ignore_errors: yes in Ansible network playbooks without validation; a single bad config will silently cascade.",
+   "duration_seconds": 72.14,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Tuesday, 29-Dec-26 13:16:09 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AeZklrKZvwb-HfS-U1QRe9I\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "file_id": "BAACAgQAAxkDAAIK1Ws0Iy8gBmb3TqRtuN90FkOZUvVhAAIJJAACGNihUZv8UEXzmy0DPQQ",
+   "message_id": 2773
   }
  },
  "netcmd_used": [
