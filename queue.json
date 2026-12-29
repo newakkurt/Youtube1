@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Sticky MAC Vanishes After Reboot? Save to Startup-Config",
   "Broadcast storm kills VLAN? Set storm‑control trap or shutdown",
   "Telnet & HTTP Open? Close Them and Lock SSH to Bastion",
   "Any‑Any Inter‑VLAN Rule? Replace with Least‑Privilege Port Policy",
@@ -100,7 +99,8 @@
   "Config Drift Auto-Rollback Drops Traffic: Alert Before Reverting",
   "Lock Unused Ports with a Blackhole VLAN and Shutdown",
   "Never use TFTP for backups – Switch to SFTP or SCP",
-  "Prevent VLAN Hopping: Align Native VLANs and Blackhole Unused Ports"
+  "Prevent VLAN Hopping: Align Native VLANs and Blackhole Unused Ports",
+  "Compliance audit blocks TFTP backups – Secure them with SFTP or SCP"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17011,6 +17011,42 @@
    "x_post": {
     "status": "published",
     "id": "6b33781113c76ae062334bb4"
+   }
+  },
+  "88c6eab9": {
+   "title": "Compliance audit blocks TFTP backups – Secure them with SFTP or SCP",
+   "description": "TFTP leaves your configuration and image backups exposed to anyone on the network. Switch to encrypted SFTP or SCP to meet compliance and protect your data.\n\n#Shorts #SecureBackups #NetworkSecurity #CyberSec #Backup #SFTP",
+   "tags": [
+    "SecureBackups",
+    "NetworkSecurity",
+    "CyberSec",
+    "Backup",
+    "SFTP",
+    "Shorts"
+   ],
+   "instagram_caption": "Your compliance audit just rejected your TFTP backups—because plain‑text transfers expose every router config and image. Switch to SFTP or SCP: both run over SSH, encrypt the entire session, and protect credentials. Replace the tftp command in your backup script with sftp -b or scp, point to a secure management server, verify the checksum, and confirm the transfer log shows an encrypted SSH session. Never trust plain‑text TFTP for backups. Which secure backup method are you using in production? Let me know in the comments. #NetworkSecurity #CyberSec #SecureBackups #SFTP #SCP",
+   "linkedin_caption": "TFTP leaves your configuration and image backups exposed to anyone on the network, leading compliance audits to block them. Switch to encrypted SFTP or SCP to meet compliance and protect your data. Has a compliance audit blocked your TFTP backups?\n\n——— Türkçe ———\n\nTFTP, configuration ve image backup'larınızı ağdaki herkese açık bırakarak compliance audit engeline takılmanıza neden olur. Uyumluluğu sağlamak ve verilerinizi korumak için encrypted SFTP veya SCP'ye geçin. Bir compliance audit TFTP backup'larınızı engelledi mi?\n\n#NetworkSecurity #SecureBackups #SFTP",
+   "status": "published",
+   "hook": "Your compliance audit just rejected TFTP backups because plain‑text transfers expose every router configuration and image.",
+   "duration_seconds": 73.3,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "QgDrJ9ETo6A"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Tuesday, 29-Dec-26 04:13:03 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Am_4AYdzWgejmj1uBIOBaSl\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "QgDrJ9ETo6A",
+   "x_post": {
+    "status": "published",
+    "id": "6b33a3dd0b119a85eac9b8bc"
    }
   }
  },
