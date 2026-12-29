@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Broadcast storm kills VLAN? Set storm‑control trap or shutdown",
   "Telnet & HTTP Open? Close Them and Lock SSH to Bastion",
   "Any‑Any Inter‑VLAN Rule? Replace with Least‑Privilege Port Policy",
   "SNMP community strings expose topology – restrict with ACL",
@@ -100,7 +99,8 @@
   "Lock Unused Ports with a Blackhole VLAN and Shutdown",
   "Never use TFTP for backups – Switch to SFTP or SCP",
   "Prevent VLAN Hopping: Align Native VLANs and Blackhole Unused Ports",
-  "Compliance audit blocks TFTP backups – Secure them with SFTP or SCP"
+  "Compliance audit blocks TFTP backups – Secure them with SFTP or SCP",
+  "Cisco vs Huawei vs Aruba: Enable IP Source Guard per Port"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17048,6 +17048,42 @@
     "status": "published",
     "id": "6b33a3dd0b119a85eac9b8bc"
    }
+  },
+  "2e25c460": {
+   "title": "Cisco vs Huawei vs Aruba: Enable IP Source Guard per Port",
+   "description": "IP Source Guard prevents IP spoofing by binding MAC and IP addresses to DHCP leases. This quick guide shows the exact commands for Cisco, Huawei, and Aruba, plus the essential DHCP Snooping prerequisite.\n\n#Shorts #IPSourceGuard #NetworkSecurity #Cisco #Huawei #Aruba",
+   "tags": [
+    "IPSourceGuard",
+    "NetworkSecurity",
+    "Cisco",
+    "Huawei",
+    "Aruba",
+    "Shorts"
+   ],
+   "instagram_caption": "Stumped by IP Source Guard syntax across Cisco, Huawei, and Aruba? Start with DHCP Snooping, then: Cisco – enable globally with `ip source-guard`, on a port run `ip verify source`. Huawei – in interface view use `source-check user-bind enable`. Aruba – in interface mode apply `ip source lock-down enable`, checking firmware first. Remember, IP Source Guard only works after DHCP Snooping is active. Which vendor is in your network? Drop a comment or save this for your lab. #IPSourceGuard #NetworkSecurity #Cisco #Huawei #Aruba",
+   "linkedin_caption": "Discover how to enable IP Source Guard per port on Cisco, Huawei, and Aruba. This quick guide explains the key steps and the DHCP Snooping prerequisite that keeps IP spoofing at bay by binding MAC and IP to DHCP leases. #IPSourceGuard #NetworkSecurity #Cisco  Got any questions?\n\n——— Türkçe ———\n\nIP Source Guard per port'u Cisco, Huawei ve Aruba üzerinde etkinleştirmenin yolunu keşfedin. Bu hızlı rehber, IP sahteciliklerini önleyen DHCP Snoop gereksinimi ve MAC ile IP'nin DHCP kiralarına bağlanması adımlarını anlatıyor. #IPSourceGuard #NetworkSecurity #Cisco  Herhangi bir sorunuz var mı?\n\n#IPSourceGuard #NetworkSecurity #Cisco",
+   "status": "published",
+   "hook": "Confused by IP Source Guard syntax across Cisco, Huawei, and Aruba? Here’s the fix.",
+   "duration_seconds": 86.5,
+   "source": "netcmd",
+   "netcmd_slug": "ip-source-guard",
+   "youtube": {
+    "status": "published",
+    "video_id": "y6ELP-DBjHA"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Tuesday, 29-Dec-26 07:16:59 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AdIHhNUWtZYVATYSuQ_Oy0-\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "y6ELP-DBjHA",
+   "x_post": {
+    "status": "published",
+    "id": "6b33cf01816c717eb728eedb"
+   }
   }
  },
  "netcmd_used": [
@@ -17069,6 +17105,7 @@
   "routing-tablosu",
   "transceiver-bilgisi",
   "arp-tablosu",
-  "trunk-port"
+  "trunk-port",
+  "ip-source-guard"
  ]
 }
