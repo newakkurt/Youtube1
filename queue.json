@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Prevent SNMP Topology Leaks: Apply ACL to Community String",
   "Config Drift Alert First, Auto‑Fix Later – Prevent Unexpected Outages",
   "Storm Locks VLAN? Configure Storm-Control Thresholds & Action",
   "Fake Route Announcements? Enable OSPF Area & EIGRP MD5 Authentication",
@@ -100,7 +99,8 @@
   "DHCP Snooping Table Vanishes After Reload – Save It to Flash or TFTP",
   "Unlabeled Switch Ports Delay Repairs – Use Cisco Descriptions & Labels",
   "ignore_errors: yes triggers silent outages – enforce task checks",
-  "Save Switch Config: Cisco vs Huawei vs Aruba"
+  "Save Switch Config: Cisco vs Huawei vs Aruba",
+  "Stop Config Drift: Use any_errors_fatal and Block/Rescue in Ansible"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17223,6 +17223,42 @@
    "x_post": {
     "status": "published",
     "id": "6b344a762a68e87cc6978c86"
+   }
+  },
+  "7f86d8d8": {
+   "title": "Stop Config Drift: Use any_errors_fatal and Block/Rescue in Ansible",
+   "description": "In this short we show how to prevent a single device error from cascading through your automation. Apply any_errors_fatal, block/rescue, check mode, rollback, and max_fail_percentage to keep your network safe.\n\n#Shorts #failfast #Ansible #NetworkAutomation #ConfigManagement #DevOps",
+   "tags": [
+    "failfast",
+    "Ansible",
+    "NetworkAutomation",
+    "ConfigManagement",
+    "DevOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop a single device failure from wrecking your rollout! Use any_errors_fatal: true to halt the play instantly on any error. Wrap critical tasks in block/rescue, run a check‑mode dry‑run, and add rollback steps. Set max_fail_percentage to 0 to abort on the first failure and keep drift at bay. What’s the biggest mistake you’ve seen in a rollout? #Ansible #NetworkAutomation #FailFast #ConfigDrift #DevOps",
+   "linkedin_caption": "Stop Config Drift with any_errors_fatal and block/rescue in Ansible. In this short we show how a single device error can be prevented from cascading, using check mode, rollback, and max_fail_percentage to keep your network safe. Ready to safeguard your automation?\n\n——— Türkçe ———\n\nConfig Drift'i Durdurun: Ansible'da any_errors_fatal ve block/rescue kullanın. Bu kısa videoda tek bir cihaz hatasının otomasyonunuzda yayılmasını nasıl önleyebileceğinizi gösteriyoruz; check mode, rollback ve max_fail_percentage kullanarak ağınızı güvenli tutun. Otomasyonunuzu korumaya hazır mısınız?\n\n#failfast #Ansible #NetworkAutomation",
+   "status": "published",
+   "hook": "Never let a single device failure ruin your entire network rollout; one bad push can cascade everywhere.",
+   "duration_seconds": 72.16,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "lZjiOgzI9s8"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Tuesday, 29-Dec-26 19:25:07 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AERSUS9PD1Uil81K0piV1l1\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "lZjiOgzI9s8",
+   "x_post": {
+    "status": "published",
+    "id": "6b3479ac2a68e87cc6a8db55"
    }
   }
  },
