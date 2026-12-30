@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Source Routing Enabled – Disable Globally to Stop Path Hijacking",
   "DHCP Offers Dropped? Remove Snooping Rate Limits on Uplinks",
   "Routing CPU Spikes? Block Spoofed Packets with GTSM",
   "Missing Syslog During Outages? Enlarge Logging Buffer",
@@ -100,7 +99,8 @@
   "Identify STP Root Bridge on Cisco, Huawei, Aruba – One Simple Command",
   "Cisco vs Huawei vs Aruba: Create a VLAN Interface (SVI)",
   "Stop ARP Spoofing with Dynamic ARP Inspection (DAI)",
-  "Default Route Syntax: Cisco vs Huawei vs Aruba"
+  "Default Route Syntax: Cisco vs Huawei vs Aruba",
+  "HA Heartbeat Fails on Shared Ports – Isolate with Direct Cross‑Cable"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17476,6 +17476,38 @@
     "status": "published",
     "id": "6b354c7b1ce30ac4b70b4ee7"
    }
+  },
+  "35b59718": {
+   "title": "HA Heartbeat Fails on Shared Ports – Isolate with Direct Cross‑Cable",
+   "description": "Learn why shared ports break firewall HA heartbeat and how to isolate them with dedicated ports and a direct cross‑cable. Follow these quick steps to ensure reliable failover.\n\n#Shorts #HAheartbeat #NetworkEngineering #FirewallHA #CyberSecurity #ITInfra",
+   "tags": [
+    "HAheartbeat",
+    "NetworkEngineering",
+    "FirewallHA",
+    "CyberSecurity",
+    "ITInfra",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop the silent failover loops. If your HA heartbeat rides on shared uplink ports, it’s begging for a silent loop and data‑plane interference. The fix? Give each firewall its own unused Ethernet port just for the heartbeat, keep that line out of the data traffic, and tie the two ports together with a straight‑through or crossover cable. That isolated, low‑latency link stops spanning‑tree from dropping packets, and you can set the HA CLI to monitor it and only trigger failover on real loss. Before you go live, unplug the cross‑cable to make sure the primary stays active and the secondary stays idle. Which of these steps have you hit in production? #HAheartbeat #FirewallHA #NetworkEngineering #CyberSecurity #ITInfra",
+   "linkedin_caption": "Shared ports can break firewall HA heartbeat. Learn why this occurs and how to isolate them with dedicated ports and a direct cross-cable to ensure reliable failover. Follow these quick steps to keep your firewall HA reliable. How do you connect your HA heartbeat?\n\n——— Türkçe ———\n\nShared port'lar firewall HA heartbeat bağlantısını bozabilir. Bunun nedenini ve güvenilir failover için dedicated port'lar ile direct cross-cable kullanarak nasıl izole edeceğinizi öğrenin. Güvenilir HA için bu hızlı adımları takip edin. HA heartbeat bağlantınızı nasıl yapıyorsunuz?\n\n#HAheartbeat #FirewallHA #NetworkEngineering",
+   "status": "yt_failed",
+   "hook": "Stop using shared uplink ports for firewall HA heartbeat – it invites silent failover loops.",
+   "duration_seconds": 54.98,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Wednesday, 30-Dec-26 12:55:16 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AlO7HbtdNvebqVRQNkPgYgl\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "file_id": "BAACAgQAAxkDAAIK8Ws1b8QuoqIynkeg7gmquOWWLTYEAAKRHgAC-6moUe9_wewmXX_xPQQ",
+   "message_id": 2801
   }
  },
  "netcmd_used": [
