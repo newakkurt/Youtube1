@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Storm Locks VLAN? Configure Storm-Control Thresholds & Action",
   "Fake Route Announcements? Enable OSPF Area & EIGRP MD5 Authentication",
   "Switch reload empties snooping DB – Save bindings to flash",
   "Stop route leaks: Block unwanted BGP announcements with AS-Path ACL",
@@ -100,7 +99,8 @@
   "ignore_errors: yes triggers silent outages – enforce task checks",
   "Save Switch Config: Cisco vs Huawei vs Aruba",
   "Stop Config Drift: Use any_errors_fatal and Block/Rescue in Ansible",
-  "Prevent silent chain failures with Ansible error checks"
+  "Prevent silent chain failures with Ansible error checks",
+  "DHCP Snooping Rate‑Limit Stops Port Floods and Protects Server CPU"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17295,6 +17295,42 @@
    "x_post": {
     "status": "published",
     "id": "6b34ae62ea7c68aecbffcb23"
+   }
+  },
+  "a2384725": {
+   "title": "DHCP Snooping Rate‑Limit Stops Port Floods and Protects Server CPU",
+   "description": "Learn why applying a DHCP snooping rate‑limit on untrusted ports is essential to stop floods and protect your DHCP server. Follow the exact commands for Cisco and Huawei and avoid throttling legitimate traffic on trusted uplinks.\n\n#Shorts #DHCPRateLimit #NetworkSecurity #Cisco #SwitchConfig #ITOps",
+   "tags": [
+    "DHCPRateLimit",
+    "NetworkSecurity",
+    "Cisco",
+    "SwitchConfig",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Single rogue device can bring your network to a halt. 🚫 The fix? Put a DHCP snooping rate‑limit on every untrusted port—15 packets/second is the sweet spot. It stops starvation attacks and protects your server and switch CPU, while leaving trusted uplinks open for legitimate offers. Remember: configure ‘ip dhcp snooping limit rate’ on Cisco or ‘dhcp snooping limit rate’ on Huawei per port, never on trusted links. Have you applied this in production? Share your story below or save this for later. #DHCPRateLimit #NetworkSecurity #Cisco #SwitchConfig #ITOps",
+   "linkedin_caption": "In this short clip we show why applying a DHCP snooping rate‑limit on untrusted ports stops floods and protects your DHCP server. Follow the exact commands for Cisco and Huawei and keep legitimate traffic flowing on trusted uplinks. Is your network prepared for a DHCP flood? #DHCPRateLimit #NetworkSecurity #ITOps\n\n——— Türkçe ———\n\nBu kısa videoda, güvensiz portlarda DHCP snooping rate‑limit uygulamanın neden sızıntıları durdurduğunu ve DHCP sunucunuzu koruduğunu gösteriyoruz. Cisco ve Huawei için tam komutları izleyin ve güvenli uplinklerde legit trafik akışını sürdürün. Ağınız DHCP seline karşı hazır mı? #DHCPRateLimit #NetworkSecurity #ITOps\n\n#DHCPRateLimit #NetworkSecurity #ITOps",
+   "status": "published",
+   "hook": "Never leave untrusted ports without a DHCP rate‑limit, or a single device can shut down your network.",
+   "duration_seconds": 61.88,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "nb7GOox2w_E"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Wednesday, 30-Dec-26 01:13:34 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AZyi_8H7W7fiCCp0s2b2cE2\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "nb7GOox2w_E",
+   "x_post": {
+    "status": "published",
+    "id": "6b34cb53929979eff7b2ea18"
    }
   }
  },
