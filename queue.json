@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Config Drift Alert First, Auto‑Fix Later – Prevent Unexpected Outages",
   "Storm Locks VLAN? Configure Storm-Control Thresholds & Action",
   "Fake Route Announcements? Enable OSPF Area & EIGRP MD5 Authentication",
   "Switch reload empties snooping DB – Save bindings to flash",
@@ -100,7 +99,8 @@
   "Unlabeled Switch Ports Delay Repairs – Use Cisco Descriptions & Labels",
   "ignore_errors: yes triggers silent outages – enforce task checks",
   "Save Switch Config: Cisco vs Huawei vs Aruba",
-  "Stop Config Drift: Use any_errors_fatal and Block/Rescue in Ansible"
+  "Stop Config Drift: Use any_errors_fatal and Block/Rescue in Ansible",
+  "Prevent silent chain failures with Ansible error checks"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17259,6 +17259,42 @@
    "x_post": {
     "status": "published",
     "id": "6b3479ac2a68e87cc6a8db55"
+   }
+  },
+  "a009a08d": {
+   "title": "Prevent silent chain failures with Ansible error checks",
+   "description": "Using ignore_errors: yes can hide configuration mistakes that cascade into network outages. Switch to explicit error handling and check mode to keep your fabric stable.\n\n#Shorts #AnsibleAutomation #NetworkEngineering #CyberSecurity #Automation #DevOps",
+   "tags": [
+    "AnsibleAutomation",
+    "NetworkEngineering",
+    "CyberSecurity",
+    "Automation",
+    "DevOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever had a silent chain failure after an Ansible run? When you set ignore_errors: yes, any task failure is treated as success and the playbook keeps running—config mistakes can silently apply, take down a VLAN segment, and let routing protocols loop through the fabric. Switch to any_errors_fatal or wrap critical tasks in a block/rescue pair so the playbook stops immediately on a critical error. Always run in check mode first, validate the output, then commit to live devices. Have you hit this in production? Drop a comment or share with your team.\n#Ansible #NetworkSecurity #Automation #NetworkEngineering #DevOps",
+   "linkedin_caption": "Discover how to prevent silent chain failures by moving away from ignore_errors: yes. Learn why explicit error handling and check mode are essential for keeping your network fabric stable and avoiding cascading outages. How will you handle errors differently?\n\n——— Türkçe ———\n\nignore_errors: yes kullanımından kaçınarak silent chain hatalarını önlemeyi keşfedin. Açık hata yönetimi ve check mode'un ağ altyapınızı nasıl daha istikrarlı kıldığını öğrenin. Hata yönetimini nasıl farklı yapacaksınız?\n\n#AnsibleAutomation #NetworkEngineering #Automation",
+   "status": "published",
+   "hook": "Never run Ansible playbooks with ignore_errors: yes unchecked anywhere.",
+   "duration_seconds": 59.07,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "W18T99-Rkls"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Tuesday, 29-Dec-26 23:10:08 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AV-Pd-Knsz7cz56LkT1LZm7\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "W18T99-Rkls",
+   "x_post": {
+    "status": "published",
+    "id": "6b34ae62ea7c68aecbffcb23"
    }
   }
  },
