@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Stop route leaks: Block unwanted BGP announcements with AS-Path ACL",
   "Automated Config Pushes Break Switches: Gate CI/CD Jobs",
   "Source Routing Enabled – Disable Globally to Stop Path Hijacking",
   "DHCP Offers Dropped? Remove Snooping Rate Limits on Uplinks",
@@ -100,7 +99,8 @@
   "Prevent silent chain failures with Ansible error checks",
   "DHCP Snooping Rate‑Limit Stops Port Floods and Protects Server CPU",
   "Identify STP Root Bridge on Cisco, Huawei, Aruba – One Simple Command",
-  "Cisco vs Huawei vs Aruba: Create a VLAN Interface (SVI)"
+  "Cisco vs Huawei vs Aruba: Create a VLAN Interface (SVI)",
+  "Stop ARP Spoofing with Dynamic ARP Inspection (DAI)"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17404,6 +17404,42 @@
     "status": "published",
     "id": "6b351ca8bb0f54f22d586b9d"
    }
+  },
+  "e07a4bc8": {
+   "title": "Stop ARP Spoofing with Dynamic ARP Inspection (DAI)",
+   "description": "Dynamic ARP Inspection (DAI) protects L2 networks from ARP spoofing by checking each ARP packet against a trusted database. This short guide shows the exact commands for Cisco, Huawei, and Aruba, plus the crucial trust‑port gotcha.\n\n#Shorts #DynamicARPInspection #NetworkSecurity #Cisco #Huawei #Aruba",
+   "tags": [
+    "DynamicARPInspection",
+    "NetworkSecurity",
+    "Cisco",
+    "Huawei",
+    "Aruba",
+    "Shorts"
+   ],
+   "instagram_caption": "Think ARP spoofing is a silent killer? Stop it with Dynamic ARP Inspection. DAI stops malicious ARP packets dead in their tracks by checking every reply against a trusted binding table, so only legitimate traffic makes it across the switch. But trust uplink and server ports first—otherwise you’ll drop real ARP traffic. Cisco, Huawei or Aruba? Which one powers your network? Save and share with your team!",
+   "linkedin_caption": "Dynamic ARP Inspection (DAI) protects L2 networks from ARP spoofing by checking each ARP packet against a trusted database. This short guide covers the exact commands for Cisco, Huawei, and Aruba, plus the crucial trust-port gotcha. Have you encountered this trust-port gotcha in your network?\n\n——— Türkçe ———\n\nDynamic ARP Inspection (DAI), her ARP packet'ını güvenilir bir veritabanına karşı kontrol ederek L2 ağlarını ARP spoofing'e karşı korur. Bu kısa rehber; Cisco, Huawei ve Aruba için tam komutları ve kritik trust-port detayını gösterir. Ağınızda bu trust-port detayıyla hiç karşılaştınız mı?\n\n#DynamicARPInspection #NetworkSecurity #Cisco",
+   "status": "published",
+   "hook": "ARP spoofing can silently hijack traffic—DAI stops it dead in its tracks.",
+   "duration_seconds": 74.31,
+   "source": "netcmd",
+   "netcmd_slug": "dynamic-arp-inspection",
+   "youtube": {
+    "status": "published",
+    "video_id": "dLH9LfgEwW4"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Wednesday, 30-Dec-26 09:21:09 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AF5oAfmKT9fCH7q50wGoqZN\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "dLH9LfgEwW4",
+   "x_post": {
+    "status": "published",
+    "id": "6b353d956fcef7f14c14a715"
+   }
   }
  },
  "netcmd_used": [
@@ -17429,6 +17465,7 @@
   "ip-source-guard",
   "konfigurasyon-kaydetme",
   "stp-durumu",
-  "vlan-svi"
+  "vlan-svi",
+  "dynamic-arp-inspection"
  ]
 }
