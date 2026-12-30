@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Fake Route Announcements? Enable OSPF Area & EIGRP MD5 Authentication",
   "Switch reload empties snooping DB – Save bindings to flash",
   "Stop route leaks: Block unwanted BGP announcements with AS-Path ACL",
   "Automated Config Pushes Break Switches: Gate CI/CD Jobs",
@@ -100,7 +99,8 @@
   "Save Switch Config: Cisco vs Huawei vs Aruba",
   "Stop Config Drift: Use any_errors_fatal and Block/Rescue in Ansible",
   "Prevent silent chain failures with Ansible error checks",
-  "DHCP Snooping Rate‑Limit Stops Port Floods and Protects Server CPU"
+  "DHCP Snooping Rate‑Limit Stops Port Floods and Protects Server CPU",
+  "Identify STP Root Bridge on Cisco, Huawei, Aruba – One Simple Command"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17332,6 +17332,42 @@
     "status": "published",
     "id": "6b34cb53929979eff7b2ea18"
    }
+  },
+  "c59846c5": {
+   "title": "Identify STP Root Bridge on Cisco, Huawei, Aruba – One Simple Command",
+   "description": "Learn how to quickly display spanning‑tree status on Cisco, Huawei, and Aruba devices to identify the root bridge and port roles. This short guide prevents loops and ensures stable network topology.\n\n#Shorts #STPCheck #NetworkEngineering #Cisco #Huawei #Aruba",
+   "tags": [
+    "STPCheck",
+    "NetworkEngineering",
+    "Cisco",
+    "Huawei",
+    "Aruba",
+    "Shorts"
+   ],
+   "instagram_caption": "Stuck wondering which switch is your STP root? One command clears the guesswork. In privileged EXEC on Cisco, run show spanning‑tree. On Huawei’s User view, use display stp brief. On Aruba’s Operator/Manager, type show spanning‑tree. The output flags root, designated, and alternate ports—watch for mismatches that can silently bring down loops. Which vendor is in your network? Comment below or save for later. #STPCheck #NetworkEngineering #Cisco #Huawei #Aruba",
+   "linkedin_caption": "Discover how to instantly view spanning‑tree status on Cisco, Huawei, and Aruba devices and pinpoint the root bridge and port roles with a single command. This quick guide helps you avoid loops and keep your network topology stable. What’s your go‑to method for verifying STP health?\n\n——— Türkçe ———\n\nCisco, Huawei ve Aruba cihazlarında spanning‑tree durumunu tek bir komutla hızlıca görüntüleyerek kök köprüyü ve port rollerini tespit etmeyi öğrenin. Bu kısa kılavuz, döngüleri önlemenize ve ağ topolojinizin kararlılığını sağlamanıza yardımcı olur. STP sağlığını doğrulamak için tercih ettiğiniz yöntem nedir?\n\n#STPCheck #NetworkEngineering #Cisco",
+   "status": "published",
+   "hook": "Stuck wondering which switch is the STP root? One command clears the guesswork.",
+   "duration_seconds": 50.04,
+   "source": "netcmd",
+   "netcmd_slug": "stp-durumu",
+   "youtube": {
+    "status": "published",
+    "video_id": "QcM9OzqIe_w"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Wednesday, 30-Dec-26 04:09:20 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AUHpB8rBtsTA_3byz4iTiQv\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "QcM9OzqIe_w",
+   "x_post": {
+    "status": "published",
+    "id": "6b34f47f2d966fc1e39685f2"
+   }
   }
  },
  "netcmd_used": [
@@ -17355,6 +17391,7 @@
   "arp-tablosu",
   "trunk-port",
   "ip-source-guard",
-  "konfigurasyon-kaydetme"
+  "konfigurasyon-kaydetme",
+  "stp-durumu"
  ]
 }
