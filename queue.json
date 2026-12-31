@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DHCP snooping empty? Static devices get dropped – add static bindings",
   "Rogue DHCP Floods Crush CPU: Rate-Limit Untrusted Ports",
   "Spine CPU spikes? Set SNMP & Netmiko threshold alerts",
   "Fix DHCP Storms Crashing CPU: Untrusted Port Rate Limits",
@@ -100,7 +99,8 @@
   "Limit MACs & Enable BPDU Guard: Stop Rogue Ports Shutting Down Network",
   "Secure Unused Switch Ports with Blackhole VLAN and Shutdown",
   "Cisco vs Huawei vs Aruba: Interface Error Counters",
-  "Cisco vs Huawei vs Aruba: View Interface IP Summary"
+  "Cisco vs Huawei vs Aruba: View Interface IP Summary",
+  "Replace native VLAN 1 on trunks – stop VLAN hopping"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17668,6 +17668,38 @@
    },
    "file_id": "BAACAgQAAxkDAAILBWs2RiWub48kaO2jjJLbELd_U9yAAAKcIgAC-6mwUYU7DZk9oOeGPQQ",
    "message_id": 2821
+  },
+  "86208a2d": {
+   "title": "Replace native VLAN 1 on trunks – stop VLAN hopping",
+   "description": "Leaving native VLAN 1 on trunk ports exposes the network to double‑tagging VLAN hopping attacks. We show how to assign an isolated native VLAN, test it in a lab, and apply it safely with proper change control.\n\n#Shorts #VLANHoppingFix #NetworkSecurity #Cisco #VLAN #ChangeControl",
+   "tags": [
+    "VLANHoppingFix",
+    "NetworkSecurity",
+    "Cisco",
+    "VLAN",
+    "ChangeControl",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop silent double‑tagging with one simple tweak. The default native VLAN 1 on trunk ports is a silent doorway for attackers. Assign an unused VLAN—e.g., 999—as native, isolate it, and test the change in a lab before production. Always go through change control, approvals, and have a rollback plan. Have you already swapped native VLAN 1 in your network? Share your experience. #VLANHoppingFix #NetworkSecurity #Cisco #ChangeControl #NetworkEngineering",
+   "linkedin_caption": "Leaving native VLAN 1 on trunk ports exposes the network to double-tagging VLAN hopping attacks. In this video, we show how to assign an isolated native VLAN, test it in a lab, and apply it safely with change control to stop VLAN hopping. Do you replace native VLAN 1 on your trunk ports?\n\n——— Türkçe ———\n\nTrunk port'larda native VLAN 1 bırakmak, ağı double-tagging VLAN hopping saldırılarına açık hale getirir. Bu videoda VLAN hopping'i durdurmak için izole bir native VLAN atamayı, lab'da test etmeyi ve change control ile güvenle uygulamayı gösteriyoruz. Trunk port'larınızda native VLAN 1'i değiştiriyor musunuz?\n\n#NetworkSecurity #VLANHoppingFix #ChangeControl",
+   "status": "yt_failed",
+   "hook": "Never leave native VLAN set to 1 on a trunk; that default opens a silent double‑tagging doorway.",
+   "duration_seconds": 78.08,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 31-Dec-26 06:50:02 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AIJoo1MDsfv5t-iEhNqAO-3\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "file_id": "BAACAgQAAxkDAAILCWs2a6z7efn6Ru_HjInQ_hL4N5t9AALeIgAC-6mwUXuA0xJvStgXPQQ",
+   "message_id": 2825
   }
  },
  "netcmd_used": [
