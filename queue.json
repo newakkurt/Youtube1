@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Spine CPU spikes? Set SNMP & Netmiko threshold alerts",
   "Fix DHCP Storms Crashing CPU: Untrusted Port Rate Limits",
   "IPsec VPN Weak Ciphers: Replace 3DES with AES-256",
   "Fiber Breaks Cause STP Loops: Enable Loop Guard",
@@ -100,7 +99,8 @@
   "Cisco vs Huawei vs Aruba: Interface Error Counters",
   "Cisco vs Huawei vs Aruba: View Interface IP Summary",
   "Replace native VLAN 1 on trunks – stop VLAN hopping",
-  "Err‑disable storms? Enable PortFast, BPDU Guard and 300‑s recovery"
+  "Err‑disable storms? Enable PortFast, BPDU Guard and 300‑s recovery",
+  "Viewing System Logs: Cisco vs Huawei vs Aruba"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17732,6 +17732,38 @@
    },
    "file_id": "BAACAgQAAxkDAAILDWs2jiXF__ZwRutV3Faajlmcr5FnAAIvIwAC-6mwUccmTRSfl6tQPQQ",
    "message_id": 2829
+  },
+  "ef165e0f": {
+   "title": "Viewing System Logs: Cisco vs Huawei vs Aruba",
+   "description": "Learn how to display system logs on Cisco, Huawei, and Aruba devices. The video shows the exact commands and a key gotcha for Huawei.\n\n#Shorts #LogReview #NetworkEngineering #Cisco #Huawei #Aruba",
+   "tags": [
+    "LogReview",
+    "NetworkEngineering",
+    "Cisco",
+    "Huawei",
+    "Aruba",
+    "Shorts"
+   ],
+   "instagram_caption": "Still guessing if your device is logging events? Get the quick peek before an outage hits. One tap shows you the error, warning, and info buffer on Cisco, Huawei, or Aruba—just hit the right command. Huawei’s buffer is called logbuffer—mixing it up gives an error. The exact command per vendor is key. Which network gear do you run? #LogReview #NetworkEngineering #Cisco #Huawei #Aruba",
+   "linkedin_caption": "Curious about how to pull system logs on Cisco, Huawei, and Aruba devices? In this short video, we walk through the exact commands and highlight a key gotcha specific to Huawei. Watch to see the step‑by‑step comparison and gain insight into log review best practices. What challenges have you faced when reviewing system logs across different vendors?\n\n——— Türkçe ———\n\nSystem logs’ı Cisco, Huawei ve Aruba cihazlarında nasıl çekebileceğinizi merak ediyor musunuz? Bu kısa videoda, tam komutları gösteriyor ve Huawei için belirli bir kritik hata noktasını vurguluyoruz. Adım adım karşılaştırmayı izleyin ve log inceleme en iyi uygulamaları hakkında bilgi edinin. Sistem loglarını farklı satıcılar arasında incelerken karşılaştığınız zorluklar nelerdir?\n\n#LogReview #NetworkEngineering #Cisco",
+   "status": "yt_failed",
+   "hook": "Can't tell if your device is logging events? Find out fast before outages.",
+   "duration_seconds": 53.17,
+   "source": "netcmd",
+   "netcmd_slug": "log-goruntuleme",
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 31-Dec-26 10:23:38 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ADyEgMkqWB8bFrPKX4_EPKq\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "file_id": "BAACAgQAAxkDAAILEWs2nbqEh_wZ-hlGJN6e9tUQvD9wAAI9IwAC-6mwUTfy8ZKmyshwPQQ",
+   "message_id": 2833
   }
  },
  "netcmd_used": [
@@ -17762,6 +17794,7 @@
   "statik-route",
   "dhcp-snooping-binding",
   "arayuz-detay",
-  "arayuz-ip-ozeti"
+  "arayuz-ip-ozeti",
+  "log-goruntuleme"
  ]
 }
