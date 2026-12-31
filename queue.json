@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Fix DHCP Storms Crashing CPU: Untrusted Port Rate Limits",
   "IPsec VPN Weak Ciphers: Replace 3DES with AES-256",
   "Fiber Breaks Cause STP Loops: Enable Loop Guard",
   "Unused Office Ports: Blackhole VLAN & Shutdown to Stop Intruders",
@@ -100,7 +99,8 @@
   "Cisco vs Huawei vs Aruba: View Interface IP Summary",
   "Replace native VLAN 1 on trunks – stop VLAN hopping",
   "Err‑disable storms? Enable PortFast, BPDU Guard and 300‑s recovery",
-  "Viewing System Logs: Cisco vs Huawei vs Aruba"
+  "Viewing System Logs: Cisco vs Huawei vs Aruba",
+  "Set Spanning Tree Mode: Cisco vs Huawei vs Aruba"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17764,6 +17764,38 @@
    },
    "file_id": "BAACAgQAAxkDAAILEWs2nbqEh_wZ-hlGJN6e9tUQvD9wAAI9IwAC-6mwUTfy8ZKmyshwPQQ",
    "message_id": 2833
+  },
+  "c32c814a": {
+   "title": "Set Spanning Tree Mode: Cisco vs Huawei vs Aruba",
+   "description": "Learn the exact CLI syntax to set the Spanning Tree mode across Cisco, Huawei, and Aruba switches. Avoid common loop prevention pitfalls when connecting mixed-vendor multi-chassis environments.\n\n#Shorts #SpanningTree #NetworkEngineering #Cisco #Huawei #Switching",
+   "tags": [
+    "SpanningTree",
+    "NetworkEngineering",
+    "Cisco",
+    "Huawei",
+    "Switching",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop losing entire VLANs with misaligned spanning‑tree modes!  \nA mismatched spanning‑tree mode can silently drop whole VLANs and cause catastrophic bridging loops. Setting the right mode dictates how fast your switches converge and protects the network.  \nOn Cisco use spanning‑tree mode rapid‑pvst, Huawei runs stp mode rstp, and Aruba configures spanning‑tree mode rpvst. In mixed‑vendor environments always verify root election and BPDU behavior—never assume cross‑vendor defaults work out of the box.  \nWhich switch is in your network? Let me know in the comments.  \n#SpanningTree #NetworkEngineering #Cisco #Huawei #Aruba",
+   "linkedin_caption": "Discover the exact CLI syntax to set Spanning Tree mode on Cisco, Huawei, and Aruba switches and sidestep loop‑prevention pitfalls in mixed‑vendor multi‑chassis setups. Ready to optimize your STP configuration?\n\n——— Türkçe ———\n\nKeşfedin Cisco, Huawei ve Aruba switchlerinde Spanning Tree mode’u ayarlamak için gereken CLI sözdizimini ve karma satır ortamlarında döngü önleme hatalarından kaçının. STP yapılandırmanızı optimize etmeye hazır mısınız?\n\n#SpanningTree #NetworkEngineering #Switching",
+   "status": "yt_failed",
+   "hook": "Mismatched spanning tree modes between switch vendors can silently drop whole VLANs.",
+   "duration_seconds": 56.63,
+   "source": "netcmd",
+   "netcmd_slug": "stp-modu",
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 31-Dec-26 13:02:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AgQyzZUfhUEJlG8ocwboJIm\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "file_id": "BAACAgQAAxkDAAILFWs2wuci8hfRGG0IfYRyNTX_5EB_AALdIQAC-6m4UXhR9eLAEoQsPQQ",
+   "message_id": 2837
   }
  },
  "netcmd_used": [
@@ -17795,6 +17827,7 @@
   "dhcp-snooping-binding",
   "arayuz-detay",
   "arayuz-ip-ozeti",
-  "log-goruntuleme"
+  "log-goruntuleme",
+  "stp-modu"
  ]
 }
