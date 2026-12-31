@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "IPsec VPN Weak Ciphers: Replace 3DES with AES-256",
   "Fiber Breaks Cause STP Loops: Enable Loop Guard",
   "Unused Office Ports: Blackhole VLAN & Shutdown to Stop Intruders",
   "WAN outage? Auto‑failover with IP SLA & Track",
@@ -100,7 +99,8 @@
   "Replace native VLAN 1 on trunks – stop VLAN hopping",
   "Err‑disable storms? Enable PortFast, BPDU Guard and 300‑s recovery",
   "Viewing System Logs: Cisco vs Huawei vs Aruba",
-  "Set Spanning Tree Mode: Cisco vs Huawei vs Aruba"
+  "Set Spanning Tree Mode: Cisco vs Huawei vs Aruba",
+  "Adjust aggressive NAC timers to stop quarantine VLAN outages"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17796,6 +17796,38 @@
    },
    "file_id": "BAACAgQAAxkDAAILFWs2wuci8hfRGG0IfYRyNTX_5EB_AALdIQAC-6m4UXhR9eLAEoQsPQQ",
    "message_id": 2837
+  },
+  "0d25af60": {
+   "title": "Adjust aggressive NAC timers to stop quarantine VLAN outages",
+   "description": "Aggressive NAC timers can constantly quarantine printers and industrial devices, causing costly downtime. Learn how to adjust timers, whitelist critical gear, and use trusted VLANs to keep your network running smoothly.\n\n#Shorts #NACTimerFix #NetworkSecurity #NetworkEngineering #Cybersecurity #ITOps",
+   "tags": [
+    "NACTimerFix",
+    "NetworkSecurity",
+    "NetworkEngineering",
+    "Cybersecurity",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Printers disappearing into quarantine? It’s the aggressive NAC timers pulling the trigger. Keep timers at default or bump idle‑timeout to 300s, whitelist printers and controllers, and carve out a trusted VLAN so your critical gear never gets locked out. Enable DAI logging for alerts and lengthen timers for low‑traffic devices – don’t let aggressive settings dictate uptime. Have you ever had to adjust NAC timers for printers? Share your story! #NAC #NetworkSecurity #NetworkEngineering #Cybersecurity #ITOps",
+   "linkedin_caption": "Aggressive NAC timers can repeatedly quarantine printers and industrial devices, leading to costly downtime. In this short, I show how to adjust those timers, whitelist essential equipment, and leverage trusted VLANs to keep your network stable. How are you handling NAC timer settings?\n\n——— Türkçe ———\n\nAgresif NAC zamanlayıcıları, yazıcıları ve endüstriyel cihazları sürekli karantinaya alarak maliyetli kesintilere yol açar. Bu kısa videoda zamanlayıcıları nasıl ayarlayacağınızı, kritik ekipmanı beyaz listeye ekleyeceğinizi ve ağınızı istikrarlı tutmak için güvenilir VLAN'ları nasıl kullanacağınızı gösteriyorum. NAC zamanlayıcı ayarlarıyla nasıl başa çıkıyorsunuz?\n\n#NACTimerFix #NetworkSecurity #ITOps",
+   "status": "yt_failed",
+   "hook": "Leave NAC timers at default and watch printers disappear into the quarantine VLAN.",
+   "duration_seconds": 46.0,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 31-Dec-26 15:59:29 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A3Tfsn9u1-mPpDRuP9R60dp\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "file_id": "BAACAgQAAxkDAAILGWs27HHZKOOTCm6MRyQoEm-3R3bNAAIsIgACcna4UYhawiiXOyOrPQQ",
+   "message_id": 2841
   }
  },
  "netcmd_used": [
