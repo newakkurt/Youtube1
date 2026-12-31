@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Missing Syslog During Outages? Enlarge Logging Buffer",
   "Aggressive Storm-Control Drops Video: Baseline Traffic First",
   "Switch Drops Valid ARP: Align DAI Trust with Uplinks",
   "DHCP snooping empty? Static devices get dropped – add static bindings",
@@ -100,7 +99,8 @@
   "Default Route Syntax: Cisco vs Huawei vs Aruba",
   "HA Heartbeat Fails on Shared Ports – Isolate with Direct Cross‑Cable",
   "Inspect DHCP Snooping Binding Table Across Cisco, Huawei, Aruba",
-  "Limit MACs & Enable BPDU Guard: Stop Rogue Ports Shutting Down Network"
+  "Limit MACs & Enable BPDU Guard: Stop Rogue Ports Shutting Down Network",
+  "Secure Unused Switch Ports with Blackhole VLAN and Shutdown"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17572,6 +17572,38 @@
    },
    "file_id": "BAACAgQAAxkDAAIK-Ws1x3KfffAOpsOgCyvPPKEwOCDtAALiIQAC-6mwUambUqxxDXUWPQQ",
    "message_id": 2809
+  },
+  "77627312": {
+   "title": "Secure Unused Switch Ports with Blackhole VLAN and Shutdown",
+   "description": "Lock down every unused switch port by moving it to a blackhole VLAN and shutting it down. This simple practice blocks physical attackers from gaining network access.\n\n#Shorts #BlackholeVLAN #NetworkSecurity #Cisco #SwitchHardening #CyberSec",
+   "tags": [
+    "BlackholeVLAN",
+    "NetworkSecurity",
+    "Cisco",
+    "SwitchHardening",
+    "CyberSec",
+    "Shorts"
+   ],
+   "instagram_caption": "Did you know an empty port is a doorway for attackers? Lock it down by moving every unused switch port to a dedicated blackhole VLAN—traffic gets discarded—and then shut the port off to keep the link physically dead. Add portfast edge and BPDU guard to stop rogue bridges, and document the setup for audits.\n\nHave you implemented this hardening in production? Share your experience or a tip in the comments! #BlackholeVLAN #SwitchHardening #CyberSec #NetworkSecurity #Cisco",
+   "linkedin_caption": "Discover how to lock down every unused switch port by moving it to a blackhole VLAN and shutting it down. This straightforward approach prevents physical attackers from gaining network access and strengthens your overall security posture. How are you securing unused ports in your network?\n\n——— Türkçe ———\n\nHer kullanılmayan switch portunu bir blackhole VLAN’a taşıyarak ve kapatarak kilitlemeyi keşfedin. Bu basit yöntem, fiziksel saldırganların ağ erişimi elde etmesini engelleyerek güvenliğinizi artırır. Ağınızdaki kullanılmayan portları nasıl koruyorsunuz?\n\n#BlackholeVLAN #NetworkSecurity #Cisco",
+   "status": "yt_failed",
+   "hook": "Never leave an empty port active—anyone can plug in a device and gain direct access to your network.",
+   "duration_seconds": 51.06,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Wednesday, 30-Dec-26 23:10:23 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AdMX8Y5N2I_937jmyNG5FuQ\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "file_id": "BAACAgQAAxkDAAIK_Ws1__LkHkJRwku17j8muwj4y6YgAAL3IQAC-6mwUexhQotq5o8VPQQ",
+   "message_id": 2813
   }
  },
  "netcmd_used": [
