@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Rogue DHCP Floods Crush CPU: Rate-Limit Untrusted Ports",
   "Spine CPU spikes? Set SNMP & Netmiko threshold alerts",
   "Fix DHCP Storms Crashing CPU: Untrusted Port Rate Limits",
   "IPsec VPN Weak Ciphers: Replace 3DES with AES-256",
@@ -100,7 +99,8 @@
   "Secure Unused Switch Ports with Blackhole VLAN and Shutdown",
   "Cisco vs Huawei vs Aruba: Interface Error Counters",
   "Cisco vs Huawei vs Aruba: View Interface IP Summary",
-  "Replace native VLAN 1 on trunks – stop VLAN hopping"
+  "Replace native VLAN 1 on trunks – stop VLAN hopping",
+  "Err‑disable storms? Enable PortFast, BPDU Guard and 300‑s recovery"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17700,6 +17700,38 @@
    },
    "file_id": "BAACAgQAAxkDAAILCWs2a6z7efn6Ru_HjInQ_hL4N5t9AALeIgAC-6mwUXuA0xJvStgXPQQ",
    "message_id": 2825
+  },
+  "7a2c457c": {
+   "title": "Err‑disable storms? Enable PortFast, BPDU Guard and 300‑s recovery",
+   "description": "Learn how PortFast and BPDU Guard together stop rogue devices from taking down your network. Add a 300‑second err‑disable recovery timer to avoid manual interventions.\n\n#Shorts #PortFastBPDUGuard #networksecurity #cisco #stp #errdisable",
+   "tags": [
+    "PortFastBPDUGuard",
+    "networksecurity",
+    "cisco",
+    "stp",
+    "errdisable",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever seen an err‑disable pop up on a user port for no reason? Enable PortFast to bypass STP convergence instantly and activate BPDU Guard so any unexpected BPDU instantly disables the link—preventing loops and rogue root bridge hijacks. Don’t forget a 300‑second err‑disable recovery timer so you’re not stuck manually re‑enabling ports. Have you hit a rogue mini‑switch in production? Drop a comment or save this for your next switch setup! #PortFast #BPDUGuard #NetworkSecurity #Cisco #STP",
+   "linkedin_caption": "Dealing with err-disable storms? Learn how PortFast and BPDU Guard together stop rogue devices from taking down your network. Add a 300-second err-disable recovery timer to avoid manual interventions. Do you use this configuration in your network?\n\n——— Türkçe ———\n\nErr-disable fırtınaları mı yaşıyorsunuz? PortFast ve BPDU Guard'ın zararlı cihazların ağınızı çökertmesini birlikte nasıl durdurduğunu öğrenin. Manuel müdahalelerden kaçınmak için 300 saniyelik bir err-disable recovery zamanlayıcısı ekleyin. Ağınızda bu yapılandırmayı kullanıyor musunuz?\n\n#NetworkSecurity #Cisco #ErrDisable",
+   "status": "yt_failed",
+   "hook": "Never leave user ports without PortFast and BPDU Guard enabled on production switches.",
+   "duration_seconds": 62.0,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 31-Dec-26 09:17:04 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Aguqkf8d8cA_pCSDxrWNd0W\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "file_id": "BAACAgQAAxkDAAILDWs2jiXF__ZwRutV3Faajlmcr5FnAAIvIwAC-6mwUccmTRSfl6tQPQQ",
+   "message_id": 2829
   }
  },
  "netcmd_used": [
