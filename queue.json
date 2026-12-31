@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Aggressive Storm-Control Drops Video: Baseline Traffic First",
   "Switch Drops Valid ARP: Align DAI Trust with Uplinks",
   "DHCP snooping empty? Static devices get dropped – add static bindings",
   "Rogue DHCP Floods Crush CPU: Rate-Limit Untrusted Ports",
@@ -100,7 +99,8 @@
   "HA Heartbeat Fails on Shared Ports – Isolate with Direct Cross‑Cable",
   "Inspect DHCP Snooping Binding Table Across Cisco, Huawei, Aruba",
   "Limit MACs & Enable BPDU Guard: Stop Rogue Ports Shutting Down Network",
-  "Secure Unused Switch Ports with Blackhole VLAN and Shutdown"
+  "Secure Unused Switch Ports with Blackhole VLAN and Shutdown",
+  "Cisco vs Huawei vs Aruba: Interface Error Counters"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17604,6 +17604,38 @@
    },
    "file_id": "BAACAgQAAxkDAAIK_Ws1__LkHkJRwku17j8muwj4y6YgAAL3IQAC-6mwUexhQotq5o8VPQQ",
    "message_id": 2813
+  },
+  "42fd21a4": {
+   "title": "Cisco vs Huawei vs Aruba: Interface Error Counters",
+   "description": "Learn the exact CLI syntax to inspect interface error counters on Cisco, Huawei, and Aruba switches. Checking CRC and drop statistics early pinpoints physical cable problems before higher-layer troubleshooting.\n\n#Shorts #NetworkTroubleshooting #NetworkEngineering #Cisco #Huawei #Switching",
+   "tags": [
+    "NetworkTroubleshooting",
+    "NetworkEngineering",
+    "Cisco",
+    "Huawei",
+    "Switching",
+    "Shorts"
+   ],
+   "instagram_caption": "Stop blaming protocols—look at interface error counters first. On Cisco, Huawei, and Aruba, run the right CLI to see CRC, runts, and drop stats that expose bad cables before you dive into routing or firewalls. Which switch is in your network? Drop a comment!",
+   "linkedin_caption": "Learn the exact CLI syntax to inspect interface error counters on Cisco, Huawei, and Aruba switches. Checking CRC and drop statistics early pinpoints physical cable problems before higher-layer troubleshooting. Which vendor CLI do you use most often?\n\n——— Türkçe ———\n\nCisco, Huawei ve Aruba switch'lerde interface error counters kontrolü için gereken CLI syntax'ı öğrenin. CRC ve drop statistics incelemesini erkenden yapmak, higher-layer troubleshooting öncesinde fiziksel kablo sorunlarını tespit eder. En çok hangi vendor CLI'ını kullanıyorsunuz?\n\n#NetworkEngineering #NetworkTroubleshooting #Switching",
+   "status": "yt_failed",
+   "hook": "Mystery packet drops usually start with misread interface error counters across different switches.",
+   "duration_seconds": 70.41,
+   "source": "netcmd",
+   "netcmd_slug": "arayuz-detay",
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 31-Dec-26 01:26:52 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ad_05qbWNls9gvNlCmBenEG\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "file_id": "BAACAgQAAxkDAAILAWs2H_RAa8q6tBlCQIxTN-wu1cr0AAI7IgAC-6mwUTzSiL1SnFhgPQQ",
+   "message_id": 2817
   }
  },
  "netcmd_used": [
@@ -17632,6 +17664,7 @@
   "vlan-svi",
   "dynamic-arp-inspection",
   "statik-route",
-  "dhcp-snooping-binding"
+  "dhcp-snooping-binding",
+  "arayuz-detay"
  ]
 }
