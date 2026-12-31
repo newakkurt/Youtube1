@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DHCP Offers Dropped? Remove Snooping Rate Limits on Uplinks",
   "Routing CPU Spikes? Block Spoofed Packets with GTSM",
   "Missing Syslog During Outages? Enlarge Logging Buffer",
   "Aggressive Storm-Control Drops Video: Baseline Traffic First",
@@ -100,7 +99,8 @@
   "Cisco vs Huawei vs Aruba: Create a VLAN Interface (SVI)",
   "Stop ARP Spoofing with Dynamic ARP Inspection (DAI)",
   "Default Route Syntax: Cisco vs Huawei vs Aruba",
-  "HA Heartbeat Fails on Shared Ports – Isolate with Direct Cross‑Cable"
+  "HA Heartbeat Fails on Shared Ports – Isolate with Direct Cross‑Cable",
+  "Inspect DHCP Snooping Binding Table Across Cisco, Huawei, Aruba"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17508,6 +17508,38 @@
    },
    "file_id": "BAACAgQAAxkDAAIK8Ws1b8QuoqIynkeg7gmquOWWLTYEAAKRHgAC-6moUe9_wewmXX_xPQQ",
    "message_id": 2801
+  },
+  "b193e63f": {
+   "title": "Inspect DHCP Snooping Binding Table Across Cisco, Huawei, Aruba",
+   "description": "This short shows the exact commands to view the DHCP snooping binding table on Cisco, Huawei, and Aruba switches. Keeping the table populated is critical because an empty table disables DAI and IPSG, dropping legitimate traffic.\n\n#Shorts #DHCPBinding #NetworkSecurity #Cisco #Huawei #Aruba",
+   "tags": [
+    "DHCPBinding",
+    "NetworkSecurity",
+    "Cisco",
+    "Huawei",
+    "Aruba",
+    "Shorts"
+   ],
+   "instagram_caption": "Missing DHCP snooping entries can cripple DAI and IPSG—let’s see why.\n\nThe command prints every learned client MAC, IP, VLAN, and lease info on the switch. On Cisco, in Privileged EXEC mode, run: show ip dhcp snooping binding. On Huawei, in User view, type: display dhcp snooping user-bind all. On Aruba, in Operator or Manager mode, enter: show dhcp snooping binding.\n\nIf the binding table is empty, DAI and IPSG will block all traffic—check after reload. Remember: verify the DHCP snooping binding table is populated before enabling DAI or IPSG.\n\nCisco, Huawei or Aruba? Which one is in your network? Tell me in the comments.\n\n#Shorts #DHCPBinding #NetworkSecurity #Cisco #Huawei",
+   "linkedin_caption": "Discover how to inspect the DHCP Snooping Binding Table across Cisco, Huawei, and Aruba switches. This short video shows the exact commands to view the table—critical for keeping DAI and IPSG enabled and preventing legitimate traffic drops. How do you ensure the table stays populated? #DHCPBinding #NetworkSecurity #Shorts\n\n——— Türkçe ———\n\nCisco, Huawei ve Aruba anahtarlarında DHCP Snooping Binding Tablosunu nasıl inceliyor, keşfedin. Bu kısa video, tabloyu görüntülemek için tam komutları gösteriyor—DAI ve IPSG'nin etkin kalması ve meşru trafik düşüşlerinin önlenmesi için kritik. Tablonun boş kalması, ağ güvenliğini tehlikeye atar ve gerçek trafiğin düşmesine neden olur; dolayısıyla düzenli kontrol şarttır. Tablonun dolu kalmasını nasıl sağlarsınız? #DHCPBinding #NetworkSecurity #Shorts\n\n#DHCPBinding #NetworkSecurity #Shorts",
+   "status": "yt_failed",
+   "hook": "Missing DHCP snooping entries can cripple DAI and IPSG—let’s see why.",
+   "duration_seconds": 55.19,
+   "source": "netcmd",
+   "netcmd_slug": "dhcp-snooping-binding",
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Wednesday, 30-Dec-26 16:04:57 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AVT2QEQf_bghfGHf1srAHNE\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "file_id": "BAACAgQAAxkDAAIK9Ws1nDpBG5oe45irRWRnWTjPWGofAAKuHgAC-6moUR86hSXaFssFPQQ",
+   "message_id": 2805
   }
  },
  "netcmd_used": [
@@ -17535,6 +17567,7 @@
   "stp-durumu",
   "vlan-svi",
   "dynamic-arp-inspection",
-  "statik-route"
+  "statik-route",
+  "dhcp-snooping-binding"
  ]
 }
