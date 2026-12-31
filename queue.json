@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Switch Drops Valid ARP: Align DAI Trust with Uplinks",
   "DHCP snooping empty? Static devices get dropped – add static bindings",
   "Rogue DHCP Floods Crush CPU: Rate-Limit Untrusted Ports",
   "Spine CPU spikes? Set SNMP & Netmiko threshold alerts",
@@ -100,7 +99,8 @@
   "Inspect DHCP Snooping Binding Table Across Cisco, Huawei, Aruba",
   "Limit MACs & Enable BPDU Guard: Stop Rogue Ports Shutting Down Network",
   "Secure Unused Switch Ports with Blackhole VLAN and Shutdown",
-  "Cisco vs Huawei vs Aruba: Interface Error Counters"
+  "Cisco vs Huawei vs Aruba: Interface Error Counters",
+  "Cisco vs Huawei vs Aruba: View Interface IP Summary"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17636,6 +17636,38 @@
    },
    "file_id": "BAACAgQAAxkDAAILAWs2H_RAa8q6tBlCQIxTN-wu1cr0AAI7IgAC-6mwUTzSiL1SnFhgPQQ",
    "message_id": 2817
+  },
+  "8bd7faee": {
+   "title": "Cisco vs Huawei vs Aruba: View Interface IP Summary",
+   "description": "Learn how the same quick command works on Cisco, Huawei, and Aruba to list interface IPs and status. Use this tip to instantly spot downed or administratively disabled ports across any vendor.\n\n#Shorts #InterfaceBrief #Cisco #Huawei #Aruba #NetworkOps",
+   "tags": [
+    "InterfaceBrief",
+    "Cisco",
+    "Huawei",
+    "Aruba",
+    "NetworkOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Tired of hunting for interface IPs across vendors? This quick command shows you every interface’s IP and status in one table – whether you’re on Cisco, Huawei or Aruba. Just drop “show ip interface brief” (Cisco/Aruba) or “display ip interface brief” (Huawei) in the right view and you’ll see the same columns, with the status column telling you if the port is up, down or administratively disabled. One command to rule them all – audit interface health instantly, no matter the vendor.\nWhich vendor sits in your network? Tell me below! #InterfaceBrief #Cisco #Huawei #Aruba #NetworkOps",
+   "linkedin_caption": "Discover how a single quick command can reveal interface IPs and status on Cisco, Huawei, and Aruba devices. Use this tip to instantly identify downed or administratively disabled ports, no matter the vendor. What’s your preferred way to spot down ports?\n\n——— Türkçe ———\n\nCisco, Huawei ve Aruba cihazlarında aynı hızlı komutun arayüz IP'lerini ve durumunu nasıl gösterdiğini keşfedin. Bu ipucunu kullanarak vendor farketmeden düşmüş ya da yönetimsel olarak devre dışı bırakılmış portları anında tespit edin. Düşük portları tespit etmenin sizin tercih ettiğiniz yöntemi nedir?\n\n#NetworkOps #InterfaceBrief #Shorts",
+   "status": "yt_failed",
+   "hook": "Confused by different CLI syntax? Quickly see every interface’s IP and status.",
+   "duration_seconds": 62.42,
+   "source": "netcmd",
+   "netcmd_slug": "arayuz-ip-ozeti",
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 31-Dec-26 04:09:56 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AOrQwBO1TqUDemQDgbr4tpH\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "file_id": "BAACAgQAAxkDAAILBWs2RiWub48kaO2jjJLbELd_U9yAAAKcIgAC-6mwUYU7DZk9oOeGPQQ",
+   "message_id": 2821
   }
  },
  "netcmd_used": [
@@ -17665,6 +17697,7 @@
   "dynamic-arp-inspection",
   "statik-route",
   "dhcp-snooping-binding",
-  "arayuz-detay"
+  "arayuz-detay",
+  "arayuz-ip-ozeti"
  ]
 }
