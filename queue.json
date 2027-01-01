@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "DAI Drops Legitimate ARP? Trust Uplinks and Static Servers",
   "Rogue Routes Poison Routing Tables: Enforce OSPF MD5 Authentication",
   "Clients Miss DHCP Leases: Clear Rate Limits on Uplinks",
   "Starvation Attacks Deplete DHCP: Cap Untrusted Edge Rate Limits",
@@ -100,7 +99,8 @@
   "Block IP Spoofing at the Edge Using uRPF",
   "Save startup-config to keep sticky MACs after reboot",
   "Stop Route Leaks: AS‑Path ACL Filtering on BGP to Block Bad Routes",
-  "Avoid insecure TFTP backups – switch to encrypted SFTP or SCP"
+  "Avoid insecure TFTP backups – switch to encrypted SFTP or SCP",
+  "Stop TFTP Backups – Switch to Encrypted SFTP or SCP"
  ],
  "items": {
   "dcdc2b1c": {
@@ -18020,6 +18020,38 @@
    },
    "file_id": "BAACAgQAAxkDAAILM2s33f9Cpti56s9fWiSc_7eGLmDmAALFIwACcnbAUYWqb6KSfLm3PQQ",
    "message_id": 2867
+  },
+  "fc613f80": {
+   "title": "Stop TFTP Backups – Switch to Encrypted SFTP or SCP",
+   "description": "TFTP leaves your configuration and image backups exposed. Switch to encrypted SFTP or SCP to keep your network data safe.\n\n#Shorts #SecureBackups #NetworkSecurity #Cybersecurity #SFTP #Backup",
+   "tags": [
+    "SecureBackups",
+    "NetworkSecurity",
+    "Cybersecurity",
+    "SFTP",
+    "Backup",
+    "Shorts"
+   ],
+   "instagram_caption": "⚠️ TFTP is the weakest link in backup security. Switch to encrypted SFTP or SCP to keep config files out of the hands of anyone sniffing the network. Generate SSH keys, enable the SFTP subsystem, and pull the running‑config with SCP over your VPN: scp admin@router:/running-config ./backup.cfg. Run a nightly cron job that pushes the file to a secure server, then verify the SHA‑256 hash – a mismatch means tampering or corruption. Finally, turn off the TFTP server on every device so the insecure backdoor is closed for good. Have you already disabled TFTP in your network? #SecureBackups #NetworkSecurity #Cybersecurity #SFTP #Backup",
+   "linkedin_caption": "Stop TFTP Backups – Switch to Encrypted SFTP or SCP\n\nTFTP leaves your configuration and image backups exposed. Switch to encrypted SFTP or SCP to keep your network data safe.\n\n#Shorts #SecureBackups #NetworkSecurity #Cybersecurity #SFTP #Backup",
+   "status": "yt_failed",
+   "hook": "Stop backing up configs with TFTP – it sends clear‑text files to anyone listening on your network.",
+   "duration_seconds": 58.78,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 01-Jan-27 13:27:58 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AoYskm8zJr409NLqiUXZ5su\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "file_id": "BAACAgQAAxkDAAILO2s4GnDNFgmwCQn1CXg-Xj0iXr_TAAIhJAACcnbAUczY_efdJUf3PQQ",
+   "message_id": 2875
   }
  },
  "netcmd_used": [
