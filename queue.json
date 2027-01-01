@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Fiber Breaks Cause STP Loops: Enable Loop Guard",
   "Unused Office Ports: Blackhole VLAN & Shutdown to Stop Intruders",
   "WAN outage? Auto‑failover with IP SLA & Track",
   "Stop VLAN Hopping on Trunks: Change Native VLAN 1",
@@ -100,7 +99,8 @@
   "Err‑disable storms? Enable PortFast, BPDU Guard and 300‑s recovery",
   "Viewing System Logs: Cisco vs Huawei vs Aruba",
   "Set Spanning Tree Mode: Cisco vs Huawei vs Aruba",
-  "Adjust aggressive NAC timers to stop quarantine VLAN outages"
+  "Adjust aggressive NAC timers to stop quarantine VLAN outages",
+  "Switch Web UI Leaks Access: Disable HTTP Server for SSH"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17828,6 +17828,38 @@
    },
    "file_id": "BAACAgQAAxkDAAILGWs27HHZKOOTCm6MRyQoEm-3R3bNAAIsIgACcna4UYhawiiXOyOrPQQ",
    "message_id": 2841
+  },
+  "0e232f06": {
+   "title": "Switch Web UI Leaks Access: Disable HTTP Server for SSH",
+   "description": "Leaving switch web management enabled creates unnecessary attack surfaces through vulnerable embedded HTTP daemons. Learn how to turn off HTTP services and lock switch management strictly to SSH CLI.\n\n#Shorts #SwitchSecurity #NetworkEngineering #Cisco #CyberSecurity #SSH",
+   "tags": [
+    "SwitchSecurity",
+    "NetworkEngineering",
+    "Cisco",
+    "CyberSecurity",
+    "SSH",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever left a switch’s web UI enabled? It’s a free, unsecured attack vector. Disable the HTTP and HTTPS services with `no ip http server` and `no ip http secure-server`, then lock management down to SSH only by configuring `transport input ssh` on your vty lines. Run this in your management VLAN and watch the session hijacks disappear. Which of these have you already done? Drop a comment. #SwitchSecurity #SSH #NetworkEngineering #CyberSecurity #Cisco",
+   "linkedin_caption": "Switch Web UI Leaks Access: Disable HTTP Server for SSH. Leaving switch web management enabled creates unnecessary attack surfaces through vulnerable embedded HTTP daemons. Learn how to turn off HTTP services and lock switch management strictly to SSH CLI. Have you ensured your switch web UI is secured?\n\n——— Türkçe ———\n\nSwitch Web UI Leaks Access: Disable HTTP Server for SSH. Switching web management açık bırakmak, güvenlik açığı oluşturur ve ek saldırı yüzeyi yaratır. HTTP servislerini kapatarak, switch yönetimini sadece SSH CLI ile sınırlayın. Anahtarlama web UI'nizi güvenli hale getirdiniz mi?\n\n#SwitchSecurity #CyberSecurity #SSH",
+   "status": "yt_failed",
+   "hook": "Stop leaving web management interfaces enabled on your enterprise network switches.",
+   "duration_seconds": 54.56,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 31-Dec-26 19:33:26 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AZZWi3DpgcBcEXBOpTO6IBY\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "file_id": "BAACAgQAAxkDAAILHWs3Hpl9BKhG3iWZa0sQ0qfKFa6rAAI8IgACcna4UYNyd4zP4w1dPQQ",
+   "message_id": 2845
   }
  },
  "netcmd_used": [
