@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "WAN outage? Auto‑failover with IP SLA & Track",
   "Stop VLAN Hopping on Trunks: Change Native VLAN 1",
   "Trunk Loops Crash STP: Run UDLD Aggressive and Loop Guard",
   "Native VLAN Mismatch Breaks STP: Align Dedicated Trunk IDs",
@@ -100,7 +99,8 @@
   "Set Spanning Tree Mode: Cisco vs Huawei vs Aruba",
   "Adjust aggressive NAC timers to stop quarantine VLAN outages",
   "Switch Web UI Leaks Access: Disable HTTP Server for SSH",
-  "Guest or Quarantine VLAN Leakage? Isolate with 802.1X"
+  "Guest or Quarantine VLAN Leakage? Isolate with 802.1X",
+  "Cisco vs Huawei vs Aruba: Pull Software Version, Model, and Uptime"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17892,6 +17892,38 @@
    },
    "file_id": "BAACAgQAAxkDAAILIWs3UVj0xKzc6kQFyaOcUv5W01mrAAJBIgACcna4UWjMMP0pEHQvPQQ",
    "message_id": 2849
+  },
+  "e535b3e2": {
+   "title": "Cisco vs Huawei vs Aruba: Pull Software Version, Model, and Uptime",
+   "description": "This short guide shows the exact commands to pull software version, model, and uptime on Cisco, Huawei, and Aruba devices. Use this as the first step in any inventory or upgrade automation workflow.\n\n#Shorts #VersionCheck #NetworkEngineering #Cisco #Huawei #Aruba",
+   "tags": [
+    "VersionCheck",
+    "NetworkEngineering",
+    "Cisco",
+    "Huawei",
+    "Aruba",
+    "Shorts"
+   ],
+   "instagram_caption": "One command can tell you everything you need to know about your router – version, image, model, and uptime. On Cisco, just go into privileged EXEC and type show version. For Huawei, use display version in the user view. And on Aruba, show version gives you the same info as an operator or manager. This is the first query any automation script should run to keep an accurate inventory and avoid firmware mismatches that could cause unexpected reboots. Which brand is running in your network? Drop a comment or save this for your inventory checklist. #VersionCheck #NetworkEngineering #Cisco #Huawei #Aruba",
+   "linkedin_caption": "Discover how to retrieve software version, model, and uptime from Cisco, Huawei, and Aruba devices with the exact commands you need. Use this quick guide as the first step in any inventory or upgrade automation workflow. What’s your preferred method for gathering device info?\n\n——— Türkçe ———\n\nCisco, Huawei ve Aruba cihazlarından yazılım sürümü, model ve uptime bilgilerini almak için gerekli tam komutları gösteren bu kısa rehberi keşfedin. Envanter veya yükseltme otomasyon akışınıza ilk adım olarak kullanın. Cihaz bilgilerini toplamak için tercih ettiğiniz yöntem nedir?\n\n#VersionCheck #NetworkEngineering #Cisco",
+   "status": "yt_failed",
+   "hook": "Confused by different commands? One command reveals your device’s version, model, and uptime instantly.",
+   "duration_seconds": 52.57,
+   "source": "netcmd",
+   "netcmd_slug": "versiyon-bilgisi",
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 01-Jan-27 01:10:18 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AP-F85D1Q0pb6c5Yl0IeApj\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "file_id": "BAACAgQAAxkDAAILJWs3bYxaIB-FqY2TQMP85SLIgAbeAAJMIgACcna4UcISYVsMCVwuPQQ",
+   "message_id": 2853
   }
  },
  "netcmd_used": [
@@ -17924,6 +17956,7 @@
   "arayuz-detay",
   "arayuz-ip-ozeti",
   "log-goruntuleme",
-  "stp-modu"
+  "stp-modu",
+  "versiyon-bilgisi"
  ]
 }
