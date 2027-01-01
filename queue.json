@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Trunk Loops Crash STP: Run UDLD Aggressive and Loop Guard",
   "Native VLAN Mismatch Breaks STP: Align Dedicated Trunk IDs",
   "TFTP backups expose configs – switch to SFTP or SCP",
   "DAI Drops Legitimate ARP? Trust Uplinks and Static Servers",
@@ -100,7 +99,8 @@
   "Switch Web UI Leaks Access: Disable HTTP Server for SSH",
   "Guest or Quarantine VLAN Leakage? Isolate with 802.1X",
   "Cisco vs Huawei vs Aruba: Pull Software Version, Model, and Uptime",
-  "Block IP Spoofing at the Edge Using uRPF"
+  "Block IP Spoofing at the Edge Using uRPF",
+  "Save startup-config to keep sticky MACs after reboot"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17956,6 +17956,38 @@
    },
    "file_id": "BAACAgQAAxkDAAILKWs3mOUx2TT-tjDbjHVibcIwuXGaAAKCIgACcna4Ue9HHSiOkcxkPQQ",
    "message_id": 2857
+  },
+  "401a019b": {
+   "title": "Save startup-config to keep sticky MACs after reboot",
+   "description": "Learn why sticky MAC entries disappear after a switch reboot and the simple step to prevent it. We show the exact commands to enable sticky MAC, save the configuration, and verify the settings.\n\n#Shorts #StickyMAC #NetworkSecurity #Cisco #PortSecurity #ITOps",
+   "tags": [
+    "StickyMAC",
+    "NetworkSecurity",
+    "Cisco",
+    "PortSecurity",
+    "ITOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Ever reboot a switch and watch your sticky MACs vanish? Sticky MACs live only in the running‑config unless you save them. Run ‘write memory’ (or ‘copy running‑config startup‑config’) after enabling sticky MAC to lock the bindings into startup‑config. Verify with ‘show running‑config interface …’ to see the ‘mac‑address sticky’ lines. Have you dealt with this issue on a live network? Drop a comment!",
+   "linkedin_caption": "Learn why sticky MAC entries disappear after a switch reboot and the simple step to prevent it. We show the exact commands to enable sticky MAC, save the configuration, and verify the settings. What do you do to keep sticky MACs after a reboot?\n\n——— Türkçe ———\n\nSticky MAC girişleri bir switch yeniden başlatıldığında neden kaybolur ve bunu önlemek için basit bir adım. Sticky MAC'ı etkinleştirmek, yapılandırmayı kaydetmek ve ayarları doğrulamak için tam komutları gösteriyoruz. Yeniden başlatmadan sonra sticky MAC'ları korumak için ne yapıyorsunuz?\n\n#Shorts #StickyMAC #NetworkSecurity",
+   "status": "yt_failed",
+   "hook": "Never assume sticky MACs survive a reboot—save them or they disappear.",
+   "duration_seconds": 59.91,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Friday, 01-Jan-27 07:09:43 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AR3M11YTCL8jQy4pvwE6rVm\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "file_id": "BAACAgQAAxkDAAILLWs3wcnYV74ZiH3AMCd7kfe9EcuuAAK6IgACcna4UUjnGsQ8Oof0PQQ",
+   "message_id": 2861
   }
  },
  "netcmd_used": [
