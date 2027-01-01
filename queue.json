@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "TFTP backups expose configs – switch to SFTP or SCP",
   "DAI Drops Legitimate ARP? Trust Uplinks and Static Servers",
   "Rogue Routes Poison Routing Tables: Enforce OSPF MD5 Authentication",
   "Clients Miss DHCP Leases: Clear Rate Limits on Uplinks",
@@ -100,7 +99,8 @@
   "Cisco vs Huawei vs Aruba: Pull Software Version, Model, and Uptime",
   "Block IP Spoofing at the Edge Using uRPF",
   "Save startup-config to keep sticky MACs after reboot",
-  "Stop Route Leaks: AS‑Path ACL Filtering on BGP to Block Bad Routes"
+  "Stop Route Leaks: AS‑Path ACL Filtering on BGP to Block Bad Routes",
+  "Avoid insecure TFTP backups – switch to encrypted SFTP or SCP"
  ],
  "items": {
   "dcdc2b1c": {
