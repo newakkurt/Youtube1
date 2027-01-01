@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Unused Office Ports: Blackhole VLAN & Shutdown to Stop Intruders",
   "WAN outage? Auto‑failover with IP SLA & Track",
   "Stop VLAN Hopping on Trunks: Change Native VLAN 1",
   "Trunk Loops Crash STP: Run UDLD Aggressive and Loop Guard",
@@ -100,7 +99,8 @@
   "Viewing System Logs: Cisco vs Huawei vs Aruba",
   "Set Spanning Tree Mode: Cisco vs Huawei vs Aruba",
   "Adjust aggressive NAC timers to stop quarantine VLAN outages",
-  "Switch Web UI Leaks Access: Disable HTTP Server for SSH"
+  "Switch Web UI Leaks Access: Disable HTTP Server for SSH",
+  "Guest or Quarantine VLAN Leakage? Isolate with 802.1X"
  ],
  "items": {
   "dcdc2b1c": {
@@ -17860,6 +17860,38 @@
    },
    "file_id": "BAACAgQAAxkDAAILHWs3Hpl9BKhG3iWZa0sQ0qfKFa6rAAI8IgACcna4UYNyd4zP4w1dPQQ",
    "message_id": 2845
+  },
+  "984d46db": {
+   "title": "Guest or Quarantine VLAN Leakage? Isolate with 802.1X",
+   "description": "Learn why Guest and Quarantine VLANs must be fully isolated and how strict 802.1X settings prevent cross‑contamination. Follow clear commands and monitoring tips to keep your network safe.\n\n#Shorts #VLANIsolation #NetworkSecurity #Cisco #8021X #CyberDefense",
+   "tags": [
+    "VLANIsolation",
+    "NetworkSecurity",
+    "Cisco",
+    "8021X",
+    "CyberDefense",
+    "Shorts"
+   ],
+   "instagram_caption": "Think your Guest VLAN is safe until it meets Quarantine? A single trunk can let them mingle and give attackers a pivot point. Keep them on separate trunks, enable 802.1X, map each authenticated device to its own dynamic VLAN, and block inter‑VLAN routing. Treat the Quarantine VLAN as a blackhole or ACL‑only zone; otherwise infected devices stay on the network. On Cisco, use switchport protected or a VLAN ACL, and confirm no MAC leaks with DAI and DHCP snooping logs. Have you seen a Guest‑to‑Quarantine leak in production? Drop a comment. #VLANIsolation #8021X #NetworkSecurity #Cisco #CyberDefense",
+   "linkedin_caption": "Guest or Quarantine VLAN leakage? This short shows why full isolation is essential and how strict 802.1X stops cross‑contamination. Follow the clear commands and monitoring tips to keep your network safe. Got a challenge?\n\n——— Türkçe ———\n\nGuest veya Quarantine VLAN sızıntısı? Bu kısa, tam izole edilmesinin önemini ve sıkı 802.1X'in çapraz kontaminasyonu önlediğini gösteriyor. Açık komutları ve izleme ipuçlarını izleyerek ağınızı güvende tutun. Bir zorluğunuz var mı?\n\n#VLANIsolation #NetworkSecurity #8021X",
+   "status": "yt_failed",
+   "hook": "Never let Guest and Quarantine VLANs share the same trunk—they’ll cross‑contaminate traffic.",
+   "duration_seconds": 57.44,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "failed"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Thursday, 31-Dec-26 23:09:59 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ANgI9HoVNP8Kh6XOUg0rrTR\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "file_id": "BAACAgQAAxkDAAILIWs3UVj0xKzc6kQFyaOcUv5W01mrAAJBIgACcna4UWjMMP0pEHQvPQQ",
+   "message_id": 2849
   }
  },
  "netcmd_used": [
