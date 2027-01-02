@@ -1,7 +1,6 @@
 {
  "offset": 0,
  "history": [
-  "Missing Event Order? Enable Syslog Millisecond Timestamps",
   "Sticky MAC Disappears After Reload? Save Startup‑Config to Keep It",
   "Exposed Firewall Admin Interface: Lock Down HTTPS and SSH",
   "Err‑disable storms? Enable PortFast + BPDU Guard with auto recovery",
@@ -100,7 +99,8 @@
   "Prevent DHCP Snooping Table Loss: Save & Add Static Bindings",
   "Cisco vs Huawei vs Aruba: View LLDP Neighbors",
   "Silent STP Loops: Fix with UDLD and Loop Guard",
-  "User VLAN SSH? Isolate Management with Dedicated VLAN & ACL"
+  "User VLAN SSH? Isolate Management with Dedicated VLAN & ACL",
+  "Stop Telnet/HTTP on Switches – Enforce SSH Only via Bastion ACL"
  ],
  "items": {
   "dcdc2b1c": {
@@ -18276,6 +18276,41 @@
     "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
    },
    "video_id": "_8xD_z40XVs",
+   "x_post": {
+    "status": "skipped"
+   }
+  },
+  "e747a2c4": {
+   "title": "Stop Telnet/HTTP on Switches – Enforce SSH Only via Bastion ACL",
+   "description": "Learn how to lock down switch management by disabling Telnet and HTTP, then restrict SSH access to a single bastion host. Follow these precise CLI steps to protect your network from unauthenticated access.\n\n#Shorts #SSHOnly #NetworkSecurity #Cisco #SysAdmin #CyberOps",
+   "tags": [
+    "SSHOnly",
+    "NetworkSecurity",
+    "Cisco",
+    "SysAdmin",
+    "CyberOps",
+    "Shorts"
+   ],
+   "instagram_caption": "Tired of open Telnet and HTTP ports on your switches? Switch to a bastion‑only SSH strategy in just a few CLI lines. Disable Telnet with ‘no transport input telnet’ and shut down the web UI with ‘no ip http server’. Then enforce SSH v2 and apply an ACL that only allows your bastion host to reach the VTY lines. Have you locked down your switches yet? Save this reel, share with your team, and let me know in the comments if you’ve hit these settings in production.\n#SSHOnly #NetworkSecurity #Cisco #SysAdmin #CyberOps",
+   "linkedin_caption": "Secure switch management by stopping Telnet/HTTP and allowing SSH only via a bastion ACL. Lock down access to a single bastion host and protect against unauthenticated sessions. Are you enforcing SSH only?\n\n——— Türkçe ———\n\nTelnet/HTTP durdurularak ve yalnızca SSH'yi bastion ACL üzerinden zorlayarak anahtar yönetimini güvence altına alın. Tek bir bastion hostuna erişimi kilitleyin ve yetkisiz oturumlardan korunun. SSH'i yalnız mı zorlayıyorsunuz?\n\n#SSHOnly #NetworkSecurity #Cisco",
+   "status": "published",
+   "hook": "Never expose Telnet or HTTP on your switches; they’re open doors for attackers.",
+   "duration_seconds": 64.94,
+   "source": "field",
+   "netcmd_slug": "",
+   "youtube": {
+    "status": "published",
+    "video_id": "Nyz15N3_Ips"
+   },
+   "instagram": {
+    "status": "failed",
+    "error": "[container] HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 07-Dec-26 11:41:16 PST. The current time is Saturday, 02-Jan-27 09:10:57 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AevPC8KxXcW0qV7aZhuRZUs\"}}"
+   },
+   "linkedin": {
+    "status": "published",
+    "result": "LinkedIn (IT & Uzay/Yapay Zeka) ✅"
+   },
+   "video_id": "Nyz15N3_Ips",
    "x_post": {
     "status": "skipped"
    }
