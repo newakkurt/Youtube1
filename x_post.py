@@ -60,6 +60,11 @@ def post_to_x(text, thread=None):
 
 def announce_video(title, url, hook="", question="", source="field"):
     """YouTube videosunu X'te duyurur; hata YouTube akisini bozmaz. Post id veya None dondurur."""
+    # X hesabı İslami bilgi sayfasına dönüştürüldü (Ocak 2027): video duyuruları varsayılan
+    # olarak kapalıdır. Gerekirse X_POSTING_ENABLED=true ile geri açılabilir.
+    if os.getenv("X_POSTING_ENABLED", "false").strip().lower() != "true":
+        print("X_POST_SKIPPED: X duyuruları kapatıldı (hesap İslami bilgi sayfasına dönüştürüldü)", flush=True)
+        return None
     try:
         tags = "#NetCmd #Cisco #Huawei #Aruba #Shorts" if source == "netcmd" else "#Network #Cybersecurity #Shorts"
         head = " ".join(str(title or "").split())[:90]
